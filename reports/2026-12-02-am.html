@@ -1,0 +1,687 @@
+<h2 class="section-heading">1. GitHub Trending Top 20 저장소 (언어별 일간·주간 트렌딩 15 + 최근 신규 급상승 5)</h2>
+<div class="hn-list">
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#01</span>
+      <a class="hn-link" href="https://github.com/oxc-project/tsrs" target="_blank" rel="noopener">oxc-project/tsrs</a>
+      <span class="hn-tag">Rust · 언어 일간 트렌딩 · Rust로 재구현한 TypeScript 7 타입 체커 및 언어 서버</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> Oxc 프로젝트가 Apache-2.0 라이선스로 개발 중인 TypeScript 7 컴파일러·언어 서버의 Rust 포트 드롭인 대체 구현입니다. 기존 <code>tsc</code> 대비 메모리 사용량을 대폭 낮추고 <code>--fast</code> 모드의 적응형 체커 수 조절·캐싱으로 대규모 코드베이스의 타입 검사 속도를 크게 끌어올리면서 100% 규격 호환을 목표로 합니다(누적 3,512 스타, 일간 +16).</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 대형 TypeScript 모노레포 CI 파이프라인이나 에디터 LSP에서 <code>pnpm exec tsrs --noEmit --fast</code>로 <code>tsc</code> 병목을 줄이는 실험적 드롭인 대체재로 검증합니다.</p>
+    </div>
+  </div>
+
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#02</span>
+      <a class="hn-link" href="https://github.com/deepseek-ai/DeepEP" target="_blank" rel="noopener">deepseek-ai/DeepEP</a>
+      <span class="hn-tag">CUDA · 언어 일간 트렌딩 · MoE 학습·추론용 고성능 전문가 병렬(EP) GPU 통신 라이브러리</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> DeepSeek이 공개한 MIT 라이선스 GPU 통신 라이브러리로, Mixture-of-Experts(MoE) 모델의 <code>dispatch</code>/<code>combine</code>을 위한 고처리량·저지연 all-to-all 커널과 FP8 디스패치, NVLink 기반 중복 전문가 가중치·그래디언트 교환을 제공합니다. 런타임에 DeepJIT으로 통신 커널을 컴파일하며 PP·CP·DP 및 Engram 원격 메모리 액세스 프리미티브도 지원합니다(누적 10,489 스타).</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 멀티 노드·멀티 GPU 클러스터에서 대규모 MoE 모델을 학습하거나 서빙할 때 all-to-all 통신 지연과 NVLink 대역폭 병목을 최소화하는 백엔드로 도입합니다.</p>
+    </div>
+  </div>
+
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#03</span>
+      <a class="hn-link" href="https://github.com/deepseek-ai/DeepGEMM" target="_blank" rel="noopener">deepseek-ai/DeepGEMM</a>
+      <span class="hn-tag">CUDA · 언어 일간 트렌딩 · DeepJIT 기반 FP8·FP4·BF16 및 융합 MoE GPU 커널 라이브러리</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 최신 LLM의 핵심 연산인 FP8·FP4·BF16 GEMM, 통신 중첩 융합 MoE(Mega MoE), 라이트닝 인덱서용 MQA 스코어링, HyperConnection(HC)을 단일 CUDA 코드베이스에 모은 MIT 오픈소스 텐서 코어 커널 라이브러리입니다. 무거운 CUTLASS 템플릿 의존을 피하고 DeepJIT으로 런타임 컴파일해 설치 시 별도 CUDA 빌드 과정이 필요 없습니다(누적 9,251 스타).</p>
+      <p class="hn-use"><strong>활용 방안:</strong> FP8/FP4 양자화 추론·학습 커널을 간결한 코드 구조로 커스터마이징하거나 자체 LLM 서빙 엔진의 행렬 곱·MoE 커널 성능을 개선할 때 참고합니다.</p>
+    </div>
+  </div>
+
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#04</span>
+      <a class="hn-link" href="https://github.com/thu-ml/SageAttention" target="_blank" rel="noopener">thu-ml/SageAttention</a>
+      <span class="hn-tag">CUDA · 언어 주간 트렌딩 · FlashAttention 대비 2~5배 빠른 플러그 앤 플레이 양자화 어텐션</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 칭화대 ML 연구팀이 ICLR·ICML·NeurIPS 2025 스포트라이트로 발표한 Apache-2.0 양자화 어텐션 구현체(SageAttention/2/2++)입니다. 이상치 평활화와 스레드별 8비트·INT4 양자화를 결합해 언어·이미지·영상 생성 모델의 엔드투엔드 품질 지표 손실 없이 대부분 GPU에서 FlashAttention 대비 2~5배의 추론 가속을 달성합니다(누적 4,029 스타).</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 비디오·이미지 디퓨전 모델이나 장문 컨텍스트 LLM 추론 서버에 드롭인 교체 형태로 적용해 GPU 메모리 대역폭 병목과 생성 지연 시간을 줄입니다.</p>
+    </div>
+  </div>
+
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#05</span>
+      <a class="hn-link" href="https://github.com/NVIDIA/cudnn-frontend" target="_blank" rel="noopener">NVIDIA/cudnn-frontend</a>
+      <span class="hn-tag">Python · 언어 일간 트렌딩 · NVIDIA cuDNN의 현대적 C++·Python 오픈소스 진입점 및 커널 모음</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> NVIDIA가 Apache-2.0으로 공개·유지하는 cuDNN 공식 프론트엔드 라이브러리로, 복잡한 저수준 cuDNN C API를 직관적인 그래프 기반 Python·C++ 인터페이스로 감싸고 고성능 오픈소스 커널을 함께 제공합니다(누적 1,018 스타, 일간 +2).</p>
+      <p class="hn-use"><strong>활용 방안:</strong> PyTorch 커스텀 확장이나 추론 런타임에서 최신 Hopper·Blackwell GPU의 어텐션·합성곱 융합 그래프를 안정적으로 호출할 때 표준 레퍼런스로 활용합니다.</p>
+    </div>
+  </div>
+
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#06</span>
+      <a class="hn-link" href="https://github.com/NVIDIA/cuopt" target="_blank" rel="noopener">NVIDIA/cuopt</a>
+      <span class="hn-tag">CUDA · 언어 주간 트렌딩 · 대규모 경로·의사결정 최적화를 위한 GPU 가속 솔버</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 물류 차량 경로 문제(VRP), 선형·혼합정수계획(LP/MILP) 등 조합 최적화 문제를 GPU 병렬 연산으로 풀어내는 NVIDIA의 Apache-2.0 오픈소스 의사결정 최적화 엔진입니다. Docker 이미지와 최신 문서를 함께 제공해 기존 CPU 기반 솔버 대비 대규모 제약 조건 탐색 속도를 크게 높입니다(누적 1,139 스타).</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 배차·물류 라우팅, 데이터센터 스케줄링, 공급망 재고 배분처럼 수천 개 변수를 실시간으로 재계산해야 하는 최적화 백엔드에 적용합니다.</p>
+    </div>
+  </div>
+
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#07</span>
+      <a class="hn-link" href="https://github.com/antflydb/antfly" target="_blank" rel="noopener">antflydb/antfly</a>
+      <span class="hn-tag">Zig · 언어 일간 트렌딩 · BM25·벡터·그래프·인프로세스 임베딩을 통합한 검색-추론 DB</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> Zig로 구현된 Apache-2.0 오픈소스 검색·추론 데이터베이스로, 단일 테이블 위에 BM25 전문 검색, 밀집·희소 벡터 인덱스, 그래프 탐색을 함께 올리고 데이터 기록 시 청킹·임베딩·리랭킹·음성 전사·OCR을 인프로세스로 자동 실행합니다. 단일 <code>.aflite</code> 파일부터 핫 스탠바이, 멀티 Raft 클러스터, 오브젝트 스토리지 기반 서버리스 배포까지 동일 엔진으로 지원합니다(누적 532 스타).</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 별도의 벡터 DB·전문 검색 엔진·임베딩 파이프라인을 여러 개 운영하지 않고 단일 바이너리·파일로 RAG 에이전트 스토리지를 구축할 때 테스트합니다.</p>
+    </div>
+  </div>
+
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#08</span>
+      <a class="hn-link" href="https://github.com/amanthanvi/noctty" target="_blank" rel="noopener">amanthanvi/noctty</a>
+      <span class="hn-tag">Zig · 언어 주간 트렌딩 · Ghostty 코어·Win32·OpenGL 기반 초고속 Windows 네이티브 터미널</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> Ghostty의 터미널 에뮬레이션 코어를 바탕으로 Win32 API와 OpenGL 렌더링을 결합해 만든 MIT 라이선스 Windows 전용 네이티브 터미널(구 <code>winghostty</code>)입니다. 텔레메트리 없이 빠른 응답 속도와 탭, 화면 분할, 세션 복구 기능을 기본 제공합니다(누적 599 스타).</p>
+      <p class="hn-use"><strong>활용 방안:</strong> Windows 개발 환경에서 Electron 기반 무거운 터미널 대신 Ghostty 호환 렌더링과 빠른 입력 지연을 제공하는 경량 터미널을 찾을 때 도입합니다.</p>
+    </div>
+  </div>
+
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#09</span>
+      <a class="hn-link" href="https://github.com/Seafoam-Labs/Shelly-ALPM" target="_blank" rel="noopener">Seafoam-Labs/Shelly-ALPM</a>
+      <span class="hn-tag">Zig · 언어 주간 트렌딩 · 직관적 UI와 사용자 경험을 앞세운 Arch Linux 패키지 매니저 대안</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> Arch Linux의 전통적 <code>pacman</code> CLI를 대체·보완하기 위해 Zig로 개발한 GPL-3.0 패키지 매니저입니다. ALPM 네이티브 패키지 관리를 바탕으로 사용 편의성과 시각적 인터페이스를 강화해 Arch 계열 배포판에서 패키지 탐색과 업데이트 경험을 개선합니다(누적 1,306 스타).</p>
+      <p class="hn-use"><strong>활용 방안:</strong> Arch Linux 워크스테이션에서 <code>pacman</code> 플래그 암기 부담을 줄이거나 Zig 기반 시스템 유틸리티·GUI 패키지 매니저 설계를 살펴볼 때 활용합니다.</p>
+    </div>
+  </div>
+
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#10</span>
+      <a class="hn-link" href="https://github.com/Loongphy/codex-auth" target="_blank" rel="noopener">Loongphy/codex-auth</a>
+      <span class="hn-tag">Zig · 언어 주간 트렌딩 · 다중 Codex 계정을 손쉽게 전환·관리하는 경량 CLI 도구</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 개인용·업무용 등 여러 OpenAI Codex CLI 계정을 터미널 명령 한 번으로 전환하고 인증 상태를 관리할 수 있도록 Zig로 구현하고 npm(<code>@loongphy/codex-auth</code>)으로도 배포하는 MIT 오픈소스 CLI 유틸리티입니다(누적 2,898 스타).</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 여러 워크스페이스나 할당량 계정을 오가며 Codex CLI 기반 자동 코딩 에이전트를 운용할 때 인증 프로필 스위칭 시간을 줄이는 데 씁니다.</p>
+    </div>
+  </div>
+
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#11</span>
+      <a class="hn-link" href="https://github.com/david-vanderson/dvui" target="_blank" rel="noopener">david-vanderson/dvui</a>
+      <span class="hn-tag">Zig · 언어 주간 트렌딩 · 앱과 게임 디버깅 창을 위한 Zig 즉시 모드(Immediate) GUI 툴킷</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> Zig v0.17 환경과 SDL3 백엔드 등을 지원하며, 독립 실행형 데스크톱 앱 전체 UI부터 기존 게임·엔진 내부에 삽입하는 디버깅 오버레이 창까지 단일 프레임 루프 패턴으로 작성할 수 있는 즉시 모드 GUI 툴킷입니다(누적 1,775 스타).</p>
+      <p class="hn-use"><strong>활용 방안:</strong> Zig로 네이티브 개발자 도구나 게임 인스펙터 패널을 만들 때 외부 C++ 바인딩(Dear ImGui) 대신 순수 Zig UI 스택을 구성할 때 채택합니다.</p>
+    </div>
+  </div>
+
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#12</span>
+      <a class="hn-link" href="https://github.com/pass-with-high-score/blockads-android" target="_blank" rel="noopener">pass-with-high-score/blockads-android</a>
+      <span class="hn-tag">Kotlin · 언어 일간 트렌딩 · 루팅 없이 로컬 VPN DNS 필터링으로 동작하는 Android 광고 차단기</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 루팅 권한이나 외부 서버 데이터 수집 없이 Android 단말기 내부의 로컬 VPN 기반 DNS 필터링만으로 앱·브라우저 전역의 광고·트래커·악성 도메인을 차단하는 GPL-3.0 오픈소스 앱입니다. Jetpack Compose와 Material 3로 현대적인 UI를 구현했습니다(누적 2,905 스타, 일간 +10).</p>
+      <p class="hn-use"><strong>활용 방안:</strong> Android 기기에서 프라이버시를 지키며 시스템 전역 광고·트래커를 차단하거나 로컬 <code>VpnService</code> 기반 DNS 패킷 필터링 구현 레퍼런스로 참고합니다.</p>
+    </div>
+  </div>
+
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#13</span>
+      <a class="hn-link" href="https://github.com/ianshulyadav/PixelMusic" target="_blank" rel="noopener">ianshulyadav/PixelMusic</a>
+      <span class="hn-tag">Kotlin · 언어 일간 트렌딩 · YouTube Music·Telegram·Hi-Res FLAC을 통합한 Android 음악 앱</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 로컬 무손실 Hi-Res FLAC 파일 재생과 YouTube Music·Telegram 음원 스트리밍을 단일 인터페이스에 통합하고, 실시간 동기화 가사 및 10밴드 이퀄라이저를 제공하는 GPL-3.0 오픈소스 Android 음악 플레이어입니다(누적 484 스타, 일간 +3).</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 스트리밍과 로컬 고음질 라이브러리를 하나의 오픈소스 Android 앱에서 관리하거나 Kotlin 오디오 파이프라인·EQ 제어 구현을 살펴볼 때 활용합니다.</p>
+    </div>
+  </div>
+
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#14</span>
+      <a class="hn-link" href="https://github.com/Jetsku/KytyPS5" target="_blank" rel="noopener">Jetsku/KytyPS5</a>
+      <span class="hn-tag">C++ · 언어 일간 트렌딩 · U59 렌더러와 검증된 셰이더 수정을 통합한 실험적 PS5 에뮬레이터 포크</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 기존 오픈소스 PS5 에뮬레이터 Kyty를 기반으로 U59 렌더러, 데몬즈 소울(Demon's Souls)용 셰이더·호환성 패치, 커맨드 프로세서·VRAM 관리 개선, PGO(프로파일 기반 최적화)를 통합한 GPL-2.0 실험 포크입니다. Windows 패키징 릴리스와 상세 변경 카탈로그를 제공합니다(누적 653 스타, 일간 +4).</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 최신 콘솔 그래픽스 API·GPU 커맨드 프로세서 에뮬레이션 및 PGO 기반 셰이더 변환 최적화 기법을 학습할 때 소스 코드를 참고합니다.</p>
+    </div>
+  </div>
+
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#15</span>
+      <a class="hn-link" href="https://github.com/microsoft/azure-skills" target="_blank" rel="noopener">microsoft/azure-skills</a>
+      <span class="hn-tag">JavaScript · 언어 일간 트렌딩 · Azure 아키텍처·배포·MCP 실행을 묶은 Microsoft 공식 에이전트 플러그인</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> AI 코딩 에이전트가 막연한 클라우드 조언 대신 적절한 Azure 서비스 선택, 배포 전 검증, 실행 가드레일 점검까지 수행할 수 있도록 큐레이션된 Azure 스킬과 MCP 서버 구성을 패키징한 MIT 공식 플러그인입니다(누적 1,684 스타).</p>
+      <p class="hn-use"><strong>활용 방안:</strong> Azure 인프라 프로비저닝이나 리소스 진단 작업을 코딩 에이전트에 위임할 때 할루시네이션 없는 공식 CLI·MCP 실행 컨텍스트를 부여합니다.</p>
+    </div>
+  </div>
+
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#16</span>
+      <a class="hn-link" href="https://github.com/QuixiAI/nvdriver" target="_blank" rel="noopener">QuixiAI/nvdriver</a>
+      <span class="hn-tag">Rust · 신규 급상승(11/27 생성) · CUDA·PyTorch와 수정 없이 호환되는 클린룸 Rust NVIDIA 커널 드라이버</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> GeekNews에서도 주목받은 <code>#![no_std]</code> Rust 기반 클린룸 Linux 커널 드라이버(<code>nvidia_rs.ko</code>)로, NVIDIA 독점 커널 드라이버의 드롭인 교체를 지향합니다. 기존 유저스페이스 스택(<code>CUDA</code>, <code>PyTorch</code>, <code>cuDNN</code>, <code>NCCL</code>, <code>llama.cpp</code>, <code>nvidia-smi</code>, <code>NVENC</code>/<code>NVDEC</code>)을 코드 수정 없이 그대로 구동하도록 설계됐습니다(MIT, 누적 4,033 스타).</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 폐쇄형 GPU 커널 드라이버의 제약을 파악하거나 Rust <code>no_std</code> 기반 고성능 Linux PCIe/GPU 디바이스 드라이버 아키텍처를 연구할 때 살펴봅니다.</p>
+    </div>
+  </div>
+
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#17</span>
+      <a class="hn-link" href="https://github.com/R0Y00/Xbox2Windows" target="_blank" rel="noopener">R0Y00/Xbox2Windows</a>
+      <span class="hn-tag">Python · 신규 급상승(11/20 생성) · Xbox Series X|S 바이너리의 C++·DXIL 정적 재컴파일 연구</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> Xbox Series X|S(Scarlett) 소프트웨어를 x64 Windows 환경으로 정적 재컴파일하는 MIT 오픈소스 연구 프로젝트입니다. 선택된 x64 기계어 코드를 C++로 번역하고 <code>gfx1013</code> 셰이더를 데스크톱 DXIL로 변환하며, 게임 설치 없이도 자체 빌드된 CPU·GPU 공개 테스트를 실행해 검증할 수 있습니다(누적 2,090 스타).</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 동적 에뮬레이션이 아닌 정적 바이너리 리프팅(lifting)과 콘솔 RDNA2 셰이더→DXIL 변환 파이프라인 구현 사례로 분석합니다.</p>
+    </div>
+  </div>
+
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#18</span>
+      <a class="hn-link" href="https://github.com/baidu/Unlimited-SVG" target="_blank" rel="noopener">baidu/Unlimited-SVG</a>
+      <span class="hn-tag">Python · 신규 급상승(11/25 생성) · 시각적 장면을 범용 벡터 그래픽(SVG)으로 투영하는 생성 프로젝트</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 바이두(Baidu)가 MIT 라이선스로 공개한 “Unlimited SVG Works: Trace On” 프로젝트로, 복잡한 래스터 이미지와 시각 세계의 장면을 해상도 독립적인 SVG 벡터 그래픽으로 투영·생성하는 코드와 Hugging Face 가중치를 함께 제공합니다(누적 1,247 스타).</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 웹 아이콘·일러스트·아키텍처 도식 자동화 파이프라인에서 픽셀 이미지 대신 편집 가능한 벡터(SVG) 자산을 생성할 때 테스트합니다.</p>
+    </div>
+  </div>
+
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#19</span>
+      <a class="hn-link" href="https://github.com/nihui/h3-ncnn-vulkan" target="_blank" rel="noopener">nihui/h3-ncnn-vulkan</a>
+      <span class="hn-tag">C++ · 신규 급상승(11/19 생성) · MiniMax-H3 영상·스테레오 오디오 생성 모델의 ncnn Vulkan 포팅</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> <code>ncnn</code> 개발자 nihui가 공개한 Apache-2.0 프로젝트로, 텍스트·키프레임·멀티모달 레퍼런스로부터 영상과 스테레오 오디오를 생성하는 MiniMax-H3 모델을 <code>ncnn</code>과 Vulkan GPU 가속으로 실행합니다. BF16 텍스트 인코더·DiT와 FP32 비전·VAE 구성을 포터블 단일 실행 파일로 제공합니다(누적 1,184 스타).</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 무거운 PyTorch·CUDA 의존성 없이 AMD·Intel·모바일 GPU 등 Vulkan 지원 환경에서 로컬 멀티모달 영상·오디오 생성 추론을 돌릴 때 참고합니다.</p>
+    </div>
+  </div>
+
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#20</span>
+      <a class="hn-link" href="https://github.com/ThreatDefence/agentic-attack-detections" target="_blank" rel="noopener">ThreatDefence/agentic-attack-detections</a>
+      <span class="hn-tag">Python · 신규 급상승(11/20 생성) · 자율 AI 에이전트 공격 프레임워크를 겨냥한 멀티 SIEM 탐지 규칙·IOC</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> AI 에이전트가 자율적으로 침투 계획을 세우고 실제 공격 도구를 실행하는 PentAGI·HexStrike·Agent Zero·Pentest Swarm AI·Hermes Agent 등 11종 에이전트 공격 프레임워크를 탐지하기 위한 MIT 오픈소스 규칙 저장소입니다. Microsoft Sentinel/Defender XDR용 KQL 헌트와 Sigma·Suricata·Zeek·YARA·Splunk·Elastic·STIX 2.1 지표를 포함합니다(누적 1,031 스타).</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 사내 보안 관제(SOC) 환경에 자율형 AI 침투 도구의 정찰·도구 호출 패턴을 탐지하는 KQL·Sigma 룰을 즉시 반영할 때 활용합니다.</p>
+    </div>
+  </div>
+</div>
+
+<h2 class="section-heading">2. GeekNews (news.hada.io) 인기 소식</h2>
+<div class="hn-list">
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#01</span>
+      <a class="hn-link" href="https://news.hada.io/topic?id=38207" target="_blank" rel="noopener">ty 1.0: 빠른 Python 타입 검사기와 언어 서버</a>
+      <span class="hn-tag">news.hada.io · Python·개발도구 / Astral Rust 기반 타입 체커 1.0 정식 출시·OpenAI 24배 속도 향상</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>핵심 요약:</strong> Astral이 Rust로 개발한 Python 타입 검사기 겸 언어 서버 <code>ty 1.0</code>을 정식 출시하고 프로덕션 도입을 권장했습니다. 세밀한 증분 처리와 집합론적·점진적 타이핑을 적용해 OpenAI의 수백만 줄 핵심 Python 코드베이스 기준 중앙값 속도는 24배 빨라지고 최대 메모리 사용량은 73% 감소했으며, Astral 자체 벤치마크 18개 프로젝트 중 16개에서 최속 성능을 기록했습니다.</p>
+      <p class="hn-use"><strong>시사점 및 활용:</strong> 대규모 Python 프로젝트나 AI 에이전트 코드 검증 루프에서 느린 mypy·Pyright 대기 시간을 줄이기 위해 CI 및 IDE 기본 타입 체커로 테스트합니다.</p>
+    </div>
+  </div>
+
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#02</span>
+      <a class="hn-link" href="https://news.hada.io/topic?id=38206" target="_blank" rel="noopener">Claude 5분 프롬프트 캐시 vs GPT 30분 캐시: 잠시 멈추는 데 드는 비용</a>
+      <span class="hn-tag">news.hada.io · LLM 비용·캐싱 / Requesty 30일 코딩 에이전트 트래픽 캐시 TTL 만료 비용 분석</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>핵심 요약:</strong> Requesty가 30일간 코딩 에이전트 트래픽을 분석한 결과, 개발자가 자리를 비운 사이 만료된 프롬프트 캐시를 재구축하는 비용이 Claude 전체 청구액의 23.1%, GPT의 9.3%를 차지했습니다. 기본 TTL 차이(Claude 5분 vs GPT 최소 30분) 때문에 5~30분 중단 구간의 재구축 비용이 각각 15.2% 대 0.8%로 벌어졌고, 중단 1회당 기대 비용은 약 34배 차이가 났습니다.</p>
+      <p class="hn-use"><strong>시사점 및 활용:</strong> 장시간 코딩 에이전트 세션을 운영할 때 사람 승인 대기가 5분을 넘기면 캐시 미스 폭탄이 발생하므로, TTL에 맞춘 하트비트 핑이나 컨텍스트 분리·모델 라우팅으로 비용을 통제합니다.</p>
+    </div>
+  </div>
+
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#03</span>
+      <a class="hn-link" href="https://news.hada.io/topic?id=38205" target="_blank" rel="noopener">Amazon Ergo: 빠르고 비용 효율적인 오픈 웨이트 모델</a>
+      <span class="hn-tag">news.hada.io · 오픈웨이트 LLM / 1.1T MoE 추론 모델·코딩 7개 벤치마크 1위·초당 400토큰</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>핵심 요약:</strong> Amazon이 기업용 에이전트와 소프트웨어 개발을 겨냥한 1.1조 파라미터 MoE 추론 모델 <code>Ergo</code>를 오픈 웨이트로 공개했습니다. 공개 코딩 벤치마크 7개에서 미국 오픈 웨이트 모델 중 1위를 차지했고 내부 실무 평가에서 GPT-5.5·Opus 4.8을 앞섰으며, Bedrock 기준 초당 400토큰 이상 출력과 100만 토큰당 입력 1달러·출력 3달러 가격을 제시했습니다.</p>
+      <p class="hn-use"><strong>시사점 및 활용:</strong> 온프레미스 파인튜닝이 필요한 기업용 코딩 에이전트나 고처리량 에이전트 워크플로우에서 비용 효율적인 오픈 웨이트 추론 후보로 벤치마크합니다.</p>
+    </div>
+  </div>
+
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#04</span>
+      <a class="hn-link" href="https://news.hada.io/topic?id=38203" target="_blank" rel="noopener">C++도 따라잡아야 한다 - 라이브러리와 패키지 도구부터</a>
+      <span class="hn-tag">news.hada.io · 언어 생태계·AI 코딩 / Rust Runvil 50일 개발 사례로 본 패키지·생태계 경쟁력</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>핵심 요약:</strong> Rust로 50일 만에 AI 프롬프트 런타임·추론 게이트웨이·플러그인·데스크톱 IDE(<code>Runvil</code>)를 구축한 경험을 바탕으로, C++이 현대 앱 개발에서 밀리는 핵심 원인을 메모리 안전성뿐 아니라 조합 가능한 라이브러리와 일관된 패키지 도구(Cargo급) 부재에서 찾았습니다. AI 코딩 에이전트 역시 부족한 생태계를 대신 만들기보다 기존 생태계의 일관성을 증폭시킨다고 지적합니다.</p>
+      <p class="hn-use"><strong>시사점 및 활용:</strong> AI 에이전트와 함께 신규 프로덕트를 빠르게 출하할 때 언어 자체 문법보다 패키지 매니저·테스트·빌드 표준화 수준을 기술 스택 선정 1순위로 둡니다.</p>
+    </div>
+  </div>
+
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#05</span>
+      <a class="hn-link" href="https://news.hada.io/topic?id=38201" target="_blank" rel="noopener">블랙프라이데이 직후, 주력으로 사용하던 Claude 모델 이용이 정지됐다</a>
+      <span class="hn-tag">news.hada.io · AI 인프라 리스크 / 회귀 테스트 오탐으로 주력 모델 정지·멀티 모델 페일오버 교훈</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>핵심 요약:</strong> 온라인 상점용 AI 고객지원 기업 Konvo AI가 문의가 폭증하는 블랙프라이데이 직후 Claude Opus 5.5 이용 정지를 겪은 사례입니다. 회귀 테스트 트래픽이 정책 위반 의심으로 24시간 내 해명 요구를 받았고, 몇 시간 만에 로그·코드를 포함한 해명을 보냈으나 일주일간 답변 없이 정지되면서 결국 전 호출을 다른 모델 계열로 긴급 전환해야 했습니다.</p>
+      <p class="hn-use"><strong>시사점 및 활용:</strong> 프로덕션 AI 서비스는 단일 모델·단일 추론 제공업체에 종속되지 않도록 평가·회귀 테스트 계정 분리 및 멀티 프로바이더 자동 페일오버 경로를 상시 유지합니다.</p>
+    </div>
+  </div>
+
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#06</span>
+      <a class="hn-link" href="https://news.hada.io/topic?id=38200" target="_blank" rel="noopener">암호화의 종말? ‘AI가 RSA를 깼다’는 소문은 어떻게 퍼졌나</a>
+      <span class="hn-tag">news.hada.io · 보안·양자암호 / Anthropic 격자 양자 알고리즘 연구의 실체와 SNS 과장 해독설 검증</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>핵심 요약:</strong> Scott Aaronson의 언급 이후 소셜미디어에 퍼진 “AI 기업이 2048비트 RSA를 해독했다”는 소문은 와전된 것으로, 실제 Anthropic 연구는 일부 격자 문제에 대한 순수 이론적 양자 알고리즘이었습니다. 해당 알고리즘 역시 현행 양자내성암호 표준(ML-KEM·ML-DSA)에 적용하면 기존 공격보다 오히려 더 많은 연산을 요구해 현실 보안에 즉각적 위협은 없습니다.</p>
+      <p class="hn-use"><strong>시사점 및 활용:</strong> 과장된 보안 속보에 즉흥적으로 대응하기보다 원문 논문의 실제 적용 파라미터와 필요 큐비트 수(수십억 논리 큐비트 등)를 대조해 암호화 마이그레이션 일정을 냉정히 관리합니다.</p>
+    </div>
+  </div>
+
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#07</span>
+      <a class="hn-link" href="https://news.hada.io/topic?id=38197" target="_blank" rel="noopener">가짜 Meta Ads Manager 앱들이 App Store 심사 통과, 두 앱은 Apple 검색 광고 최상단에 노출</a>
+      <span class="hn-tag">news.hada.io · 모바일 보안 / 원격 스위치·2FA 세션 쿠키 탈취·유사 사칭 앱 19종 발견</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>핵심 요약:</strong> 정상 업무 도구로 App Store 심사를 통과한 뒤 앱 업데이트 없이 원격 스위치로 가짜 Meta 로그인 화면을 띄우고, 인앱 브라우저에서 사용자가 2FA까지 완료한 실제 인증 세션 쿠키를 탈취하는 사칭 앱들이 적발됐습니다. 11월 30일~12월 1일에는 두 앱이 Apple 검색 광고 최상단에 노출됐고 10개국에서 19개의 유사 앱이 확인됐습니다.</p>
+      <p class="hn-use"><strong>시사점 및 활용:</strong> 기업 마케팅·광고 계정은 모바일 서드파티 앱 로그인을 금지하고, 공식 앱 번들 ID 확인 및 하드웨어 보안 키 기반 세션 바인딩으로 쿠키 탈취를 방어합니다.</p>
+    </div>
+  </div>
+
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#08</span>
+      <a class="hn-link" href="https://news.hada.io/topic?id=38195" target="_blank" rel="noopener">Show GN: 순수 Swift HTML5·Readability 패키지 OozooHTML과 웹 리더에서 분리한 Swift 패키지 3종</a>
+      <span class="hn-tag">news.hada.io · Show GN·Swift / WebKit·libxml2 없는 순수 Foundation HTML5 파서·Readability·GFM 변환</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>핵심 요약:</strong> iOS·macOS 오프라인 웹 리더 앱 Ribbonpage 개발 과정에서 추출·파싱 모듈을 3종의 SwiftPM 공개 저장소로 분리 공개한 사례입니다. 그중 <code>OozooHTML</code>은 WebKit·libxml2·JS 런타임 없이 Foundation만으로 WHATWG HTML5 토크나이저·트리 빌더, CSS 셀렉터, Mozilla Readability 0.6.0 포팅, Turndown + GFM 마크다운 변환까지 구현했습니다.</p>
+      <p class="hn-use"><strong>시사점 및 활용:</strong> Apple 플랫폼 앱이나 CLI에서 무거운 WebView 없이 웹 기사 본문을 추출해 오프라인 Markdown으로 저장하는 경량 파이프라인에 직접 조합해 씁니다.</p>
+    </div>
+  </div>
+
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#09</span>
+      <a class="hn-link" href="https://news.hada.io/topic?id=38191" target="_blank" rel="noopener">Cloudflare, System One 추출 모델 Clairic의 가중치 공개</a>
+      <span class="hn-tag">news.hada.io · 문서 AI·오픈웨이트 / 9B Clairic-flash·병렬 슬롯 추출·이미지·PDF 4페이지 동시 처리</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>핵심 요약:</strong> Cloudflare가 비정형 데이터 구조화 추출 모델 <code>Clairic</code> 개선판과 90억 매개변수 경량 버전 <code>Clairic-flash</code>를 Workers AI 및 Hugging Face 오픈 웨이트로 공개했습니다. 병렬 슬롯 자기회귀 생성으로 필드별 추출 정확도를 높였으며, 요청당 이미지·PDF를 합쳐 최대 4페이지까지 여러 페이지에 흩어진 표·품목 데이터를 행 단위로 묶어 추출합니다.</p>
+      <p class="hn-use"><strong>시사점 및 활용:</strong> 영수증·송장·계약서 등 다중 페이지 PDF에서 JSON 스키마로 정형 데이터를 뽑는 문서 파싱 파이프라인에 범용 VLM 대신 경량 특화 모델로 검토합니다.</p>
+    </div>
+  </div>
+
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#10</span>
+      <a class="hn-link" href="https://news.hada.io/topic?id=38189" target="_blank" rel="noopener">Hetzner Inference API - EU에서 호스팅하는 OpenAI 호환 AI 추론 API</a>
+      <span class="hn-tag">news.hada.io · AI 인프라·프라이버시 / EU 데이터센터·무보관 정책·GLM 5.3·Kolibri 1·BGE M3 종량제</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>핵심 요약:</strong> Hetzner가 자체 EU 데이터센터에서 오픈 웨이트 모델을 구동하는 OpenAI·Anthropic API 호환 종량제 추론 서비스(<code>Hetzner Inference API</code>)를 선보였습니다. 프롬프트와 응답을 저장하거나 학습에 쓰지 않는 데이터 무보관 정책(프롬프트 캐시용 RAM 임시 보관 후 자동 폐기) 아래 <code>GLM 5.3</code>, <code>GLM 5.3 Flash</code>, <code>Kolibri 1</code>, <code>BGE M3</code>를 제공합니다.</p>
+      <p class="hn-use"><strong>시사점 및 활용:</strong> GDPR·데이터 주권 요건 때문에 미국 클라우드 LLM API 사용이 어렵거나, 자체 GPU 클러스터 운영 없이 유럽 리전 오픈 모델 추론을 붙이고 싶을 때 대안으로 점검합니다.</p>
+    </div>
+  </div>
+</div>
+
+<h2 class="section-heading">3. 최신 논문 (AI · 신경과학 — 제목·초록 기반 리스트업)</h2>
+<div class="hn-list">
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#01</span>
+      <a class="hn-link" href="https://arxiv.org/abs/2611.35456" target="_blank" rel="noopener">Memryoshka: Adaptive-Fidelity Video Memory for Streaming VLMs</a>
+      <span class="hn-tag">[AI · HF Daily Papers]</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>초록 요약:</strong> 스트리밍 VLM에서 시각 토큰의 특징 차원 압축 내성을 활용해, 토큰을 중첩 비트스트림으로 저장하고 프레임·토큰·정밀도에 걸쳐 저장 용량을 동적 배분하는 학습 없는 적응형 정밀도 메모리 <code>Memryoshka</code>를 제안했습니다. 1시간 분량의 무손실 시각 토큰 대비 약 1,000배 적은 7.2MB 저장공간만으로 동일 프리필 예산에서 무제한 정밀도 메모리에 필적하는 평균 정확도를 달성했습니다.</p>
+    </div>
+  </div>
+
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#02</span>
+      <a class="hn-link" href="https://arxiv.org/abs/2611.41862" target="_blank" rel="noopener">Sampler Replay: Train The Sampler Not The Trainer in Reinforcement Learning with Verifiable Rewards</a>
+      <span class="hn-tag">[AI · HF Daily Papers]</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>초록 요약:</strong> 검증 가능한 보상 기반 강화학습(RLVR)에서 양자화·가중치 지연 등으로 발생하는 학습기-추론기 불일치(TIM)를 해결하기 위해, 테스트 시점의 샘플러 자체를 학습 대상으로 재정의하고 샘플러의 은닉 상태·로짓·라우팅 결정을 학습기 순전파에 재생하는 <code>Sampler Replay</code>를 제안했습니다. Score Centering이 로짓만 재생하는 특수 사례임을 수학적으로 증명하고 극심한 TIM 환경에서도 안정적 성능 향상을 입증했습니다.</p>
+    </div>
+  </div>
+
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#03</span>
+      <a class="hn-link" href="https://arxiv.org/abs/2611.41781" target="_blank" rel="noopener">Scaling Mixture-of-Experts Image Generators with Better Representations</a>
+      <span class="hn-tag">[AI · HF Daily Papers]</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>초록 요약:</strong> 시각 생성 MoE 모델이 전문가 수를 늘려도 성능이 정체되는 ‘희소성 천장(Sparsity Ceiling)’ 원인을 의미적으로 빈약한 픽셀 재구성·노이즈 제거 표현에서 찾고, 사전학습 비전 인코더 정렬 또는 의미 잠재 공간 생성을 결합한 <code>Repr-MoE</code>를 제시했습니다. ImageNet 256×256에서 밀집 모델 절반 FLOPs·4.1배 적은 에폭으로 가이던스 없는 FID 1.32(가이던스 0.98)를 달성했고 11.2B 중 10%만 활성화한 텍스트-이미지 모델도 고해상도 벤치마크를 앞섰습니다.</p>
+    </div>
+  </div>
+
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#04</span>
+      <a class="hn-link" href="https://arxiv.org/abs/2611.41420" target="_blank" rel="noopener">SuffiCE: Densifying Supervision for Context Compaction in Agentic Reinforcement Learning with Suffix-Compatibility Estimation</a>
+      <span class="hn-tag">[AI · HF Daily Papers]</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>초록 요약:</strong> 문맥 압축을 결합한 에이전트 강화학습이 희소 결과 보상만 받아 요약 오류와 결정 오류를 구분하지 못하는 신용 할당(credit assignment) 콜드 스타트 문제를 풀기 위해 <code>SuffiCE</code>를 제안했습니다. 요약을 지연 적용해 원본 문맥 기준 행동을 확보한 뒤 원본·압축 문맥 간 행동 우도 호환성 점수로 추가 감독 없는 국소 요약 보상을 계산해 기존 기준선을 모두 능가했습니다.</p>
+    </div>
+  </div>
+
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#05</span>
+      <a class="hn-link" href="https://arxiv.org/abs/2611.40161" target="_blank" rel="noopener">RevGuard: Transactional, Version-Bound Contracts for LLM Document Editing</a>
+      <span class="hn-tag">[AI · HF Daily Papers]</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>초록 요약:</strong> LLM 에이전트가 공유 문서를 편집할 때 읽기와 커밋 사이 작업 공간 변경으로 생기는 위험을 막기 위해, 자연어 지시를 불변의 버전 바인딩 편집 계약으로 컴파일하고 검증된 미리보기 상태만 원자적으로 커밋하는 트랜잭션 계층 <code>RevGuard</code>를 설계했습니다. LaTeX 저장소 144개 에피소드 및 900셀 교차 모델 스트레스 테스트에서 관리되지 않은 패칭·Git 3-way 병합이 백 건 이상 결함을 커밋한 반면 계약 프로토콜은 주입 결함 커밋 0건을 기록했습니다.</p>
+    </div>
+  </div>
+
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#06</span>
+      <a class="hn-link" href="https://arxiv.org/abs/2611.34785" target="_blank" rel="noopener">PersonaFactory: Stylistic User Prompt Augmentation with Synthetic Persona Bank</a>
+      <span class="hn-tag">[AI · HF Daily Papers]</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>초록 요약:</strong> 기존 LLM 기반 합성 사용자 프롬프트가 단조롭고 단일 언어적이라는 한계를 극복하기 위해 74만 개 이상의 구조화된 합성 페르소나 뱅크와 85개 언어·124만 건의 페르소나 스타일 대화 코퍼스를 생성하는 엔드투엔드 파이프라인 <code>PersonaFactory</code>를 구축했습니다. 구조화된 속성 기반 스타일 표현으로 의도 보존과 축별 스타일 제어를 높였으며 학습된 모델이 실제 사용자 프롬프트에서 명시적 지시 없이도 말투를 자연스럽게 적응시켰습니다.</p>
+    </div>
+  </div>
+
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#07</span>
+      <a class="hn-link" href="https://arxiv.org/abs/2611.41582" target="_blank" rel="noopener">Mixture of Looped Modalities</a>
+      <span class="hn-tag">[AI · HF Daily Papers]</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>초록 요약:</strong> 멀티모달 트랜스포머가 모든 모달리티를 동일한 깊이로 통과시키던 제약을 풀어, 각 모달리티 코어 가중치를 독립적인 루프 깊이 그리드에서 재사용하면서 조인트 어텐션으로 최신 상태를 공유하는 <code>MoLo</code>를 제안했습니다. 188M 파라미터 단일 체크포인트로 재학습 없이 루프 수를 조절하며 텍스트-이미지·이미지-텍스트를 모두 수행해 6B 이상 모델을 포함한 공개 텍스트-이미지 생성기 15종 중 13종보다 높은 평균 프롬프트 충실도를 보였습니다.</p>
+    </div>
+  </div>
+
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#08</span>
+      <a class="hn-link" href="https://arxiv.org/abs/2611.03617" target="_blank" rel="noopener">Tracing the Scientific Discovery Capacity of LLMs to Their Training Data</a>
+      <span class="hn-tag">[AI · HF Daily Papers]</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>초록 요약:</strong> LLM의 과학적 발견 역량을 미관측 확률 질량(missing probability mass) 문제로 정식화하고, 학습 중 단 한 번만 관측된 사실인 ‘모노팩트(monofacts)’ 비율이 모델의 발견 역량을 결정한다는 이론적 설명을 제시했습니다. 재료과학 및 조절 유전체학 데이터에서 모노팩트 비율을 직접 조작한 결과, 비율이 높을수록 더 많은 발견을 산출했으며 이 관계는 데이터 다양성만으로는 설명되지 않았습니다.</p>
+    </div>
+  </div>
+
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#09</span>
+      <a class="hn-link" href="https://arxiv.org/abs/2611.35150" target="_blank" rel="noopener">Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems</a>
+      <span class="hn-tag">[AI · arXiv cs.AI]</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>초록 요약:</strong> 외부 비신뢰 데이터가 동적 재계획에 반영되는 에이전트 환경에서 간접 프롬프트 인젝션을 차단하기 위해, 비신뢰 텍스트를 보지 않는 Planner-LLM, 권한 없이 읽기만 하는 Data-LLM, 신뢰 입력으로만 정책을 쓰는 Policy-LLM으로 역할을 분리한 <code>TRIDENT</code>를 제안했습니다. 결정론적 참조 모니터가 영향력 예산($\beta$)과 피드백 예산($\sigma$) 내에서 유한 범위 응답만 허용해 데이터 의존적 재계획을 유지하면서도 공격 영향력을 수학적으로 상한 제한합니다.</p>
+    </div>
+  </div>
+
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#10</span>
+      <a class="hn-link" href="https://arxiv.org/abs/2611.35273" target="_blank" rel="noopener">Creativity and Hallucinations Share Mechanisms in LLMs</a>
+      <span class="hn-tag">[AI · arXiv cs.AI]</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>초록 요약:</strong> LLM의 창의성과 환각(hallucination)이 동일한 내부 계산 메커니즘을 공유하는지 기계적 해석가능성과 인과 개입으로 규명했습니다. 창의성 지표 예측으로 국소화한 소수 컴포넌트를 선택적으로 약화시키자 동일 디코딩 조건에서 창의성 점수는 낮아진 반면 사실성 벤치마크 성능은 향상됐으며, 창의성 조향 방향과 환각 관련 방향이 모델 전반에서 강하게 정렬됨을 보였습니다.</p>
+    </div>
+  </div>
+
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#11</span>
+      <a class="hn-link" href="https://arxiv.org/abs/2611.41851" target="_blank" rel="noopener">Intrinsic timescale placement shapes temporal computation and learning in recurrent networks</a>
+      <span class="hn-tag">[신경과학 · arXiv q-bio.NC]</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>초록 요약:</strong> 순환 신경망에서 노드별 고유 시간척도(intrinsic timescale) 집합과 연결 구조를 고정한 채 배치 위치만 바꾸어도 유효 시간적 레퍼토리가 체계적으로 달라지며, 특히 느린 순환 고유모드(slow recurrent modes)와의 정렬이 시간적 연산과 학습 성능을 높이는 일반적 조직 좌표임을 보였습니다. 실제 인간 MEG 활동 시간척도 역시 구조적 커넥톰의 느린 모드와 양의 상관을 보이며 모델에 반영 시 더 넓은 시간적 레퍼토리를 생성했습니다.</p>
+    </div>
+  </div>
+
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#12</span>
+      <a class="hn-link" href="https://arxiv.org/abs/2611.41630" target="_blank" rel="noopener">Vortex-Like Patterns in Coupled-Oscillator Networks and Neuronal Networks</a>
+      <span class="hn-tag">[신경과학 · arXiv q-bio.NC]</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>초록 요약:</strong> 대뇌 피질을 단순 2D 격자 대신 일반 무방향 그래프 위상으로 다루기 위해 이산 호지 이론(discrete Hodge theory)에 기반한 일반화 와도 지표 ‘Hodge vorticity’를 도입했습니다. XY 모델·구조적 뇌 네트워크 시뮬레이션과 인간 기능 뇌영상 데이터에 적용한 결과, 과제 수행 중 신경 동역학이 휴지기보다 더 높은 와도와 호지 라플라시안 고유모드 기반 복잡도를 보였습니다.</p>
+    </div>
+  </div>
+
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#13</span>
+      <a class="hn-link" href="https://arxiv.org/abs/2611.40116" target="_blank" rel="noopener">Absent from the Brain or Absent from the Recording? Why Reverse Predictivity Alone Cannot Tell</a>
+      <span class="hn-tag">[신경과학 · arXiv q-bio.NC]</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>초록 요약:</strong> 뇌 기록으로 인공신경망 유닛을 예측하지 못할 때 “뇌에 해당 기전이 없다”고 해석하는 역예측성(reverse predictivity) 주장의 방법론적 맹점을 증명했습니다. 기록 길이가 아무리 길어도 측정 지점 수와 노이즈 한계 때문에 실제 뇌가 모델을 완전히 포함하고 있더라도 역점수가 낮게 나올 수 있으며, 원숭이 시각피질·인간 청취 데이터에서 1과의 편차 중 최소 73%가 기록 해상도 한계만으로도 설명됨을 보였습니다.</p>
+    </div>
+  </div>
+
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#14</span>
+      <a class="hn-link" href="https://arxiv.org/abs/2611.38947" target="_blank" rel="noopener">Curved geometry of collective neural activity across the mouse brain</a>
+      <span class="hn-tag">[신경과학 · arXiv q-bio.NC]</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>초록 요약:</strong> 마우스 39개 피질·피질하 영역의 자발 신경 활동에서 단일 레니(Rényi) 변형 매개변수로 전 차수 고차 상호작용을 포착하는 곡선형 신경망 모델을 적합했습니다. 시각 영역에서 가장 두드러지고 중뇌·전두엽에서는 평탄 극한에 가까운 전반적 음의 곡률을 확인해, 뇌 영역별 고차 집단 의존성의 기하학적 차이를 정량화했습니다.</p>
+    </div>
+  </div>
+
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#15</span>
+      <a class="hn-link" href="https://arxiv.org/abs/2611.38540" target="_blank" rel="noopener">Evaluating Neural Data Tokenizers: A Framework for Assessing Learned Representations of Spiking Activity</a>
+      <span class="hn-tag">[신경과학 · arXiv q-bio.NC]</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>초록 요약:</strong> 뇌 활동 파운데이션 모델의 첫 단계인 스파이킹 데이터 토크나이저를 재구성 충실도·하위 과제 유용성·교차 인스턴스 일반화·압축률 4대 기준과 7차원 지표로 체계 평가하는 프레임워크와 10개 공개 데이터셋 벤치마크를 구축했습니다. 다양한 이산·연속 토크나이저 비교 결과 재구성 품질과 하위 과제 유용성이 뚜렷이 괴리될 수 있음을 보이며 학습 파이프라인과 평가 스위트를 공개했습니다.</p>
+    </div>
+  </div>
+
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#16</span>
+      <a class="hn-link" href="https://www.biorxiv.org/content/10.1101/2024.10.12.618014v6" target="_blank" rel="noopener">Structured stabilization in recurrent neural circuits through inhibitory synaptic plasticity</a>
+      <span class="hn-tag">[신경과학 · bioRxiv]</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>초록 요약:</strong> 피질 회로의 억제성 스파이크 타이밍 의존 가소성(iSTDP) 규칙이 발화율 안정화와 동시에 상호 연결 E/I 쌍 또는 측면 억제 모티프를 자가 조직화하는 ‘구조화된 안정화’ 기전을 규명했습니다. 서로 다른 iSTDP 규칙을 따르는 두 억제 아집단을 1D 링 네트워크에 배치하자 멕시칸 햇 형태의 유효 연결과 시각피질의 맥락 조절·발달기 자발 모듈 활동이 창발했습니다.</p>
+    </div>
+  </div>
+
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#17</span>
+      <a class="hn-link" href="https://www.biorxiv.org/content/10.64898/2026.05.29.728767v2" target="_blank" rel="noopener">Neurofeedback enhances a neural signature of selective attention to speech in cocktail-party settings</a>
+      <span class="hn-tag">[신경과학 · bioRxiv]</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>초록 요약:</strong> 두 오디오북이 동시에 들리는 칵테일파티 환경에서 22초마다 시간 응답 함수(TRF)의 주의 민감 성분 N1 진폭을 시각적 뉴로피드백으로 제시하는 약 49분 훈련이 목표 발화 선택적 주의를 강화함을 보였습니다. 가짜 피드백 대조군과 달리 피드백 EEG 채널 특이적으로 목표 발화 N1이 증폭됐고, 우측 전두-중심 채널의 N1 향상은 실제 발화 이해도 점수와 상관관계를 보였습니다.</p>
+    </div>
+  </div>
+
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#18</span>
+      <a class="hn-link" href="https://www.biorxiv.org/content/10.64898/2026.11.24.769047v1" target="_blank" rel="noopener">Human iPSC-derived Olfactory Sensory Organoids model olfactory function and drug response</a>
+      <span class="hn-tag">[신경과학 · bioRxiv]</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>초록 요약:</strong> 혈액-뇌 장벽을 우회하는 비강 내 약물 전달이 인간 후각 신경 조직에 미치는 영향을 평가하기 위해, 3개월 분화 과정을 거쳐 후각 감각 뉴런·개재뉴런 마커와 인간 태아 비강 아틀라스 공유 전사 서명을 재현한 인간 iPSC 유래 후각 감각 오가노이드를 개발했습니다. 이 오가노이드는 자발적 전기 활동과 협응 네트워크 버스팅을 보였으며 교모세포종 키나아제 억제제(Dasatinib·Trametinib·Selumetinib) 노출에 따른 특이적 신경망 활동 변화를 포착했습니다.</p>
+    </div>
+  </div>
+
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#19</span>
+      <a class="hn-link" href="https://pubmed.ncbi.nlm.nih.gov/43117817/" target="_blank" rel="noopener">Attention uncovers distinct neuronal codes of subitizing and large number estimation in the primate prefrontal cortex.</a>
+      <span class="hn-tag">[신경과학 · PubMed · Proc Natl Acad Sci U S A]</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>초록 요약:</strong> 붉은털원숭이 전전두피질(PFC) 단일 뉴런 기록으로 4개 이하를 즉각 파악하는 수비타이징(subitizing)과 큰 수량 어림 추정의 신경 기반을 비교한 결과, 수비타이징은 별도 전용 시스템이 아니라 주의 집중에 의해 유도됨을 밝혔습니다. 수동 관찰 시 단일 연속 표상으로 합쳐지던 집단 신경 활동이 주의 요구 과제에서는 숫자 4 부근 경계를 기점으로 수비타이징과 추정 클러스터로 뚜렷이 분리됐습니다.</p>
+    </div>
+  </div>
+
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#20</span>
+      <a class="hn-link" href="https://pubmed.ncbi.nlm.nih.gov/43118236/" target="_blank" rel="noopener">Topological decoding of grid cell activity via path lifting to covering spaces.</a>
+      <span class="hn-tag">[신경과학 · PubMed · PLoS Comput Biol]</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>초록 요약:</strong> 내측 내후각피질 격자 세포(grid cells)의 주기적 토러스(toroidal) 신경 다양체 코드로부터 뇌가 물리 공간의 궤적을 어떻게 해독하는지 위상 데이터 분석(TDA)과 피복 공간(covering space) 경로 올림(path-lifting) 기법으로 제시했습니다. 연속 어트랙터 모델과 실제 기록 검증에서 외부 위치 정보나 학습 데이터 없이 단일 격자 세포 모듈만으로 국소 이동 경로를 아핀 변환 수준까지 재구성했습니다.</p>
+    </div>
+  </div>
+</div>
+
+<h2 class="section-heading">4. 최근 30일 커뮤니티 발굴 · 참신한 사이드 프로젝트 (Reddit · HN)</h2>
+<div class="hn-list">
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#01</span>
+      <a class="hn-link" href="https://news.ycombinator.com/item?id=50470488" target="_blank" rel="noopener">ZigZag — 유료 구독을 요구하는 300달러 자수 기계를 해방하기 위해 직접 만든 오픈소스 앱</a>
+      <span class="hn-tag">[HN]</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 300달러짜리 가정용 자수 기계의 기본 번들 소프트웨어 품질이 엉망인 데다 기능 이용에 유료 구독까지 요구하자, 블루투스 통신을 분석해 오픈소스 자수 제어 앱(<code>github.com/simpsoka/zigzag</code>)을 직접 만들어 공개한 프로젝트입니다.</p>
+      <p class="hn-use"><strong>커뮤니티 반응 및 활용:</strong> 743포인트·260댓글에서 “LLM 코딩 시대에 개인이 하드웨어 벤더의 구독제 횡포를 앱 하나씩 직접 무력화할 수 있음을 보여준 통쾌한 사례”라는 찬사와 함께 지원 기기 목록·프로토콜 표준화 문의가 이어졌습니다.</p>
+    </div>
+  </div>
+
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#02</span>
+      <a class="hn-link" href="https://news.ycombinator.com/item?id=50681616" target="_blank" rel="noopener">TinySFO — 실제 항공기·관제 교신·AirTrain·BART까지 브라우저에 구현한 초소형 샌프란시스코 공항</a>
+      <span class="hn-tag">[HN]</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 베이 지역 출신 개발자가 제2의 고향 같던 샌프란시스코 국제공항(SFO)에 바치는 오마주로 제작한 브라우저 라이브 미니어처 시뮬레이션(<code>tinysfo.com</code>)입니다. 실시간 비행기 위치와 실제 ATC 교신 오디오, 항공사 커스텀 도색, 공항 내 AirTrain·BART 열차와 다수의 이스터 에그를 구름 낀 날씨 효과와 함께 감상할 수 있습니다.</p>
+      <p class="hn-use"><strong>커뮤니티 반응 및 활용:</strong> 625포인트·186댓글에서 “수익화가 불가능한 취미형 인터랙티브 디오라마를 AI 보조 개발 덕분에 몇 주 만에 완성한 매력적 사례”, “구름 사이로 비행기가 착륙하는 디테일이 일품”이라는 호응을 얻었습니다.</p>
+    </div>
+  </div>
+
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#03</span>
+      <a class="hn-link" href="https://news.ycombinator.com/item?id=50428907" target="_blank" rel="noopener">Watched.earth — 지난 7일간 내 머리 위를 지나간 1.7만 개 위성과 실제 촬영 사진을 보여주는 웹 탐색기</a>
+      <span class="hn-tag">[HN]</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 지구 상 아무 지명을 입력하면 브라우저 내에서 CelesTrak 카탈로그의 17,000여 개 궤도 물체를 GPU로 케플러 방정식·SGP4 계산을 돌려 0.5초 만에 통과 이력을 찾고, 실제 Sentinel-2·Landsat·NASA 위성 촬영 이미지까지 불러와 연결해 주는 위성 추적기(<code>watched.earth</code>)입니다.</p>
+      <p class="hn-use"><strong>커뮤니티 반응 및 활용:</strong> 503포인트·89댓글에서 공간정보(GIS) 엔지니어와 백패킹 여행자들이 “기존 Copernicus 포털보다 훨씬 직관적으로 특정 장소의 최신 위성 촬영 사진과 궤적 스캔 라인을 확인할 수 있다”고 호평했습니다.</p>
+    </div>
+  </div>
+
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#04</span>
+      <a class="hn-link" href="https://news.ycombinator.com/item?id=50667726" target="_blank" rel="noopener">bouncemarket — 떨어지는 공이 왼쪽/오른쪽 어디로 튈지 실시간 호가로 베팅하는 예측 시장 게임</a>
+      <span class="hn-tag">[HN]</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 초기 위치의 미세한 차이가 결과를 바꾸는 결정론적 서버 물리 시뮬레이션을 SSE로 스트리밍하면서, 플레이어가 공의 낙하 지점(Left/Right)을 실시간 예측 시장처럼 매수·매도하는 기발한 웹 게임(<code>bouncemarket.minhanhday.com</code>)입니다. 접속자가 5명 이하일 때는 규칙 기반 AI 트레이더 봇들이 유동성을 공급합니다.</p>
+      <p class="hn-use"><strong>커뮤니티 반응 및 활용:</strong> 431포인트·149댓글에서 “단순하지만 중독성 있는 천재적 아이디어”, “곧 거래 봇이 등장할 것 같다”는 반응과 함께 라운드 리플레이 공유 링크 및 초반 튜토리얼 개선 피드백이 오갔습니다.</p>
+    </div>
+  </div>
+
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#05</span>
+      <a class="hn-link" href="https://news.ycombinator.com/item?id=50599762" target="_blank" rel="noopener">Worker755 — 플레이어가 직접 LLM의 서브에이전트(subagent)가 되어 일을 처리하는 역전 풍자 게임</a>
+      <span class="hn-tag">[HN]</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 사람이 AI 에이전트에게 지시를 내리는 대신, 플레이어 자신이 LLM 오케스트레이터의 하위 ‘서브에이전트’로 고용돼 프롬프트 지시를 수행하는 유쾌한 역전 콘셉트의 게임(<code>github.com/gulivan/worker755</code>)입니다.</p>
+      <p class="hn-use"><strong>커뮤니티 반응 및 활용:</strong> 363포인트·90댓글에서 “낮에는 회사에서 LLM 조종사로 일하고 퇴근해 이 게임을 켜면 내가 서브에이전트가 되는 아이러니 때문에 차마 못 하겠다”, “미래를 예언하는 듯하다”는 재치 있는 공감이 쏟아졌습니다.</p>
+    </div>
+  </div>
+
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#06</span>
+      <a class="hn-link" href="https://github.com/sourpatchdad/patchboard" target="_blank" rel="noopener">Patchboard — 중지된 컨테이너·백업 실패를 최상단에 띄워 원클릭 복구하는 문제 중심 홈랩 대시보드</a>
+      <span class="hn-tag">[Reddit]</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> <code>r/selfhosted</code> 신규 프로젝트 메가쓰레드에 공개된 TypeScript·PostgreSQL 기반 AGPL-3.0 셀프호스팅 대시보드(44스타)입니다. Docker 소켓과 Sonarr·Radarr·Jellyfin·Home Assistant·TrueNAS·Immich 등 68종 연동을 읽어 정상 아이콘을 나열하는 대신 고장 난 컨테이너, 꽉 찬 스토리지, 실패한 백업을 맨 위로 끌어올려 재시작·롤백·실시간 로그 확인을 원클릭으로 제공합니다.</p>
+      <p class="hn-use"><strong>커뮤니티 반응 및 활용:</strong> <code>r/selfhosted</code>에서 기존 정적 시작 페이지(Homepage·Heimdall)의 기존 <code>services.yaml</code>을 그대로 파싱하면서 유휴 RAM 50MB대의 경량 풋프린트로 ‘운영 장애 감지’까지 해결해 주는 실용 대안으로 호응을 얻었습니다.</p>
+    </div>
+  </div>
+
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#07</span>
+      <a class="hn-link" href="https://github.com/TalkBarApp/TalkBar" target="_blank" rel="noopener">TalkBar — 회의 봇 초대 없이 Parakeet·Pyannote·llama.cpp로 100% 로컬 처리하는 AI 회의 비서</a>
+      <span class="hn-tag">[Reddit]</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> PasteBar 개발자가 <code>r/LocalLLaMA</code> 프로젝트 쇼케이스 메가쓰레드에 공개한 macOS(Apple Silicon)·Windows용 로컬 우선 회의 녹취·노트 앱입니다. WebRTC AEC3 에코 제거로 마이크와 시스템 오디오를 동시 캡처해 Parakeet V3·Whisper(25개 언어) 전사, Pyannote 최대 8인 화자 분리, 내장 <code>llama.cpp</code>(Qwen·Gemma·Ministral) 요약, BGE-M3+LanceDB 기반 과거 회의·PDF 인용 검색까지 오프라인으로 수행합니다.</p>
+      <p class="hn-use"><strong>커뮤니티 반응 및 활용:</strong> <code>r/LocalLLaMA</code>에서 클라우드 회의 봇을 통화방에 들이기 꺼려지는 사내 회의나 기밀 미팅을 2~7GB VRAM 예산의 로컬 오픈웨이트 모델만으로 자급자족할 수 있는 올인원 데스크톱 스택으로 주목받았습니다.</p>
+    </div>
+  </div>
+
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#08</span>
+      <a class="hn-link" href="https://github.com/koehntopp/tagwright" target="_blank" rel="noopener">Tagwright — Docker에서 돌아가는 Discogs·MusicBrainz·AcoustID 연동 FLAC/MP3 웹 태거</a>
+      <span class="hn-tag">[Reddit]</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> <code>r/selfhosted</code>에 소개된 Python(GPL-3.0) 기반 Docker 웹 음원 태거 및 라이브러리 정리 도구입니다. 로컬 FLAC·MP3 컬렉션을 스캔해 Discogs·MusicBrainz 릴리스와 매칭하고, AcoustID 오디오 지문 식별, 일반·동기화 가사(LRC) 수집, ReplayGain 및 다이내믹 레인지 계산 후 지정 폴더 구조로 깔끔하게 정리해 줍니다.</p>
+      <p class="hn-use"><strong>커뮤니티 반응 및 활용:</strong> <code>r/selfhosted</code>의 Navidrome·Jellyfin 등 자가 호스팅 음악 서버 운영자들 사이에서 별도 데스크톱 GUI 프로그램 없이 NAS 브라우저 창에서 무손실 음원 메타데이터를 일괄 정제하는 도구로 관심을 끌었습니다.</p>
+    </div>
+  </div>
+</div>
