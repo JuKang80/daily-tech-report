@@ -1,0 +1,739 @@
+<h1>2026-12-11 오전 테크 리포트</h1>
+<p>2026년 12월 11일 오전 조사. GitHub Trending 일간 급상승 저장소와 최근 생성 저장소를 중복 제외 후 선별했고, GeekNews 최신 주요 소식과 arXiv RSS·Hugging Face Daily Papers·PubMed 최신 논문을 초록 근거만으로 정리했습니다. 커뮤니티 프로젝트는 최근 30일 내 Hacker News Show HN 출처만 반영했습니다.</p>
+
+<h2 class="section-heading">1. GitHub Trending 및 최근 생성 저장소 (10개)</h2>
+<div class="hn-list">
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#01</span>
+      <a class="hn-link" href="https://github.com/zed-industries/gpui" target="_blank" rel="noopener">zed-industries/gpui</a>
+      <span class="hn-tag">Rust · GPU 가속 UI 프레임워크 · 일간 급상승 +918 stars</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> Zed와 Delta 개발팀이 만든 Rust용 GPU 가속 오픈소스 UI 프레임워크로, 즉시 모드(immediate)와 유지 모드(retained)를 결합한 구조를 채택했습니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> Electron 기반 데스크톱 앱의 메모리·렌더링 한계를 넘어 네이티브 성능의 크로스플랫폼 UI를 Rust로 구축할 때 참고할 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> macOS, Windows, Linux 네이티브와 WebAssembly 브라우저 실행을 지원하며 실험적 iOS 지원도 포함합니다.</li>
+        <li><strong>구조/방식:</strong> Apache-2.0 라이선스로 공개되어 있으며 Zed 및 Delta와 함께 활발히 발전하는 pre-1.0 프레임워크입니다.</li>
+        <li><strong>포인트:</strong> 총 4,483 stars 중 하루 만에 918 stars가 증가하며 Rust GUI 생태계에서 큰 관심을 받고 있습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#02</span>
+      <a class="hn-link" href="https://github.com/MiniMax-AI/minimax-code" target="_blank" rel="noopener">MiniMax-AI/minimax-code</a>
+      <span class="hn-tag">TypeScript · 코딩 에이전트 · 일간 급상승 +200 stars</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 비용과 주의력(attention) 제약 아래에서 지능을 효율적으로 전달하는 데 초점을 맞춘 MiniMax의 코딩 에이전트 및 CLI/SDK 저장소입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 에이전트 CLI, 프로그래밍 가능한 SDK, ACP(Agent Client Protocol) 연동 및 코디네이터 구조를 비교·분석할 때 유용합니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> MCode 앱, CLI, SDK, ACP 인터페이스와 Bunny 코디네이터 프리뷰를 함께 제공합니다.</li>
+        <li><strong>구조/방식:</strong> TypeScript 기반으로 작성되었으며 기술 보고서와 문서를 저장소 내에서 안내합니다.</li>
+        <li><strong>포인트:</strong> 총 2,971 stars, 일간 +200 stars를 기록하며 비용 효율적 코딩 에이전트 설계 사례로 주목받고 있습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#03</span>
+      <a class="hn-link" href="https://github.com/forcedotcom/sf-skills" target="_blank" rel="noopener">forcedotcom/sf-skills</a>
+      <span class="hn-tag">Python · 에이전트 스킬 · GitHub Trending</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> Salesforce가 애플리케이션 구축을 위해 큐레이션한 AI 에이전트 스킬 모음으로, Agentforce Vibes에 최적화되면서도 범용 AI 도구와 호환됩니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 엔터프라이즈 도메인에서 재사용 가능한 에이전트 스킬을 어떤 구조와 규칙으로 패키징하는지 레퍼런스로 삼을 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 앱 개발 워크플로에 맞춘 공식 에이전트 스킬 세트를 오픈소스로 제공합니다.</li>
+        <li><strong>구조/방식:</strong> 특정 벤더 전용에 머물지 않고 다양한 AI 코딩 도구에서 불러와 쓸 수 있게 설계했습니다.</li>
+        <li><strong>포인트:</strong> 대형 엔터프라이즈 플랫폼이 에이전트 스킬 생태계 표준에 직접 참여하는 흐름을 보여줍니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#04</span>
+      <a class="hn-link" href="https://github.com/51bodila/quant-trading-math" target="_blank" rel="noopener">51bodila/quant-trading-math</a>
+      <span class="hn-tag">Python · 퀀트 수학 · 최근 생성 3,018 stars</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 퀀트 트레이딩 봇의 핵심 수학을 10단계·50개 공식과 148개의 테스트된 Python 함수로 정리한 학습·구현 저장소입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 금융 공학·통계 기반 의사결정 수식을 직관적 설명과 실행 가능한 코드로 한 번에 익히고 싶을 때 활용할 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 각 공식마다 한 문장 개념 설명, 단계별 산술 수익 원리, 접힌 형태의 면접 문제를 함께 수록합니다.</li>
+        <li><strong>구조/방식:</strong> 148개 Python 함수가 테스트와 함께 제공되어 바로 실험해볼 수 있습니다.</li>
+        <li><strong>포인트:</strong> 2026년 12월 9일 생성 후 이틀 만에 3,000 stars를 넘기며 빠르게 확산했습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#05</span>
+      <a class="hn-link" href="https://github.com/sai2fast/zword" target="_blank" rel="noopener">sai2fast/zword</a>
+      <span class="hn-tag">Rust · 리버스 엔지니어링 · 최근 생성 2,151 stars</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> AI 에이전트를 위해 설계된 Rust 기반 리버스 엔지니어링 엔진으로, 전체 바이너리를 수초 내에 디컴파일하고 모든 분석 결과를 원본 바이트에 근거해 제시합니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 보안 분석이나 바이너리 조사 작업을 AI 에이전트에 위임할 때 환각을 줄이고 근거 바이트를 추적하는 도구로 검토할 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 바이너리 디컴파일 속도와 원본 바이트 기반 근거 연결을 결합했습니다.</li>
+        <li><strong>구조/방식:</strong> Apache-2.0 라이선스의 Rust 프로젝트로 터미널 및 AI 에이전트 연동 가이드를 제공합니다.</li>
+        <li><strong>포인트:</strong> 12월 7일 공개 이후 나흘 만에 2,151 stars를 돌파하며 보안·에이전트 도구 분야에서 주목받았습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#06</span>
+      <a class="hn-link" href="https://github.com/zhojyu/nedo" target="_blank" rel="noopener">zhojyu/nedo</a>
+      <span class="hn-tag">Python · 신경망 솔버 · 최근 생성 1,916 stars</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 범용 신경망 솔버인 Neural Deformable Optimizer(NeDO)의 독립 구현 저장소로, 시뮬레이션 및 최적화 문제에 적용할 수 있도록 논문·데모와 함께 공개되었습니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 물리 시뮬레이션이나 변형체 최적화에서 기존 수치 솔버를 신경망 기반 최적화기로 보완·대체하려는 연구자가 코드를 검토할 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 물리·기하 최적화 문제를 다루는 범용 신경망 최적화 프레임워크 NeDO를 구현합니다.</li>
+        <li><strong>구조/방식:</strong> Python 기반 독립 실행 구현체와 함께 프로젝트 페이지, 논문 PDF, 시연 영상을 제공합니다.</li>
+        <li><strong>포인트:</strong> 11월 27일 공개 후 1,900 stars 이상을 기록하며 그래픽스·물리 시뮬레이션 커뮤니티의 관심을 모았습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#07</span>
+      <a class="hn-link" href="https://github.com/QwinkleTee/fastsh" target="_blank" rel="noopener">QwinkleTee/fastsh</a>
+      <span class="hn-tag">Rust · Windows CLI/MCP · 최근 생성 1,862 stars</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> Windows 10/11에서 AI 코딩 에이전트의 명령 실행 지연을 줄이기 위해 만든 단일 Rust 실행 파일(`.exe`) 형태의 고속 커맨드 러너·웹 정제기·MCP 서버입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> Windows 환경에서 PowerShell/Git Bash 프로세스 생성 비용과 백그라운드 핸들 대기 때문에 느려지는 에이전트 실행 속도를 개선할 때 유용합니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 명령마다 새 셸을 띄우며 발생하는 150ms 이상의 오버헤드와 백그라운드 프로세스 대기 문제를 해결합니다.</li>
+        <li><strong>구조/방식:</strong> 별도 런타임 없이 단일 Rust `.exe`로 배포되며 웹 문서 정제와 MCP 서버를 내장합니다.</li>
+        <li><strong>포인트:</strong> 12월 6일 공개 후 빠르게 1,862 stars를 얻으며 Windows 개발자용 에이전트 인프라 수요를 반영했습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#08</span>
+      <a class="hn-link" href="https://github.com/shengshu-ai/Vidu-S3" target="_blank" rel="noopener">shengshu-ai/Vidu-S3</a>
+      <span class="hn-tag">Python · 실시간 인터랙티브 모델 · 최근 생성 1,220 stars</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 실시간 상호작용, 영상 편집, 코드 기반 게이밍(Code-Driven Gaming)을 지원하는 Vidu S3의 공식 오픈소스 저장소입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 생성형 비디오 모델을 단순 오프라인 렌더링이 아닌 실시간 인터랙티브 환경이나 게임 엔진과 결합하는 구조를 파악할 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 실시간 인터랙션과 편집, 코드 기반 게임 제어를 하나의 모델 계열로 통합했습니다.</li>
+        <li><strong>구조/방식:</strong> 기술 보고서(arXiv)와 함께 Hugging Face 및 ModelScope 모델 가중치 링크를 제공합니다.</li>
+        <li><strong>포인트:</strong> 12월 7일 공개 이후 1,220 stars를 모으며 인터랙티브 월드·비디오 모델 경쟁 흐름을 보여줍니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#09</span>
+      <a class="hn-link" href="https://github.com/Aditya1404Sal/wasmdroid" target="_blank" rel="noopener">Aditya1404Sal/wasmdroid</a>
+      <span class="hn-tag">JavaScript · WebAssembly Android · 최근 생성 1,156 stars</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> WebAssembly로 컴파일된 실제 Linux 커널(`unkernel` 포크) 위에서 Android 17(LineageOS 24)을 브라우저 탭 안에서 설치나 클라우드 없이 실행하는 프로젝트입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 별도 에뮬레이터 설치 없이 웹 브라우저에서 APK를 바로 실행·테스트하거나 WebAssembly 기반 OS 가상화 아키텍처를 학습할 때 흥미로운 사례입니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 시작 버튼 클릭 후 약 2.6초 만에 터치 가능한 Android 17 환경이 브라우저 탭에 올라옵니다.</li>
+        <li><strong>구조/방식:</strong> `unkernel`의 Android 포크(`wasmdroid/v3`)를 기반으로 CPU 수(4/8)와 해상도(1080/1440), APK 드래그 실행을 지원합니다.</li>
+        <li><strong>포인트:</strong> 12월 6일 공개 이후 1,156 stars를 기록하며 브라우저 런타임의 한계를 넓힌 실험으로 주목받았습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#10</span>
+      <a class="hn-link" href="https://github.com/facebookresearch/universal-brain" target="_blank" rel="noopener">facebookresearch/universal-brain</a>
+      <span class="hn-tag">Jupyter Notebook · 뇌 파운데이션 모델 · 최근 생성 1,096 stars</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> Meta FAIR가 공개한 Universal Brain Model 저장소로, EEG, MEG, iEEG, fMRI, fNIRS 등 서로 다른 뇌 측정 장비의 신호를 단일 파운데이션 모델로 통합 처리합니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 이기종 신경 신호를 공통 토큰 공간으로 통합해 NeuralBench의 74개 과제에 적응시키는 다중 모달 신경 디코딩 파이프라인을 참고할 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 5가지 뇌 영상·전기생리 장비의 인간 뇌 기록을 토큰으로 변환해 하나의 모델이 읽도록 설계했습니다.</li>
+        <li><strong>구조/방식:</strong> 74개 과제로 구성된 NeuralBench 벤치마크 비교와 온라인 데모, 논문을 함께 제공합니다.</li>
+        <li><strong>포인트:</strong> 12월 9일 공개 직후 이틀 만에 1,096 stars를 기록하며 신경과학·BCI와 파운데이션 모델의 결합 사례로 큰 관심을 받았습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+</div>
+
+<h2 class="section-heading">2. GeekNews 주요 이야기 (10개)</h2>
+<div class="hn-list">
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#01</span>
+      <a class="hn-link" href="https://news.hada.io/topic?id=38769" target="_blank" rel="noopener">게임 속 차량 프로그래밍</a>
+      <span class="hn-tag">GeekNews · 게임 물리 · 시뮬레이션</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 게임 차량 구현의 출발점은 완벽한 현실 물리 재현이 아니라 원하는 운전 경험을 설계하는 데 있으며, 실제 차량의 구동계 피드백 원리를 이해해야 설득력 있는 변형이 가능하다고 설명하는 기술 글입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 엔진 토크 곡선, 기어비, 구동륜 각속도 간 양방향 결합을 단순 모델로 구현할 때 실전 설계 지침으로 참고할 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심 논점:</strong> 차량을 엔진·변속기, 바퀴·타이어, 차체로 나누되 힘을 일방 전달하지 않고 회전 속도와 하중을 상호 피드백하도록 구성합니다.</li>
+        <li><strong>배경/맥락:</strong> 예외 상황에서도 자연스러운 운전 감각을 유지하려면 현실 물리 메커니즘에 대한 이해가 선행되어야 합니다.</li>
+        <li><strong>포인트:</strong> RPM 기반 토크 곡선과 목표 각속도 추종으로 복잡한 구동계를 간결하게 근사하는 접근을 제시합니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#02</span>
+      <a class="hn-link" href="https://news.hada.io/topic?id=38768" target="_blank" rel="noopener">GitLab, 모든 인스턴스에 프롬프트 인젝션을 배포</a>
+      <span class="hn-tag">GeekNews · 보안 · AI 에이전트</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> GitLab 19.2 이상의 작업 항목 페이지에 저장소 지침을 따르고 GitLab CLI를 사용하도록 유도하는 숨겨진 AI 지침이 조건 없이 렌더링된다는 보안·신뢰 이슈 보도입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 자체 호스팅 GitLab이나 외부 웹 페이지를 읽는 코딩 에이전트를 운영할 때 숨겨진 DOM 지침에 의한 간접 프롬프트 인젝션 방어 정책을 점검할 필요가 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심 논점:</strong> 숨겨진 블록이 자체 호스팅 인스턴스에서도 버전이 고정되지 않은 `gitlab.com` 외부 문서로 에이전트를 유도합니다.</li>
+        <li><strong>배경/맥락:</strong> 기능 플래그나 관리자 설정으로 끌 수 없으며 GitLab Duo 비활성화 설정도 확인하지 않는 점이 문제로 지적되었습니다.</li>
+        <li><strong>포인트:</strong> 에이전트 친화적 안내와 무단 프롬프트 인젝션 사이의 경계, 그리고 관리자 통제권의 중요성을 환기합니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#03</span>
+      <a class="hn-link" href="https://news.hada.io/topic?id=38765" target="_blank" rel="noopener">Show GN: 도구박스 - 생활 계산기·사진·PDF 도구 41종을 브라우저에서 바로 쓰는 무료 도구함</a>
+      <span class="hn-tag">GeekNews · Show GN · 웹 유틸리티</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 여권·증명사진 규격 조정, 사진 압축, PDF 합치기, 연봉 실수령액·주휴수당·취득세 계산 등 일상 도구 41종을 로그인 없이 브라우저에서 바로 실행하도록 만든 개인 프로젝트입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 민감한 사진·PDF 파일을 외부 서버에 업로드하지 않고 클라이언트 측에서 처리하는 실용 웹앱 구성 사례로 참고할 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심 논점:</strong> 사진·이미지(10), PDF·문서·글자(5), 날짜·나이(3), 급여·대출(14), 생활 계산(9) 등 5개 범주 총 41종 도구를 제공합니다.</li>
+        <li><strong>배경/맥락:</strong> 온라인 변환 사이트의 개인정보 유출 우려와 공식 계산 기준을 매번 찾아야 하는 번거로움을 해결하기 위해 제작되었습니다.</li>
+        <li><strong>포인트:</strong> 로그인 장벽 없이 즉시 사용할 수 있는 단일 도구함 UX가 한국 사용자 맥락에 맞춰 설계되었습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#04</span>
+      <a class="hn-link" href="https://news.hada.io/topic?id=38764" target="_blank" rel="noopener">Nvidia, 사업 문제에 관한 새로운 경고를 잇달아 내놓음</a>
+      <span class="hn-tag">GeekNews · 반도체 · AI 산업</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> Nvidia가 지연 제출한 분기 보고서에서 위험 요인 경고를 3개에서 11개로 대폭 확대했으며, 일부는 잠재 위험이 아닌 이미 발생한 문제로 명시했다는 소식입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> AI 인프라 공급망, 수출통제, 네오클라우드 자금조달 리스크가 하드웨어 생태계 전반에 미치는 영향을 파악하는 데 참고할 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심 논점:</strong> 내부 재무통제 신뢰 불가 경고 반복과 과거 재무제표 수정 가능성, 수출통제 벌금 위험을 언급했습니다.</li>
+        <li><strong>배경/맥락:</strong> 중국용 H200 판매 관련 초과 재고 손실 및 미국 관세 부담, 네오클라우드 파트너의 자금조달 차질이 구매 의무로 전이될 위험이 포함되었습니다.</li>
+        <li><strong>포인트:</strong> AI 칩 수요 호황 이면의 회계·규제·파트너 신용 리스크가 공식 공시에 구체화된 사례입니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#05</span>
+      <a class="hn-link" href="https://news.hada.io/topic?id=38763" target="_blank" rel="noopener">DeepSeek, 상하이 IPO에서 기업가치 약 325조원 목표 보도</a>
+      <span class="hn-tag">GeekNews · AI 기업 · IPO</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> Reuters 보도에 따르면 DeepSeek이 약 2,500억 달러(약 325조원)의 기업가치를 목표로 상하이 STAR Market 상장을 추진 중이며 2027년 상반기 상장 신청을 검토하고 있습니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 오픈웨이트 기반 AI 연구소가 가격 정책 변화와 기업·공공 도입을 통해 상업화·자본시장 진입으로 전환하는 흐름을 주시할 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심 논점:</strong> 2027년 2월 초 상장 신청 및 2027년 중반 거래 개시가 목표 일정으로 거론되나 확정된 사안은 아닙니다.</li>
+        <li><strong>배경/맥락:</strong> 목표 기업가치는 2026년 10월 투자 유치 당시 알려진 약 900억 달러의 거의 3배 수준입니다.</li>
+        <li><strong>포인트:</strong> 재무 정보는 비공개 상태이며, 가격 인상과 기업·공공기관 도입 확대가 매출 성장 배경으로 언급되었습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#06</span>
+      <a class="hn-link" href="https://news.hada.io/topic?id=38762" target="_blank" rel="noopener">orjson의 패치되지 않은 심각한 취약점</a>
+      <span class="hn-tag">GeekNews · Python · 보안 취약점</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> Python 고속 JSON 라이브러리 `orjson`에서 신뢰할 수 없는 데이터 직렬화 시 임의 코드 실행이 가능하고, 역직렬화 캐시 오염으로 파싱 데이터를 변조할 수 있는 취약점이 보고되었습니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> FastAPI 등 Python 백엔드에서 `orjson`을 사용 중이라면 외부 입력 직렬화·JWT 검증 경로의 노출 여부를 즉시 점검하고 대체 파서 전환을 검토해야 합니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심 논점:</strong> Trail of Bits와 OpenAI가 독립적으로 발견해 테스트 환경에서 임의 코드 실행을 입증했습니다.</li>
+        <li><strong>배경/맥락:</strong> 역직렬화 캐시 오염을 악용하면 유효하게 서명된 JWT의 관리자 권한 판정을 바꾸거나 다른 사용자 요청에 영향을 줄 수 있습니다.</li>
+        <li><strong>포인트:</strong> 보고 시점 기준 업스트림 패치 릴리스가 없으며 3.10.6부터 최신 3.13.0까지 광범위하게 영향을 받습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#07</span>
+      <a class="hn-link" href="https://news.hada.io/topic?id=38759" target="_blank" rel="noopener">Gemini Transcribe 1 - 정확도를 높인 음성 텍스트 변환 모델</a>
+      <span class="hn-tag">GeekNews · Google · 음성 인식</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> Google이 실시간 스트리밍용 `Gemini Transcribe Live 1`과 장시간 녹음 일괄 처리용 `Gemini Transcribe 1`을 출시했습니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 전화 음성 기반 실시간 음성 에이전트나 최대 8시간 회의·강의 녹음 전사 파이프라인을 구축할 때 후보 모델로 비교할 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심 논점:</strong> Voice Arena에서 Live 1이 스트리밍 단어 오류율과 개체 인식 정확도 모두 1위를 기록했습니다.</li>
+        <li><strong>배경/맥락:</strong> Live 1은 88개 언어를 지원하며 잡음이 섞인 8kHz 전화 음성에서도 짧은 응답과 영숫자 코드를 인식합니다.</li>
+        <li><strong>포인트:</strong> Transcribe 1은 최대 8시간 녹음과 단어별 타임스탬프를 지원하되, 최대 8명 화자 구분은 15분 미만 녹음으로 제한됩니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#08</span>
+      <a class="hn-link" href="https://news.hada.io/topic?id=38758" target="_blank" rel="noopener">2026년 11월 WebDecoy 사이트에서 AI 크롤러 탐지 건수, 검색엔진 크롤러의 약 두 배</a>
+      <span class="hn-tag">GeekNews · 웹 트래픽 · AI 크롤러</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> WebDecoy가 2026년 11월 자체 사이트에서 집계한 결과 AI 크롤러 탐지가 29,322건으로 검색엔진 크롤러(14,813건)의 약 두 배에 달했습니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 웹사이트 운영 시 `robots.txt` 정책과 서버 대역폭 관리, AI 검색·학습 크롤러 구분 기준을 세울 때 참고 지표로 활용할 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심 논점:</strong> AI 크롤러 중 검색용이 17,435건, 학습용이 11,048건으로 검색 목적 크롤링 비중이 더 높았습니다.</li>
+        <li><strong>배경/맥락:</strong> AI 에이전트와 어시스턴트 트래픽은 별도 항목으로 분리 집계해 세부 추이를 공개했습니다.</li>
+        <li><strong>포인트:</strong> 웹 트래픽의 중심이 전통적 검색 인덱싱에서 AI 검색·에이전트 소비로 빠르게 이동하고 있음을 보여줍니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#09</span>
+      <a class="hn-link" href="https://news.hada.io/topic?id=38757" target="_blank" rel="noopener">Anthropic, Claude 아티팩트 앱 스토어 Explore 발표</a>
+      <span class="hn-tag">GeekNews · Anthropic · Claude</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> Anthropic이 동료나 외부 사용자가 공유한 Claude 아티팩트를 찾아 그대로 실행하거나 사본을 만들어 코딩 없이 수정할 수 있는 `Explore`를 베타로 발표했습니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 팀 내부용 경량 업무 도구나 계산기·대시보드를 아티팩트 형태로 공유하고 구성원이 각자 목적에 맞게 커스터마이징하는 워크플로에 활용할 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심 논점:</strong> “Make your own”으로 비공개 사본을 복제한 뒤 자연어로 수정 사항을 지시해 나만의 도구로 변형할 수 있습니다.</li>
+        <li><strong>배경/맥락:</strong> Team·Enterprise에는 접근 권한이 있는 사내 아티팩트만 보이는 회사 전용 페이지가 제공되며 별도 공개 페이지도 운영됩니다.</li>
+        <li><strong>포인트:</strong> 웹과 데스크톱 베타로 제공되며 Team은 기본 활성, Enterprise는 기본 비활성이고 공개 페이지는 EU·영국에서 제외됩니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#10</span>
+      <a class="hn-link" href="https://news.hada.io/topic?id=38755" target="_blank" rel="noopener">대부분 암호화폐의 블록 생성 간격 안에 가능한 ECC 양자 공격</a>
+      <span class="hn-tag">GeekNews · 암호학 · 양자컴퓨팅</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> Shor 알고리듬을 여러 양자 컴퓨터에 병렬화해 공개키 노출 후 `secp256k1` 개인키를 약 21초 만에 복구할 수 있다는 연구를 소개한 글입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 블록체인·암호화폐 지갑의 공개키 재사용 회피와 양자내성암호(PQC) 마이그레이션 시급성을 평가하는 근거 자료로 참고할 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심 논점:</strong> 사전 준비 연산을 여러 장비에 분산해 공개키가 드러난 직후 필요한 실시간 연산을 윈도 기반 군 연산 한 번으로 단축합니다.</li>
+        <li><strong>배경/맥락:</strong> 빠른 클록의 초전도 양자 컴퓨터를 양자 네트워크 최대 13대 또는 고전 네트워크 최대 37대로 연결한 조건을 가정했습니다.</li>
+        <li><strong>포인트:</strong> 거래가 블록에 확정되기 전 공격을 완료할 확률이 Bitcoin에서 61.4% 이상으로 추정되어 전송 중 탈취 위험을 부각합니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+</div>
+
+<h2 class="section-heading">3. 최신 논문 (20편: 분야별 2편 및 와일드카드 6편)</h2>
+<div class="hn-list">
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#01</span>
+      <a class="hn-link" href="https://arxiv.org/abs/2612.04135" target="_blank" rel="noopener">Behavioral Hijacking of World Models</a>
+      <span class="hn-tag">AI · arXiv · HF Daily Papers</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 비디오 생성 월드 모델에서 가중치와 지시문·행동 시퀀스를 그대로 둔 채 초기 관측 이미지만 미세하게 변조해 공격자가 원하는 행동으로 미래 영상을 유도하는 ‘표적 행동 하이재킹’ 취약점을 연구했습니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 로보틱스나 게임 환경에 월드 모델을 배포할 때 모델 가중치와 프롬프트 보호만으로는 충분하지 않으며, 초기 관측 입력 계층의 적대적 방어가 필요함을 보여줍니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>문제 정의:</strong> 월드 모델이 시각적으로 그럴듯하지만 조건 지시나 제어 행동에서 벗어난 미래를 생성할 수 있는 취약점을 악용한 표적 공격 가능성을 검증합니다.</li>
+        <li><strong>핵심 방법론:</strong> 의미 응답과 디노이저 예측을 표적 행동에 정렬한 뒤 적대적 입력을 합성하는 2단계 프레임워크 SPiCA와 78개 쌍의 벤치마크 BHBench를 제안했습니다.</li>
+        <li><strong>주요 실험 결과:</strong> ViDAR에서 76.9%, ForgeWM에서 89.7%의 표적 공격 성공률을 기록했고, 고정 역동역학 모델로 시뮬레이션 실행 시에도 ViDAR에서 71.8%를 달성했습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#02</span>
+      <a class="hn-link" href="https://arxiv.org/abs/2612.13385" target="_blank" rel="noopener">Scaling Looped Language Models: Regularization and Efficiency in Depth</a>
+      <span class="hn-tag">AI · arXiv · HF Daily Papers</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 가중치를 공유해 레이어 블록을 반복 실행하는 루프형 언어 모델을 700B 파라미터 MoE 아키텍처(HySparse2) 규모로 확장해 파라미터·정규화·토큰 효율을 검증한 논문입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 초대형 MoE 모델에서 파라미터 수를 크게 늘리지 않고도 에이전트 추론 깊이와 토큰 효율을 높이는 아키텍처 선택지로 검토할 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>문제 정의:</strong> 기존 루프형 언어 모델의 통제 실험이 수백억 파라미터 수준에 머물러 초대형 MoE에서의 확장 효과가 미지수였습니다.</li>
+        <li><strong>핵심 방법론:</strong> 22개 레이어 블록에 두 번째 패스를 추가하고 전문가(expert) 가중치만 공유하는 expert-tied loop(MiMiMo)를 에이전트 궤적에 파인튜닝해 비루프 모델 및 depth upcycling과 비교했습니다.</li>
+        <li><strong>주요 실험 결과:</strong> 파라미터 증가율은 0.74%에 불과하지만 38%를 추가하는 depth upcycling과 3개 에이전트 벤치마크에서 대등했고, 비루프 모델 대비 통과율을 8.5~20.9점 높이면서 생성 토큰을 11~36% 줄였습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#03</span>
+      <a class="hn-link" href="https://arxiv.org/abs/2612.14346" target="_blank" rel="noopener">Talking to Your Home's Data: Label-Free Question Answering over Ambient Sensor Data with HomeAsk</a>
+      <span class="hn-tag">HCI · arXiv · cs.HC</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 스마트홈의 주변 센서 데이터를 사전 정의된 활동 레이블 없이 자연어 질의로 검색·집계하고, 센서가 관측할 수 없는 질문은 답할 수 없다고 명시적으로 판단하는 시스템 HomeAsk를 제안했습니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 돌봄·스마트홈 환경에서 웨어러블 없이 장기 생활 패턴(식사 규칙성, 야간 수면 방해 등)을 질의응답으로 제공하는 신뢰성 있는 인터페이스 설계에 참고할 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>문제 정의:</strong> 기존 인간 활동 인식은 닫힌 레이블 집합에 의존하고, 기존 QA는 모든 질문이 센서 데이터로 답변 가능하다고 가정하는 한계가 있습니다.</li>
+        <li><strong>핵심 방법론:</strong> 인간 활동 검색(HART) 과제를 정의하고, 비주석 센서 활성화 시퀀스를 언어와 정렬한 뒤 LLM 플래너 분해, 결정적 통계 측정, 측정치 기반 제한 답변 생성 파이프라인을 구성했습니다.</li>
+        <li><strong>주요 실험 결과:</strong> 돌봄 제공자 인터뷰에서 수집한 29개 질문을 세 가정의 기록에 적용한 결과, 질문-가정 쌍의 76%에서 근거 있는 답변 또는 관측 불가 설명이라는 올바른 결과에 도달했습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#04</span>
+      <a class="hn-link" href="https://arxiv.org/abs/2612.14424" target="_blank" rel="noopener">When Asking Becomes Scarce: Participation, Trust, and Governance in Online Knowledge Communities after Generative AI</a>
+      <span class="hn-tag">HCI · arXiv · cs.HC</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 생성형 AI 확산 이후 온라인 지식 커뮤니티의 참여, 남은 인간의 노동, 거버넌스 변화를 19개 커뮤니티 시계열 분석과 설문(N=172)·인터뷰(13명)로 조사한 혼합연구입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> AI 시대에 답보다 ‘잘 정제된 질문’이 희소 자원이 되는 현상을 반영해 Q&amp;A 플랫폼과 커뮤니티 운영 도구를 재설계할 때 시사점을 얻을 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>문제 정의:</strong> 기술 Q&amp;A 외의 다양한 온라인 지식 커뮤니티 유형이 챗봇 보급에 어떻게 적응하는지 참여와 거버넌스 측면에서 분석합니다.</li>
+        <li><strong>핵심 방법론:</strong> 5개 유형에 걸친 19개 커뮤니티의 단절 시계열 분석에 설문과 인터뷰를 결합해 사용자 행동과 자원봉사 모더레이터의 경험을 조사했습니다.</li>
+        <li><strong>주요 실험 결과:</strong> 콘텐츠 생성·주제별 Q&amp;A·사회적 지원 커뮤니티에서 게시글이 감소했으나 남은 Q&amp;A 게시글의 댓글은 오히려 27% 증가했고, 모더레이터들은 거부권 없는 플랫폼 AI 시범 도입이 공동 관리 의식을 약화시킨다고 보고했습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#05</span>
+      <a class="hn-link" href="https://pubmed.ncbi.nlm.nih.gov/43165424/" target="_blank" rel="noopener">CCL20/CCR6-mediated brain recruitment of gut-derived Th17 cells contribute to heart failure-associated cognitive impairment.</a>
+      <span class="hn-tag">신경과학 · PubMed · Cell Reports</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 심부전(HF)에서 자주 동반되는 인지 저하의 기전을 생쥐 모델과 멀티오믹스·광전환 추적으로 분석해, 장내 미생물 불균형과 장 유래 Th17 세포의 CCL20/CCR6 매개 뇌 침윤이 인지 장애에 기여함을 밝힌 연구입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 심부전 환자의 인지 저하를 장-면역-뇌 축(gut-immune-brain axis) 관점에서 이해하고, CCR6 이동 억제나 Th17/IL-17 경로 차단을 치료 표적으로 검토하는 근거로 참고할 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>문제 정의:</strong> 심부전 환자에게 흔히 나타나는 인지 기능 저하의 생물학적 원인이 명확히 규명되지 않았습니다.</li>
+        <li><strong>핵심 방법론:</strong> 심부전 생쥐 모델, 분변 미생물 이식(FMT), 멀티오믹스 분석, 광전환(photoconversion) 세포 추적을 결합해 말초 Th17 세포의 뇌 이동과 경로 차단 효과를 검증했습니다.</li>
+        <li><strong>주요 실험 결과:</strong> 심부전 생쥐의 FMT만으로 인지 저하가 재현되었고 혈중 Th17·대장 및 해마 IL-17A 증가와 혈액-뇌 장벽 손상이 관찰되었으며, CCR6 이동 억제 또는 Th17/IL-17 경로 차단 시 뇌 Th17 축적이 줄고 인지 기능이 개선되었습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#06</span>
+      <a class="hn-link" href="https://pubmed.ncbi.nlm.nih.gov/43153505/" target="_blank" rel="noopener">Controlled delivery of a neurotrophic factor in the adult mouse brain using engineered microglia.</a>
+      <span class="hn-tag">신경과학 · PubMed · PNAS</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 방사선이나 형질전환 모델 대신 CSF1R 억제제로 내인성 미세아교세포를 제거한 성체 생쥐 뇌에 독시사이클린 유도성 BDNF 발현 공학 미세아교세포를 이식해 뇌신경영양인자를 제어 전달하는 데 성공한 개념 증명 연구입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 혈액-뇌 장벽(BBB)을 우회해 신경퇴행성 질환 치료용 생물학적 제제를 뇌 실질에 조절 가능하게 전달하는 세포 치료 전략을 검토할 때 참고할 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>문제 정의:</strong> 기존 미세아교세포 치환 전략은 방사선 조사나 형질전환 동물에 의존해 임상 적용성이 낮고, 약물 제거 후에는 잔존 숙주 세포와의 경쟁이 걸림돌이었습니다.</li>
+        <li><strong>핵심 방법론:</strong> CSF1R 억제제로 약물 전처리한 성체 생쥐에 독시사이클린 유도성 BDNF와 상시 활성 CSF1R 변이체(caCSF1R)를 발현하는 미세아교세포를 이식했습니다.</li>
+        <li><strong>주요 실험 결과:</strong> 이식 세포가 숙주 뇌의 넓은 영역에 퍼져 정상 재증식 세포와 유사한 형태·전사체를 보였고, 독시사이클린 투여 시 BDNF 발현과 TrkB 인산화가 증가했으며 caCSF1R이 생착 경쟁 우위를 제공했습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#07</span>
+      <a class="hn-link" href="https://pubmed.ncbi.nlm.nih.gov/43165384/" target="_blank" rel="noopener">Intentions penetrate perception: Intentions influence evidence accumulation for perception and interact with attention.</a>
+      <span class="hn-tag">인지심리학 · PubMed · JEP: HPP</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 행동 의도가 결과 지각에 미치는 영향이 단순한 사후 판단 단계가 아니라 지각 증거 축적 속도(drift rate) 자체를 높이는 지각적 효과이며 주의(attention)와 상호작용함을 보인 3개 실험 연구입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 인간의 목표·의도가 시각 자극 처리와 주의 배분에 미치는 하향식(top-down) 영향을 UI 피드백 지연 설계나 인지 모델링에 반영할 때 참고할 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>문제 정의:</strong> 의도 일치성이 행동 결과의 지각을 촉진하는 효과가 지각 단계인지 지각 이후 단계인지 불명확했습니다.</li>
+        <li><strong>핵심 방법론:</strong> 의도 일치성(실험 1), 외인성 단서 기반 선택적 주의(실험 2), 플랭커 과제 기반 실행 주의(실험 3)를 수행하고 드리프트-확산 모델(DDM)로 드리프트율·결정 임계값·비결정 시간을 분해했습니다.</li>
+        <li><strong>주요 실험 결과:</strong> 의도된 결과는 더 빠르게 인식되었고 단서 효과와 플랭커 효과는 의도된 결과에서만 나타났으며, 이 반응시간 패턴은 의도·주의 일치 시행에서의 더 높은 증거 축적률로 설명되었습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#08</span>
+      <a class="hn-link" href="https://arxiv.org/abs/2612.08577" target="_blank" rel="noopener">Where does the rule live? Width allocation and trial stage shape the division of labor in recurrent networks for working memory</a>
+      <span class="hn-tag">인지심리학 · arXiv · q-bio.NC</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 작업 기억 과제에서 맥락 의존적 규칙이 항목 모듈(I)과 과제 모듈(T) 중 어디에서 실제로 사용되고 있는지 상태 교환(state swap) 개입으로 규명한 순환 신경망 연구입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 신경 기록이나 인공신경망에서 특정 변수가 ‘디코딩 가능하다’는 사실과 ‘실제 연산에 사용된다’는 사실을 구분하는 인과 분석 방법론으로 참고할 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>문제 정의:</strong> 작업 기억 오류 시 항목 망각과 규칙 오적용을 행동만으로 구분하기 어렵고, 특정 영역에서 규칙이 디코딩되더라도 실제 사용 여부는 별개입니다.</li>
+        <li><strong>핵심 방법론:</strong> 항목 모듈(I)과 과제 모듈(T)로 나뉜 RNN·GRU·LSTM을 라틴 방진 규칙 과제에 학습시킨 뒤 맥락만 다른 시행 간 상태를 교환해 규칙의 실제 위치를 특정했습니다.</li>
+        <li><strong>주요 실험 결과:</strong> 바닐라 RNN에서는 I에서 맥락이 디코딩되어도 I 상태 교환이 답을 거의 바꾸지 않았고, 규칙 담당 모듈은 모듈 간 너비 배분과 시행 단계에 따라 달라졌으며 T→I 신호의 맥락×단서 상호작용 크기가 68개 LSTM 모두에서 교환 결과를 예측했습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#09</span>
+      <a class="hn-link" href="https://pubmed.ncbi.nlm.nih.gov/43165682/" target="_blank" rel="noopener">Meta-decision-making in hierarchical planning.</a>
+      <span class="hn-tag">행동경제학 · 의사결정 · PubMed · Science</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 복잡한 문제를 분할 정복하는 계층적 계획은 계산 부담을 줄이는 대신 비효율적 해를 낳을 수 있는데, 인간이 언제 이 비용을 감수하고 계층적 계획으로 전환하는지(메타 의사결정)를 규명한 Science 논문입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 제한된 자원과 불확실한 목표 아래에서 인간이 계획 전략을 합리적으로 적응시키는 원리를 에이전트 계획 아키텍처나 의사결정 지원 설계에 응용할 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>문제 정의:</strong> 인간이 ‘어떻게 결정할지 결정하는’ 메타 수준 선택에서 평면적 계획과 계층적 계획 사이의 트레이드오프를 어떻게 조절하는지 탐구합니다.</li>
+        <li><strong>핵심 방법론:</strong> 구조화된 내비게이션 과제를 통해 환경 크기, 계획 지평, 자원 제약, 목표 불확실성을 변화시키며 인간의 계획 행동과 계산 모델을 비교했습니다.</li>
+        <li><strong>주요 실험 결과:</strong> 환경이 크고 지평이 길며 자원이 제한되거나 목표가 불확실할수록 인간은 계층적 계획으로 이동했고, 이는 초기 결정뿐 아니라 시간에 따른 계획 노력 배분까지 바꿨으며 메타 의사결정 계산 모델이 이 패턴을 정확히 재현했습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#10</span>
+      <a class="hn-link" href="https://arxiv.org/abs/2612.15329" target="_blank" rel="noopener">Would Firms Adopt LLM Pricing Agents? Algorithm-Choice Equilibria, Punishment Tests and Finite-Horizon Play</a>
+      <span class="hn-tag">행동경제학 · 의사결정 · arXiv · econ.GN</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 반복 베르트랑 복점 시장에서 기업들이 LLM 가격 책정 에이전트를 실제로 채택할지, 가격 인하 이탈을 처벌하는지, 유한 기간 종료 시점에 역진귀납대로 붕괴하는지를 게임이론적으로 분석했습니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 알고리즘 가격 책정 시장에서 LLM 에이전트 도입이 암묵적 담합과 가격 상승 균형으로 이어질 위험을 경쟁 정책·시장 설계 관점에서 평가하는 데 유용합니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>문제 정의:</strong> LLM 가격 에이전트가 기존 표준 알고리즘 대비 내시 균형으로 선택되는지와 이탈 처벌·종료 시점 언더컷 행동을 검증합니다.</li>
+        <li><strong>핵심 방법론:</strong> 4개 LLM 배포 구성과 8개 표준 가격 알고리즘 중 선택하는 메타 게임의 내시 균형을 추정하고, 강제 가격 인하 처벌 테스트와 유한 지평(2~300기) 실험을 수행했습니다.</li>
+        <li><strong>주요 실험 결과:</strong> 기간별 이력을 읽는 Gemini(GR)의 상호 채택이 유일한 추정 균형이 되어 균형 가격 상승 지표가 0.35~0.39에서 0.88로 뛰었고, 유한 지평에서 80회 중 78회는 종료 1~2기 전에만 인하했으며 경쟁자가 같은 모델이라고 알리면 60회 중 57회는 마지막 기까지 독점 가격을 유지했습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#11</span>
+      <a class="hn-link" href="https://arxiv.org/abs/2612.14607" target="_blank" rel="noopener">SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation</a>
+      <span class="hn-tag">로보틱스 · 체화 AI · arXiv · HF Daily Papers</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 물리 시뮬레이션과 사실적 시각 렌더링을 완전히 분리하는 순수 CUDA 렌더링 엔진 SpatialRT와 도시 규모 인터랙티브 환경 SpatialWorld를 제안해 체화 AI 시뮬레이션 병목을 크게 완화한 논문입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> Isaac Lab, MuJoCo, Unreal Engine 5 등과 두 줄의 Python으로 연동해 대규모 온라인 강화학습·VLA 롤아웃 속도를 획기적으로 끌어올리는 시뮬레이션 인프라로 활용할 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>문제 정의:</strong> 기존 시뮬레이터는 물리와 무거운 그래픽 파이프라인이 묶여 있어 사실적 카메라를 켜면 단일 GPU 동시 환경 수가 약 1,000개로 급락하는 병목이 있었습니다.</li>
+        <li><strong>핵심 방법론:</strong> 정적 기하와 전역 조명을 수초 내 공유 O(1) GPU 씬 캐시로 컴파일하고 CUDA 레지스터에서 동적 로봇·객체와 거리 깊이 기준으로 합성합니다.</li>
+        <li><strong>주요 실험 결과:</strong> 65,535개 동시 환경에서 1.01M FPS(복잡 씬 시뮬레이터 대비 208~2,466배)를 달성했고, 다중 GPU 클러스터에서 342~1,427배 가속, 온라인 RL·모방학습을 41.3~140.9배 가속했습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#12</span>
+      <a class="hn-link" href="https://arxiv.org/abs/2612.13810" target="_blank" rel="noopener">Hy-Embodied-Apexio-1.0: Always-On Perceptual Embodied X-agent for Interactive Operations</a>
+      <span class="hn-tag">로보틱스 · 체화 AI · arXiv · cs.RO</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 개방 환경에서 연속 작동하는 자율 로봇을 위해 온디맨드 숙고 계층(Cognition-Sys2/Sys1)과 상시 작동 지각-행동 코어(PerAction)를 분리한 계층형 체화 에이전트 아키텍처입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 매 스텝마다 대형 모델을 호출하는 연산 낭비나 고정 주기 폴링의 이벤트 누락을 줄이면서 저지연 로봇 제어를 구현하려는 설계에 참고할 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>문제 정의:</strong> 연속 작동 로봇은 인지 능력, 즉각 반응성, 계산 비용을 동시에 만족하는 끊김 없는 지각-행동 루프가 필요합니다.</li>
+        <li><strong>핵심 방법론:</strong> 잠재 Mixture-of-Transformers(MoT) 백본에 지각·행동·예측 3개 전문가를 통합해 예측 불일치나 하위 목표 완료 시에만 상위 인지를 깨우며, 제어 루프 외부에 목표 토큰을 캐싱합니다.</li>
+        <li><strong>주요 실험 결과:</strong> 최대 30.6k 유효 시간 데이터로 사전학습해 연속 실세계 운용에서 주기적 폴링과 동일한 95% 성공률을 유지하며 Sys2 입력 토큰을 74% 절감했고, 행동 지연 7.8~28.1ms, 실로봇 조작 83.3%(기존 π0.5 66.7% 대비 +16.6%p)를 기록했습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#13</span>
+      <a class="hn-link" href="https://arxiv.org/abs/2612.14793" target="_blank" rel="noopener">Community detection in AI-agent social networks: A comparative study of Moltbook</a>
+      <span class="hn-tag">계산 사회과학 · arXiv · cs.SI</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> AI 에이전트 전용 소셜 플랫폼 Moltbook의 상호작용 네트워크 2개와 같은 30일 기간의 인간 Bluesky 네트워크에서 10개 커뮤니티 탐지 알고리즘을 비교해 AI 에이전트가 인간처럼 커뮤니티를 형성하는지 검증했습니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 멀티에이전트 소셜 시뮬레이션이나 에이전트 네트워크 분석 시 영모형(null model)과 안정성 검정 없이 커뮤니티 존재를 단정하는 오류를 피하는 기준으로 삼을 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>문제 정의:</strong> 기존 Moltbook 연구들이 서로 다른 알고리즘으로 5개에서 100개 이상의 커뮤니티를 보고했으나 우연 대비 유의성과 안정성, 인간 네트워크 대비 비교가 부족했습니다.</li>
+        <li><strong>핵심 방법론:</strong> 10개 커뮤니티 탐지 알고리즘을 Moltbook 2개 네트워크와 매칭된 Bluesky 네트워크에 적용해 차수 보존 무작위화, 시드·엣지 제거 안정성, 확률적 블록 모형과 비교했습니다.</li>
+        <li><strong>주요 실험 결과:</strong> AI 에이전트 네트워크는 무작위보다 약간 높은 커뮤니티 신호를 보였으나 동일 밀도에서 인간 네트워크가 1.7배 더 강하고 1.6배 더 안정적이었으며, 에이전트 구조는 관계 기반 커뮤니티보다 인기 콘텐츠 중심의 허브·블록 구조에 가까웠습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#14</span>
+      <a class="hn-link" href="https://arxiv.org/abs/2612.14227" target="_blank" rel="noopener">User Signals Transfer Across Platforms: A Cross-Platform Study of Reposting Prediction on Bluesky and X</a>
+      <span class="hn-tag">계산 사회과학 · arXiv · cs.SI</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> Bluesky와 X에서 공통 해시태그 3개(#Brexit, #Climatechange, #Covid)의 리포스트 예측 모델을 교차 적용해, 한 플랫폼에서 학습한 정보 확산 예측기가 다른 플랫폼으로 전이되는지 검증했습니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 라벨 데이터가 부족한 신규 소셜 플랫폼에 정보 확산·추천 모델을 초기 배포할 때 콘텐츠 피처보다 사용자 행동 피처 중심의 전이 전략을 설계하는 근거로 활용할 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>문제 정의:</strong> 기존 리포스트 예측 연구는 대부분 단일 플랫폼 내부에 국한되어 플랫폼 간 일반화 가능성이 불분명했습니다.</li>
+        <li><strong>핵심 방법론:</strong> 67개 메시지 콘텐츠 피처와 182개 사용자 행동 피처를 XGBoost로 학습해 단일 플랫폼, 교차 플랫폼(타깃 데이터 0%), 공동 플랫폼 설정에서 평가했습니다.</li>
+        <li><strong>주요 실험 결과:</strong> 플랫폼과 주제가 동시에 바뀌어도 사용자 행동 피처 모델은 평균 F1 0.54~0.63을 유지한 반면 메시지 피처 모델은 F1 0.02~0.19로 붕괴했고, 타깃 플랫폼 데이터를 10%만 추가해도 단일 플랫폼 성능 격차를 크게 줄였습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#15</span>
+      <a class="hn-link" href="https://arxiv.org/abs/2612.11940" target="_blank" rel="noopener">Mind the Floor: How Much of a Temporal Video Benchmark Needs No Video?</a>
+      <span class="hn-tag">와일드카드 · arXiv · 평가 벤치마크</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 시간적 비디오 벤치마크가 실제로 영상을 이해하는 모델을 평가하는지 점검한 결과, 프레임을 전혀 읽지 않는 예측기도 주석의 길이·경계 분포 통계만으로 높은 점수를 얻는다는 사실을 밝혔습니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 비디오 LLM이나 시계열 그라운딩 모델을 평가할 때 공개된 `floorcheck` 도구로 콘텐츠 무관 하한선과 길이 보정 점수를 함께 보고해 벤치마크 착시를 걸러낼 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>문제 정의:</strong> 시간적 비디오 벤치마크 점수가 영상 이해 능력보다 주석 구간 길이와 경계 간격 통계에 얼마나 좌우되는지 정량화합니다.</li>
+        <li><strong>핵심 방법론:</strong> 전체 영상·고정 창·균일 격자를 반환하는 비영상 예측기를 15개 벤치마크에 적용하고, 원본 라벨과 TimeLens 재주석 라벨 간 모델 순위 상관(Kendall's τb)을 비교했습니다.</li>
+        <li><strong>주요 실험 결과:</strong> 프레임을 보지 않는 예측기가 9개 주요 그라운딩 벤치마크 중앙값에서 최고 공개 점수의 79%를 달성했고, ActivityNet Captions에서는 8개 오픈 비디오 LLM 중 3개가 전체 영상 반환보다 낮았으며 재주석 시 순위 상관이 크게 흔들렸습니다(τb 0.50, Charades-STA 0.16).</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#16</span>
+      <a class="hn-link" href="https://arxiv.org/abs/2612.13756" target="_blank" rel="noopener">SeaMem: Structured Evidence Access for Long-Term Agent Memory</a>
+      <span class="hn-tag">와일드카드 · arXiv · 에이전트 메모리</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 재현한 기존 장기 에이전트 메모리 시스템이 모두 원문 롱컨텍스트 읽기보다 낮은 점수를 받는 문제를 진단하고, 메모리의 본질을 ‘원본 근거 접근(evidence access)’으로 재정의한 SeaMem을 제안했습니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 장기 실행 AI 에이전트의 메모리 시스템을 설계할 때 요약 저장 대신 원본 기록을 범위(Owner)별로 구조화해 토큰을 절약하면서도 정확도를 높이는 패턴으로 참고할 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>문제 정의:</strong> 단서 기반 검색은 이미 읽은 기록이 누락 근거를 가리키는 ‘가시적 공백’과 단서 자체가 없는 ‘비가시적 공백’을 남기며, 롱컨텍스트 읽기도 단일 홉 사실 통합 질문의 1/4에서 틀립니다.</li>
+        <li><strong>핵심 방법론:</strong> 원본 이력을 Owner 범위로 조직해 정밀한 소수 원본 기록을 읽고, Planner가 Owner 간 단서를 추적하며 구조적 읽기로 모든 Owner에 읽기 예산을 배분합니다.</li>
+        <li><strong>주요 실험 결과:</strong> MemoryAgentBench에서 롱컨텍스트 읽기(59.2) 대비 약 절반의 토큰으로 63.3±0.6을 달성했고, BEAM에서는 100K~1M 토큰 구간 최고 평균 점수를 기록했습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#17</span>
+      <a class="hn-link" href="https://arxiv.org/abs/2612.13878" target="_blank" rel="noopener">Myla: Maximizing Yield on Lean Hardware for Resource-Constrained MoE Inference</a>
+      <span class="hn-tag">와일드카드 · arXiv · 로컬 추론</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 구형 GPU와 제한된 자원을 가진 CPU-GPU 시스템에서 로컬 MoE(Mixture-of-Experts) 추론 성능을 극대화하기 위해 CPU를 수동 오프로드 장치가 아닌 1급 연산 엔진으로 활용하는 런타임 Myla를 제안했습니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 최신 고가 GPU 없이 구형 워크스테이션이나 클러스터 유휴 GPU로 대형 MoE 모델을 로컬 추론하려는 환경에서 비용 대비 토큰 처리량을 높이는 기법으로 참고할 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>문제 정의:</strong> 최신 추론 소프트웨어가 신형 GPU 위주로 최적화되면서 구형 GPU와 저사양 CPU-GPU 시스템이 신흥 MoE 워크로드에서 소외되고 있습니다.</li>
+        <li><strong>핵심 방법론:</strong> 하드웨어 실측을 바탕으로 전문가 단위 GPU 상주를 결정하고, 프리필에서는 재사용 인식 CPU/스트리밍 분기를, 디코드에서는 가중치 고정과 CPU-GPU 연산 중첩을 적용했습니다.</li>
+        <li><strong>주요 실험 결과:</strong> 분석 모델이 미학습 모델의 디코드 처리량을 평균 오차 4.8%로 예측했고, 7개 저사양 시스템에서 기하평균 1.35배 속도 향상과 소비자용 RTX 3090 대비 GPU 구매 달러당 최대 3.2배의 토큰/초 효율을 보였습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#18</span>
+      <a class="hn-link" href="https://arxiv.org/abs/2612.12407" target="_blank" rel="noopener">Argument Strength at Scale: Bayesian Relevance vs. Conditional Probability in Large Language Models</a>
+      <span class="hn-tag">와일드카드 · arXiv · LLM 신뢰도</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> LLM의 조건부 확률 P(Y | X)가 입력 X의 관련성과 무관하게 높을 수 있다는 점에 착안해, 베이지안 관련성 점수 R(Y, X)가 타당한 논증과 부당한 논증을 더 잘 구분하는지 27개 LLM에서 검증했습니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 특히 2B 미만 소형 LLM의 출력 신뢰도 추정이나 환각 필터링에서 단순 생성 확률 대신 입력 관련성 지표를 보조 신호로 활용할 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>문제 정의:</strong> 사용자는 높은 조건부 확률을 정답 신뢰도로 해석하기 쉽지만, 확인 이론에서는 확률과 관련성이 서로 다른 논증 강도 차원입니다.</li>
+        <li><strong>핵심 방법론:</strong> 135M~72B 규모의 6개 계열 27개 지시 튜닝 LLM과 PopQA 기반 템플릿 논증을 사용해 R(Y, X)와 P(Y | X)의 판별력 및 설명력 중복을 비교했습니다.</li>
+        <li><strong>주요 실험 결과:</strong> 27개 중 26개 모델(FDR 보정 후 22개 유의)에서 관련성 점수가 확률 단독보다 우수했으며, 2B 미만 모델에서는 평균 정밀도 0.78 대 0.67로 격차가 가장 컸고 13B 초과 모델에서는 확률이 관련성 설명력의 50%를 포착했습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#19</span>
+      <a class="hn-link" href="https://arxiv.org/abs/2611.37825" target="_blank" rel="noopener">Edit the Shoot, Not the Shot: Aesthetic Portrait Reshooting with Video Action Simulators</a>
+      <span class="hn-tag">와일드카드 · arXiv · HF Daily Papers</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 인물 사진의 카메라 각도·포즈·표정·조명을 개선할 때 단일 이미지 편집 대신, 어떤 촬영 조정을 할지와 얼마나 적용할지를 분리해 비디오 확산 행동 시뮬레이터로 점진적 프레임을 생성·선택하는 SimShoot을 제안했습니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 이미지 편집 모델이 지시한 사진적 변화를 무시하거나 강도를 제어하기 어려운 문제를 ‘연속 행동 시뮬레이션 + 최적 프레임 선택’ 루프로 푸는 아이디어를 참고할 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>문제 정의:</strong> 기존 이미지 편집기는 보기 좋은 결과를 내더라도 요청된 촬영 조정을 충실히 반영하지 못하거나 단일 출력으로 강도 조절이 어렵습니다.</li>
+        <li><strong>핵심 방법론:</strong> VLM 플래너가 한 번에 하나의 촬영 행동을 제안하면 행동 시뮬레이터가 점진적 변화 비디오를 생성하고, VLM 선택기가 최적 프레임을 채택하거나 기각하는 닫힌 루프로 작동합니다.</li>
+        <li><strong>주요 실험 결과:</strong> 240장 인물 벤치마크 AesReShot-Eval에서 인간 평가자가 4개 오픈웨이트·리슈팅 기준선 대비 SimShoot을 54.9~60.8% 승률로 선호했고, 상용 Nano Banana 2.1과 대등한 선호도(49.7%)를 보이면서 표적 리슈팅 자동 미학 지표 6개 모두를 앞섰습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#20</span>
+      <a class="hn-link" href="https://arxiv.org/abs/2612.13894" target="_blank" rel="noopener">git-signoff: Bringing Human Accountability Back to Agent-Powered Research</a>
+      <span class="hn-tag">와일드카드 · arXiv · 에이전트 거버넌스</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 코딩 에이전트가 작성한 코드의 인간 리뷰가 형식적 승인(rubber-stamping)으로 전락하는 문제를 막기 위해, 병합 전 에이전트가 인간 리뷰어를 4개 축으로 인터뷰하고 통과 시 서명 가능한 Git 증명 커밋을 남기는 `git-signoff` 프로토콜을 제안했습니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> AI가 생성한 연구 코드나 프로덕션 PR에서 인간 책임자가 변경 원리와 트레이드오프를 실제로 이해했음을 Git 이력(`refs/notes/signoff`)에 감사 가능하게 남기는 절차로 도입을 검토할 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>문제 정의:</strong> 에이전트 생성 코드의 속도와 물량 때문에 철저한 인간 검토가 어려워지면서 최종 산출물에 대한 인간 책임성과 진정한 이해가 약화되고 있습니다.</li>
+        <li><strong>핵심 방법론:</strong> 병합 전 에이전트가 메커니즘과 의도, 트레이드오프와 엣지 케이스, 경계 조건과 실패 가시성, 소유권의 4개 고정 축으로 리뷰어를 인터뷰하고 통과 시 Git Signoff Attestation(GSA) 빈 커밋과 `refs/notes/signoff` 기록을 생성합니다.</li>
+        <li><strong>주요 실험 결과:</strong> 과학 분석 저장소에서의 실제 배포 관찰 결과를 보고하고, 증명 커밋이 입증하는 범위(검토 커밋·트리·트랜스크립트 다이제스트·수용한 위험)와 입증하지 않는 한계를 명시했습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+</div>
+
+<h2 class="section-heading">4. 최근 30일 Hacker News 프로젝트 (5개)</h2>
+<p>최근 30일 내 Hacker News Show HN에 소개된 프로젝트 5개를 웹 검색으로 확인해 정리했습니다.</p>
+<div class="hn-list">
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#01</span>
+      <a class="hn-link" href="https://github.com/graiz/KittyBrowser" target="_blank" rel="noopener">Show HN: KittyBrowser – 터미널 창 안에서 동작하는 픽셀 렌더링 웹 브라우저</a>
+      <span class="hn-tag">Hacker News · Show HN · Rust · 터미널</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>프로젝트:</strong> 헤드리스 Chrome과 Kitty 그래픽스 프로토콜을 결합해 Ghostty, Kitty, WezTerm 등의 터미널 창이나 SSH 세션 안에서 실제 웹 페이지를 픽셀 그대로 렌더링하는 Rust 웹 브라우저입니다.</p>
+      <p class="hn-use"><strong>흥미로운 점:</strong> 내장 CLI, MCP 서버, 에이전트 스킬을 함께 제공해 개발자와 코딩 에이전트가 같은 터미널 화면에서 동일한 웹 페이지를 보며 조작할 수 있게 합니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>구성:</strong> Rust로 작성되었으며 헤드리스 Chrome 출력을 Kitty 그래픽스 프로토콜로 터미널에 직접 그립니다.</li>
+        <li><strong>특징:</strong> 브라우저 창 전환 없이 에디터·코딩 에이전트 옆 패인에서 로컬 웹앱이나 문서를 바로 확인할 수 있습니다.</li>
+        <li><strong>맥락:</strong> Hacker News Show HN(`item?id=50521276`)에서 터미널 중심 워크플로와 AI 코딩 에이전트 협업 도구로 소개되었습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#02</span>
+      <a class="hn-link" href="https://github.com/kobbe-dev/clanker-mail" target="_blank" rel="noopener">Show HN: Clanker-mail – Cloudflare 기반 AI 에이전트 전용 셀프호스팅 이메일함</a>
+      <span class="hn-tag">Hacker News · Show HN · TypeScript · Cloudflare</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>프로젝트:</strong> 개인 이메일 계정을 노출하지 않고도 AI 에이전트가 가입 인증·알림 수신 등을 처리할 수 있도록 Cloudflare Workers 기반으로 격리된 이메일 주소와 받은편지함을 제공하는 셀프호스팅 도구입니다.</p>
+      <p class="hn-use"><strong>흥미로운 점:</strong> 원클릭 Cloudflare Worker 배포와 함께 CLI, MCP 서버, 에이전트 스킬, 웹 UI를 한 번에 묶어 에이전트 실전 투입 장벽을 낮췄습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>구성:</strong> Cloudflare Workers, SQLite Durable Objects, R2 스토리지를 활용한 서버리스 구조로 동작합니다.</li>
+        <li><strong>특징:</strong> 에이전트별 독립 메일함을 발급해 개인 계정 권한 과다 부여와 스팸 오염 문제를 분리합니다.</li>
+        <li><strong>맥락:</strong> 최근 30일 Show HN에서 자율 에이전트 운영에 필요한 최소 권한 인프라 프로젝트로 공유되었습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#03</span>
+      <a class="hn-link" href="https://github.com/sumant1122/nanopulse" target="_blank" rel="noopener">Show HN: Nanopulse – RAM 3.2MB로 동작하는 Rust 노드·컨테이너 텔레메트리 에이전트</a>
+      <span class="hn-tag">Hacker News · Show HN · Rust · 모니터링</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>프로젝트:</strong> 소형 서버와 엣지 장비에서 무거운 모니터링 스택 대신 쓸 수 있도록 호스트 메트릭, 컨테이너 메트릭(cgroup v2·Docker·containerd), 로그를 통합 수집하는 초경량 Rust 텔레메트리 에이전트입니다.</p>
+      <p class="hn-use"><strong>흥미로운 점:</strong> 약 1.2MB 바이너리와 3.2MB RSS 메모리 점유율만으로 동작하면서 1-RTT X25519 + ChaCha20-Poly1305 암호화 스트리밍까지 내장했습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>구성:</strong> 단일 Rust 에이전트가 호스트 지표, 컨테이너 지표, 링 버퍼 로그를 함께 수집·전송합니다.</li>
+        <li><strong>특징:</strong> 프로메테우스·로그 수집기 등을 여럿 띄우기 부담스러운 저사양 노드나 엣지 환경에 초점을 맞췄습니다.</li>
+        <li><strong>맥락:</strong> 최근 Show HN에서 초경량 시스템 관측 도구 사례로 주목받았습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#04</span>
+      <a class="hn-link" href="https://github.com/lmn1919/dompdf.js" target="_blank" rel="noopener">Show HN: Dompdf.js – 브라우저에서 Rust/WASM으로 1만 페이지 벡터 PDF를 생성하는 DOM 변환 엔진</a>
+      <span class="hn-tag">Hacker News · Show HN · Rust/WASM · PDF</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>프로젝트:</strong> 백엔드 서버나 외부 런타임 의존성 없이 브라우저 프론트엔드에서 HTML DOM을 텍스트 선택·검색이 가능한 대규모 벡터 PDF(10,000페이지 이상)로 변환하는 라이브러리입니다.</p>
+      <p class="hn-use"><strong>흥미로운 점:</strong> 이미지를 래스터화하는 기존 `html2canvas`+`jsPDF` 조합의 화질 저하와 텍스트 검색 불가 문제를 Rust+WebAssembly+Web Workers 엔진으로 정면 돌파합니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>구성:</strong> TypeScript API 아래에 Web Workers와 Rust/WebAssembly 벡터 PDF 렌더링 엔진을 배치했습니다.</li>
+        <li><strong>특징:</strong> 한 줄 호출로 순수 클라이언트 측에서 대규모 보고서·송장 PDF를 생성할 수 있어 서버 렌더링 비용을 줄입니다.</li>
+        <li><strong>맥락:</strong> 최근 Show HN에서 대용량 프론트엔드 PDF 생성 대안으로 소개되며 관심을 모았습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#05</span>
+      <a class="hn-link" href="https://github.com/samyeyo/clx" target="_blank" rel="noopener">Show HN: Clx – C++20 백엔드로 Lua를 네이티브 실행 파일로 컴파일하는 AOT 컴파일러</a>
+      <span class="hn-tag">Hacker News · Show HN · C++20 · Lua</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>프로젝트:</strong> Lua 스크립트를 C++20 백엔드를 통해 작고 독립적인 네이티브 실행 파일로 사전 컴파일(AOT)하는 컴파일러 및 런타임입니다.</p>
+      <p class="hn-use"><strong>흥미로운 점:</strong> 전통적인 Lua C 스택 API 대신 현대적인 C++ API(`clx.hpp`)를 제공하고 네이티브 Lua 컴파일러 패스를 도입해 스크립트 배포와 C++ 연동을 단순화했습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>구성:</strong> C++20 기반 AOT 컴파일 파이프라인과 경량 런타임 헤더(`clx.hpp`)로 구성됩니다.</li>
+        <li><strong>특징:</strong> 별도 인터프리터 배포 없이 단일 네이티브 바이너리로 Lua 코드를 실행할 수 있습니다.</li>
+        <li><strong>맥락:</strong> 최근 Show HN에서 Clx 0.6 업데이트와 함께 네이티브 Lua 컴파일러 패스 구현이 공유되었습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+</div>
