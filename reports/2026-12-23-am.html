@@ -1,0 +1,738 @@
+<h1>2026-12-23 오전 테크 리포트</h1>
+<p>2026년 12월 23일 조사. GitHub Trending과 최근 30일 내 신규 생성 저장소를 중복 제외 후 선별했고, GeekNews 최신 주요 소식과 Hugging Face Daily Papers·arXiv RSS·bioRxiv·PubMed 논문을 제목과 초록 근거만으로 정리했습니다. 커뮤니티 프로젝트는 최근 30일 내 Hacker News Show HN 출처만 반영했습니다.</p>
+
+<h2 class="section-heading">1. GitHub Trending 및 최근 생성 저장소 (10개)</h2>
+<div class="hn-list">
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#01</span>
+      <a class="hn-link" href="https://github.com/anthropics/rattle" target="_blank" rel="noopener">anthropics/rattle</a>
+      <span class="hn-tag">Rust · 의존 타입 검증 언어 · 최근 30일 신규 31,480 stars</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> Anthropic이 연구 프리뷰로 공개한 Rust 유사 의존 타입(dependently-typed) 프로그래밍 언어로, 메모리 안전성부터 실행 파일 바이트 수준의 기능적 정확성 검증까지 목표로 합니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 형식 검증(formal verification)이 언어 문법과 컴파일러에 결합될 때 어떤 개발 경험을 주는지 살펴보거나, 빠른 디버그 빌드 설계를 참고하기에 좋습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 대상 프로세서에서 실행되는 최종 바이트까지 엔드투엔드(end-to-end) 검증을 지향하며, 환경 가정을 명시합니다.</li>
+        <li><strong>구조/방식:</strong> Rust보다 10배 빠른 디버그 빌드를 목표로 하며, 보안 감사 전 연구 프리뷰(미유지보수) 상태입니다.</li>
+        <li><strong>포인트:</strong> 2026년 12월 17일 생성 이후 빠르게 31,480 stars를 모으며 큰 관심을 끌었습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#02</span>
+      <a class="hn-link" href="https://github.com/NVIDIA/NOCA" target="_blank" rel="noopener">NVIDIA/NOCA</a>
+      <span class="hn-tag">Python · 컴퓨터 사용 에이전트 · GitHub Trending +2,494 stars</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 격리된 대상 머신에서 데스크톱·브라우저·터미널 워크플로를 수행하는 NVIDIA의 오픈소스 컴퓨터 사용 에이전트(NOCA) 및 CLI입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 로컬 환경과 분리된 머신에서 GUI·웹·터미널을 넘나드는 자동화 에이전트를 안전하게 실험하거나 벤치마킹할 때 활용할 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 격리된 타깃 환경에서 데스크톱, 브라우저, 터미널 작업을 통합 실행합니다.</li>
+        <li><strong>구조/방식:</strong> Python 기반 에이전트 및 CLI 도구로 제공됩니다.</li>
+        <li><strong>포인트:</strong> 총 8,622 stars, 일간 +2,494 stars로 당일 GitHub Trending 최상위 급상승을 기록했습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#03</span>
+      <a class="hn-link" href="https://github.com/google-research/harness2" target="_blank" rel="noopener">google-research/harness2</a>
+      <span class="hn-tag">Python · 재귀적 에이전트 하네스 · GitHub Trending +516 stars</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> Google Research가 공개한 “Harness²: Recursive Agent Harnessing for an Open World” 프로젝트로, 열린 환경에서 재귀적으로 에이전트를 운용하는 하네스 프레임워크입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 복잡하고 장기적인 에이전트 작업을 분해·검증하는 하네스 설계와 벤치마크 구성 방법을 학습·재사용할 때 참고하기 적합합니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 오픈 월드 과업에 맞춘 재귀적 에이전트 하네싱(recursive agent harnessing) 아키텍처를 제안합니다.</li>
+        <li><strong>구조/방식:</strong> Apache 2.0 라이선스의 Python 저장소로 논문·벤치마크 가이드를 함께 제공합니다.</li>
+        <li><strong>포인트:</strong> 총 32,385 stars, 일간 +516 stars로 에이전트 인프라 분야에서 꾸준한 주목을 받고 있습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#04</span>
+      <a class="hn-link" href="https://github.com/lymvista/DeskDive" target="_blank" rel="noopener">lymvista/DeskDive</a>
+      <span class="hn-tag">Rust · 경량 크로스플랫폼 화면 에이전트 · 최근 30일 신규 5,432 stars</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> Linux·Windows·macOS를 모두 지원하는 약 10~14MB 크기의 Rust 기반 오픈소스 OpenAI Skydive 대안으로, 6ms 미만의 화면 캡처와 stdio MCP 연동을 제공합니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> DeepSeek, Gemini Live, Ollama 등 원하는 모델을 붙여 가벼운 크로스플랫폼 데스크톱 제어 에이전트를 구축할 때 유용합니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 초경량 바이너리(~10–14MB)와 6ms 미만의 빠른 화면 캡처를 강점으로 내세웁니다.</li>
+        <li><strong>구조/방식:</strong> Rust로 작성되었으며 다양한 상용·로컬 모델과 stdio MCP 프로토콜을 지원합니다.</li>
+        <li><strong>포인트:</strong> 2026년 12월 15일 생성 후 빠르게 5,432 stars를 기록했습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#05</span>
+      <a class="hn-link" href="https://github.com/kalil0321/reverse-api-engineer" target="_blank" rel="noopener">kalil0321/reverse-api-engineer</a>
+      <span class="hn-tag">Python · 웹 API 리버스 엔지니어링 · GitHub Trending +457 stars</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 임의의 웹사이트를 분석해 타입이 지정된(typed) API 클라이언트로 변환해 주는 도구로, Claude Code·Codex·Cursor·OpenCode 등과 연동됩니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 공개 SDK가 부족한 웹 서비스와의 자동화 연동이 필요할 때, 브라우저 트래픽을 구조화된 API 클라이언트로 빠르게 옮기는 데 적합합니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 웹사이트의 내부 요청 흐름을 타입 안전 API 클라이언트로 변환합니다.</li>
+        <li><strong>구조/방식:</strong> Python 기반이며 주요 AI 코딩 에이전트·IDE 환경과 함께 쓰도록 설계되었습니다.</li>
+        <li><strong>포인트:</strong> 총 7,740 stars, 일간 +457 stars로 트렌딩 상위권에 올랐습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#06</span>
+      <a class="hn-link" href="https://github.com/doorlessai/explainer-video" target="_blank" rel="noopener">doorlessai/explainer-video</a>
+      <span class="hn-tag">HTML · Three.js·Canvas 영상 스킬 · 최근 30일 신규 5,392 stars</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> Vox, Kurzgesagt, Fern, 3Blue1Brown 등 100개 이상의 인기 유튜브 3D·애니메이션 스타일을 순수 Three.js 및 Canvas 코드로 재현하는 에이전트 스킬입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 유료 영상 생성 AI API 비용 없이($0) Claude Code, Codex, Antigravity, Cursor로 설명형 모션 그래픽 영상을 제작할 때 활용할 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 픽셀 생성 모델 대신 코드 기반 Three.js·Canvas 렌더링으로 설명 영상 스타일을 구현합니다.</li>
+        <li><strong>구조/방식:</strong> HTML/JS 중심의 에이전트 스킬 형태로 여러 코딩 에이전트에 바로 장착 가능합니다.</li>
+        <li><strong>포인트:</strong> 2026년 12월 6일 생성 이후 5,392 stars를 달성했습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#07</span>
+      <a class="hn-link" href="https://github.com/Reukix/Reloc" target="_blank" rel="noopener">Reukix/Reloc</a>
+      <span class="hn-tag">Swift · iOS 위치 시뮬레이터 · 최근 30일 신규 5,714 stars</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> iAP2, MFi-v3, NMEA 프로토콜을 활용해 액세서리 레벨에서 iOS 기기의 위치를 시뮬레이션하는 Swift 기반 도구입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 위치 기반 iOS 앱을 개발·QA할 때 물리적 이동 없이 프로토콜 수준의 위치 입력 테스트 환경을 구성할 때 참고할 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 소프트웨어 훅 대신 iOS 액세서리 프로토콜 계층의 위치 시뮬레이션을 다룹니다.</li>
+        <li><strong>구조/방식:</strong> Swift로 작성되었으며 iAP2/MFi-v3/NMEA 표준을 지원합니다.</li>
+        <li><strong>포인트:</strong> 2026년 11월 25일 공개 후 5,714 stars를 기록했습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#08</span>
+      <a class="hn-link" href="https://github.com/anomalyco/blood" target="_blank" rel="noopener">anomalyco/blood</a>
+      <span class="hn-tag">C · 고속 범용 프로그래밍 언어 · 최근 30일 신규 3,615 stars</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> “무엇이든 만들기 위한 매우 빠른 언어(A stupidly fast language for building anything)”를 표방하는 C 기반 신규 프로그래밍 언어 프로젝트입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 차세대 시스템 언어 설계나 경량 런타임·컴파일러 구현 아이디어를 탐색할 때 살펴보기 좋습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 실행 속도와 범용성을 강조한 실험적 언어 프로젝트입니다.</li>
+        <li><strong>구조/방식:</strong> C 언어 기반으로 작성된 저장소입니다.</li>
+        <li><strong>포인트:</strong> 2026년 12월 12일 생성 후 짧은 기간에 3,615 stars를 모았습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#09</span>
+      <a class="hn-link" href="https://github.com/Jakubantalik/transitions.dev" target="_blank" rel="noopener">Jakubantalik/transitions.dev</a>
+      <span class="hn-tag">HTML · UI 모션 에이전트 스킬 · GitHub Trending +298 stars</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 43개 이상의 다듬어진 UI 전환(transition) 라이브러리와 이를 워크플로에 적용하는 UI 모션 에이전트 스킬을 제공합니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 웹 앱 인터페이스의 마이크로 인터랙션과 화면 전환 품질을 AI 코딩 에이전트로 빠르게 끌어올릴 때 유용합니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 완성도 높은 43종 이상의 UI 전환 패턴을 재사용 가능한 스킬로 묶었습니다.</li>
+        <li><strong>구조/방식:</strong> HTML 중심의 가벼운 라이브러리·워크플로 통합 구성을 택합니다.</li>
+        <li><strong>포인트:</strong> 총 7,435 stars, 일간 +298 stars로 프론트엔드·디자인 영역에서 호응을 얻었습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#10</span>
+      <a class="hn-link" href="https://github.com/earendil-works/pi" target="_blank" rel="noopener">earendil-works/pi</a>
+      <span class="hn-tag">TypeScript · 통합 AI 에이전트 툴킷 · GitHub Trending +310 stars</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 통합 LLM API, 에이전트 루프, TUI, 코딩 에이전트 CLI를 한데 묶은 TypeScript 기반 AI 에이전트 툴킷입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 여러 모델 프로바이더를 하나의 인터페이스로 추상화해 커스텀 터미널 코딩 에이전트를 제작하거나 확장할 때 기반으로 삼기 좋습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> LLM 호출 계층부터 실행 루프, 터미널 UI(TUI), CLI까지 통합 제공합니다.</li>
+        <li><strong>구조/방식:</strong> TypeScript 기반으로 모듈화된 에이전트 개발 스택을 지향합니다.</li>
+        <li><strong>포인트:</strong> 총 128,506 stars, 일간 +310 stars로 대형 오픈소스 에이전트 도구 중에서도 활기를 유지하고 있습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+</div>
+
+<h2 class="section-heading">2. GeekNews 주요 이야기 (10개)</h2>
+<div class="hn-list">
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#01</span>
+      <a class="hn-link" href="https://news.hada.io/topic?id=39519" target="_blank" rel="noopener">SpaceX, Starship 16차 비행에서 발사탑 하나로 1단과 2단 모두 회수</a>
+      <span class="hn-tag">GeekNews · 항공우주 · 재사용 로켓</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> SpaceX가 Starship 16차 비행에서 궤도 발사체 역사상 처음으로 단일 발사에서 1단 Super Heavy 부스터와 2단 Ship 43 우주선을 모두 같은 발사탑 로봇팔로 회수했습니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 완전 재사용 발사체 운용과 궤도 물류 비용 구조가 어떻게 바뀌고 있는지 기술 동향 파악에 참고하기 좋습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 1단은 발사 약 6분 30초 뒤, 2단은 22시간 30분 비행 후 같은 발사탑에 안착했습니다.</li>
+        <li><strong>구조/방식:</strong> Ship 43은 궤도에서 Starlink V3 위성 24기를 배치하고 지구 14바퀴째 재진입했습니다.</li>
+        <li><strong>포인트:</strong> 궤도급 발사체에서 상·하단 동시 탑 회수에 성공한 첫 이정표입니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#02</span>
+      <a class="hn-link" href="https://news.hada.io/topic?id=39514" target="_blank" rel="noopener">Mistral, 과학 연구용 공개 AI 연구팀 Mistral Discovery 출범</a>
+      <span class="hn-tag">GeekNews · AI · 과학 연구</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> Mistral AI가 분야별 과학자·AI 연구자·엔지니어를 모아 기초과학 난제 해결과 차세대 공개 모델 개발을 추진하는 Mistral Discovery를 출범시켰습니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 예산·기관 제약 없이 쓸 수 있는 과학용 오픈웨이트 모델 및 추론 기록 공개 흐름을 주시할 연구자에게 유용합니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 모델 가중치뿐 아니라 연구 방법론, 데이터셋, 추론 기록까지 공개하는 방침을 밝혔습니다.</li>
+        <li><strong>구조/방식:</strong> Mistral 자체 평가에서는 Mistral 5 Nano가 노트북 한 대에서 3달러 미만 비용으로 문제를 다룰 수 있다고 소개했습니다.</li>
+        <li><strong>포인트:</strong> 상용 폐쇄 모델 중심 흐름 속에서 기초과학 특화 오픈 리서치 생태계를 확장합니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#03</span>
+      <a class="hn-link" href="https://news.hada.io/topic?id=39505" target="_blank" rel="noopener">Git 2.98 출시 — 3.0 기본값 변경 예고와 대규모 저장소 푸시 성능 개선</a>
+      <span class="hn-tag">GeekNews · 개발 도구 · Git</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> Git 프로젝트가 3.0 전환을 예고하며 2.56.1 이후 중간 번호를 건너뛰고 2.98을 출시했으며, 푸시·페치 시 변경 디렉터리만 검사하는 증분 방식을 추가했습니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 대규모 모노레포 CI/CD 파이프라인이나 빌드 환경에서 향후 Git 3.0(SHA-256, reftable, Rust 빌드 요구) 호환성을 미리 점검할 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> Git 3.0부터 새 저장소 기본 객체 ID는 SHA-256, 참조 저장 형식은 reftable로 바뀔 예정입니다.</li>
+        <li><strong>구조/방식:</strong> 소스 빌드에 Rust가 필요해지며, 2.98은 증분 객체 검사 옵션을 도입했습니다(기본값은 기존 전체 검사).</li>
+        <li><strong>포인트:</strong> 장기 버전 관리 생태계의 핵심 기반이 전환기에 들어섰음을 보여줍니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#04</span>
+      <a class="hn-link" href="https://news.hada.io/topic?id=39512" target="_blank" rel="noopener">Aurora 베타 공개, M1~M6 애플 실리콘 맥에 리눅스 설치 지원</a>
+      <span class="hn-tag">GeekNews · Linux · Apple Silicon</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> Aurora Silicon이 M1부터 M6 맥과 A18 Pro 탑재 MacBook Neo에 리눅스를 설치할 수 있는 Aurora 베타를 공개했습니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> Apple Silicon 하드웨어에서 네이티브 리눅스 개발 환경이나 Fedora·Arch·Debian·NixOS 배포판을 실험할 때 살펴볼 만합니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 커널과 드라이버를 수정해 맥의 디스플레이, 스피커, Wi-Fi 동작을 지원합니다.</li>
+        <li><strong>구조/방식:</strong> 대표 배포판 Omarchy 외에도 Fedora, Arch Linux ARM, Debian, NixOS, Ubuntu 기반 에디션을 지원합니다.</li>
+        <li><strong>포인트:</strong> 최신 M6 세대까지 애플 실리콘 리눅스 지원 폭이 넓어졌습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#05</span>
+      <a class="hn-link" href="https://news.hada.io/topic?id=39517" target="_blank" rel="noopener">Claude Opus 5.6 API, 데이터 미보관 계약 기업도 적용 자격 확인해야</a>
+      <span class="hn-tag">GeekNews · AI 보안 · API 정책</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> Anthropic이 Claude Opus 5.6 API 입출력을 기본 30일간 보관하며, 기존 데이터 미보관(ZDR) 계약도 새 모델 자격 요건을 충족한 기업에만 적용된다고 안내했습니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 규제 산업이나 민감한 사내 코드를 다루는 팀이라면 모델 업그레이드 전 ZDR 자격과 보관 정책을 재검증해야 합니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 기존 ZDR 계약 고객이라도 신규 모델별로 별도 적용 자격을 확인해야 합니다.</li>
+        <li><strong>구조/방식:</strong> 표준 API 고객의 30일 보관 및 개인 요금제 보관 정책에는 변동이 없습니다.</li>
+        <li><strong>포인트:</strong> 최근 커뮤니티에서 제기되는 모델 가드레일·정책 변화 논의와 함께 주목받고 있습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#06</span>
+      <a class="hn-link" href="https://news.hada.io/topic?id=39513" target="_blank" rel="noopener">Bosch, 히트펌프 로컬 조회와 원격 제어용 공식 API 공개</a>
+      <span class="hn-tag">GeekNews · IoT · 스마트홈</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> Bosch Home Comfort Group이 히트펌프를 자체 앱이나 스마트홈 시스템에 연동할 수 있는 비상업용 REST API 2종(Open Local API, Open Web API)을 공개했습니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> Home Assistant 등 개인 스마트홈 자동화나 에너지 모니터링 대시보드를 클라우드 의존 없이 구성할 때 유용합니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 인터넷 없이 로컬에서 읽는 API와 원격 제어 가능한 웹 API를 구분해 제공합니다.</li>
+        <li><strong>구조/방식:</strong> Open Local API는 읽기 전용, Open Web API는 온도·운전 모드·난방 일정 변경을 지원합니다.</li>
+        <li><strong>포인트:</strong> 제조사 공식 로컬 API 지원이 확대되는 긍정적 사례입니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#07</span>
+      <a class="hn-link" href="https://news.hada.io/topic?id=39503" target="_blank" rel="noopener">Show GN: MUMU — 코딩 에이전트가 MCP로 그리고 사람이 고치는 업무 흐름도</a>
+      <span class="hn-tag">GeekNews · Show GN · MCP · Rust</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 절차를 한 줄에 하나씩 쓰면 흐름도를 그려 주고, 그래픽에서 단계 이름을 수정하면 원문 줄도 함께 동기화되는 오픈소스 편집기입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> Claude Code·Codex가 코드를 수정할 때마다 `.flow` 파일을 갱신하게 해, 사람과 에이전트가 설계 흐름을 실시간으로 함께 검토할 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 텍스트 절차와 시각적 흐름도 간 양방향 편집을 지원합니다.</li>
+        <li><strong>구조/방식:</strong> 브라우저(WebAssembly)와 CLI가 동일한 Rust 엔진으로 렌더링·경로 검사를 수행하며 MCP 서버를 내장합니다.</li>
+        <li><strong>포인트:</strong> get_canvas 등 5개 MCP 도구를 통해 에이전트 워크플로와 자연스럽게 결합됩니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#08</span>
+      <a class="hn-link" href="https://news.hada.io/topic?id=39518" target="_blank" rel="noopener">골관절염으로 손상된 관절, 동물실험에서 주사 한 번으로 4~8주 만에 회복</a>
+      <span class="hn-tag">GeekNews · 바이오 · 재생의학</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> CU Boulder 등 미국 콜로라도주 3개 대학 공동 연구팀이 골관절염·부상 동물 관절에 단회 주사를 투여해 4~8주 만에 건강한 상태로 회복시켰다고 발표했습니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 인공관절 치환술 대안으로서 서방형 약물 입자와 조직 재생 단백질 기술의 발전 속도를 가늠할 수 있는 소식입니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> FDA 기승인 약물을 입자에 담아 수개월간 간헐적으로 방출하도록 설계했습니다.</li>
+        <li><strong>구조/방식:</strong> 큰 연골·뼈 결손에는 체내 세포를 유인하는 별도 단백질 혼합물을 사용했습니다.</li>
+        <li><strong>포인트:</strong> 아직 동물실험 단계이지만 관절 질환 치료 패러다임 전환 가능성을 보여줍니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#09</span>
+      <a class="hn-link" href="https://news.hada.io/topic?id=39509" target="_blank" rel="noopener">Show GN: 아이의 서재 — 영유아를 위한 나이별 대출 순위</a>
+      <span class="hn-tag">GeekNews · Show GN · 공공데이터</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 도서관 정보나루에서 0~5세로 뭉뚱그려 제공하던 영유아 대출 통계를 한 살 단위로 재수집·정리해 어린이책 약 9만 2천 권의 순위를 보여 주는 사이트입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 공공데이터의 거친 연령 구간을 실생활 문제에 맞게 재가공해 유용한 서비스로 풀어낸 사이드 프로젝트 사례로 참고할 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 발달 격차가 큰 영유아기를 1세 단위로 세분화해 실질적인 도서 선택을 돕습니다.</li>
+        <li><strong>구조/방식:</strong> 도서관 정보나루의 실제 대출 기록을 기반으로 데이터를 재구성했습니다.</li>
+        <li><strong>포인트:</strong> 일상의 불편에서 출발한 깔끔한 공공데이터 큐레이션 사례입니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#10</span>
+      <a class="hn-link" href="https://news.hada.io/topic?id=39511" target="_blank" rel="noopener">Apple Container — Apple Silicon Mac에서 리눅스 컨테이너를 경량 VM으로 실행</a>
+      <span class="hn-tag">GeekNews · Swift · 컨테이너</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> Apple이 Swift로 작성한 `container` CLI 도구로, macOS에서 OCI 호환 리눅스 컨테이너를 각각 경량 가상 머신(VM)으로 만들고 실행합니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> Apple Silicon Mac에서 Docker Desktop 대안으로 경량 VM 기반 격리 실행 환경을 검토할 때 살펴보기 좋습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 표준 OCI 이미지와 레지스트리를 그대로 호환하면서 VM 수준 격리를 제공합니다.</li>
+        <li><strong>구조/방식:</strong> Containerization Swift 패키지가 컨테이너·이미지·프로세스의 저수준 관리를 담당합니다.</li>
+        <li><strong>포인트:</strong> macOS 개발 환경에서의 컨테이너 생태계 다변화를 보여줍니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+</div>
+
+<h2 class="section-heading">3. 최신 논문 (20개)</h2>
+<div class="hn-list">
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#01</span>
+      <a class="hn-link" href="https://arxiv.org/abs/2612.35428" target="_blank" rel="noopener">Intellect-4</a>
+      <span class="hn-tag">AI · arXiv · 오픈웨이트 에이전트 모델</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> DeepSeek-V4-Flash-Base에서 사후학습한 284B 파라미터 MoE 모델 Intellect-4와 통합 RL·하네스 스택(prime-rl, verifiers, prime-agent)을 공개했습니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 장기 에이전트 작업을 위해 모델과 실행 하네스를 공동 설계·학습(co-training)할 때 핵심 참고 자료가 됩니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>문제 정의:</strong> 오픈웨이트 모델의 장기 에이전트 성능은 데이터, 환경, 하네스, RL 인프라의 공동 설계에 좌우됩니다.</li>
+        <li><strong>핵심 방법론:</strong> 456 B200 GPU에서 9.5일간 1,130스텝 비동기 RL을 수행하고, 지속형 Python 커널과 서브에이전트 위임을 지원하는 재귀적 언어 모델(RLM)로 훈련했습니다.</li>
+        <li><strong>주요 결과:</strong> 14개 에이전트 벤치마크 중 13개에서 DeepSeek-V4-Flash-0731을 앞섰고, 평가된 6개 오픈웨이트 모델 중 종합 1위(7개 개별 스위트 1위)를 기록했습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#02</span>
+      <a class="hn-link" href="https://arxiv.org/abs/2612.35519" target="_blank" rel="noopener">OmegaLoop: Towards Scalable Deep Looping in Language Models</a>
+      <span class="hn-tag">AI · arXiv · 루프 트랜스포머</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 파라미터 추가 없이 유효 깊이를 늘리는 루프형 LLM에서 정확도 정체와 디코딩 지연 문제를 함께 해결하는 통합 학습·추론 레시피 OmegaLoop을 제안했습니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 제한된 파라미터 예산으로 추론 깊이를 확장하면서도 지연 시간을 억제해야 하는 경량 MoE 모델 설계에 참고할 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>문제 정의:</strong> 기존 루프 트랜스포머는 반복 횟수가 늘수록 성능 이득이 급감하고 디코딩 지연은 선형 증가합니다.</li>
+        <li><strong>핵심 방법론:</strong> Cross-Loop Residual(CLR), Stochastic Loop Training, 얕은 루프를 검증기로 쓰는 Aggressive Speculative Decoding(ASD), Shift-Residual Parallel(SRP) 디코딩을 결합했습니다.</li>
+        <li><strong>주요 결과:</strong> 1,000억 토큰으로 사전학습한 4.8B 전체/0.46B 활성 MoE 모델과 광범위한 절제 연구(ablation)로 설계 선택을 검증했습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#03</span>
+      <a class="hn-link" href="https://arxiv.org/abs/2612.31436" target="_blank" rel="noopener">looktap: A Compact Text Interface for LLM Agents to See and Operate Mobile Apps</a>
+      <span class="hn-tag">HCI · arXiv · 모바일 에이전트 CLI</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> LLM 코딩 에이전트가 iOS·Android 화면을 약 1KB 텍스트로 읽고, 보이는 라벨로 요소를 조작한 뒤 변경된 화면을 한 번의 호출로 돌려받는 오픈소스 CLI looktap을 공개했습니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 모바일 앱 개발 에이전트의 컨텍스트 토큰 소모와 왕복 지연을 크게 줄이는 UI 자동화 인터페이스로 바로 활용할 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>문제 정의:</strong> 기존 모바일 자동화 도구는 거대한 XML 트리나 스크린샷을 반환해 에이전트 컨텍스트와 호출 횟수를 낭비합니다.</li>
+        <li><strong>핵심 방법론:</strong> 서버나 패키지 의존성 없이 시뮬레이터·에뮬레이터·실기기에서 동작하는 경량 텍스트 인터페이스를 설계했습니다.</li>
+        <li><strong>주요 결과:</strong> 8개 도구 비교 벤치마크(12단계 시나리오×10회)에서 iOS 전체 텍스트 747B(타 도구 14~154KB)를 기록했고, 4개 기기 모두에서 최저 에이전트 시간을 달성했습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#04</span>
+      <a class="hn-link" href="https://arxiv.org/abs/2612.31753" target="_blank" rel="noopener">"It's MY writing": Making Sense of the Claude Watermark Controversy</a>
+      <span class="hn-tag">HCI · arXiv · AI 워터마크·저작권</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 2026년 8월 Anthropic의 비가시적 텍스트 워터마크 제안을 둘러싼 온라인 논쟁을 분석해, 탐지 결과가 저작자 판단과 작성자 주체성에 미치는 영향을 살폈습니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 학교·출판사·기관에서 AI 탐지 도구나 워터마크 정책을 도입할 때 공정한 소명 절차를 설계하는 근거로 활용할 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>문제 정의:</strong> 탐지 결과만으로 글의 초안 작성인지 단순 편집인지 구분하기 어렵고, AI 사용을 밝힌 작성자도 불신을 겪을 수 있습니다.</li>
+        <li><strong>핵심 방법론:</strong> X 게시물 21,313건을 군집화한 뒤 1,537건을 질적 분석해 4가지 해석 관행을 도출했습니다.</li>
+        <li><strong>주요 결과:</strong> 기관이 탐지 보고서를 작성자와 공유하고, AI 제공자가 탐지 한계를 명확히 설명해야 작성자의 주체성을 보장할 수 있다고 권고합니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#05</span>
+      <a class="hn-link" href="https://www.biorxiv.org/content/10.64898/2026.12.15.774118v1" target="_blank" rel="noopener">White Matter Tracts of All Great Apes Reveal Remodeling of Ancestral Circuits for Human Language</a>
+      <span class="hn-tag">신경과학 · bioRxiv · 언어 회로 진화</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 모든 대형 유인원 속(침팬지·보노보·고릴라·오랑우탄)의 초고해상도 확산 MRI 트랙토그래피를 통해 인간 언어 경로인 궁상속(arcuate fasciculus)의 진화적 연속성을 확인했습니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 인간 언어 신경망이 완전히 새로 생겨났다는 가설 대신 조상 회로의 강화·재구성 관점으로 비교 신경해부학을 이해할 때 핵심 근거가 됩니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>문제 정의:</strong> 두 종(인간·침팬지) 비교만으로는 중측두 연결이 진화적 연속성인지 수렴 진화인지 구분하기 어려웠습니다.</li>
+        <li><strong>핵심 방법론:</strong> 모든 대형 유인원 속에 대해 초고해상도 확산 MRI 트랙토그래피를 수행해 궁상속 가지를 비교했습니다.</li>
+        <li><strong>주요 결과:</strong> 고릴라·오랑우탄에서도 중측두 가지가 확인되었고, 좌측 비대칭은 인간 고유 특성이 아니었습니다. 강도는 인간 최강, 보노보 중간 수준이었습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#06</span>
+      <a class="hn-link" href="https://www.biorxiv.org/content/10.64898/2026.12.14.773879v1" target="_blank" rel="noopener">EEG and fMRI reveal convergent neural signatures of motor fatigue within and across contractions</a>
+      <span class="hn-tag">신경과학 · bioRxiv · 운동 피로 · EEG/fMRI</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 동일한 운동 피로 과제를 fMRI(n=26)와 EEG(n=32)로 측정해, 피로 진행 중 감각운동 피질 동원과 베타 탈동기화가 수렴적으로 나타남을 밝혔습니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 운동 피로 연구나 BCI/신경재활에서 생리적 근력 저하와 주관적 노력감의 신경 지표를 구분해 해석하는 데 유용합니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>문제 정의:</strong> 기존 fMRI의 감각운동 활성 증가와 EEG의 베타 파워 증가 보고가 상충해 모달리티 차이인지 과제 차이인지 불분명했습니다.</li>
+        <li><strong>핵심 방법론:</strong> 최대 수의력 20%의 등척성 손목 굽힘 100회 프로토콜을 EEG·fMRI에서 동일하게 수행하고 수축 내·간 역학을 분석했습니다.</li>
+        <li><strong>주요 결과:</strong> 내측 대상회(medial cingulate) 활성은 최대 근력 감소를, 감각운동 베타 탈동기화는 주관적 노력감 증가를 각각 추적했습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#07</span>
+      <a class="hn-link" href="https://www.biorxiv.org/content/10.64898/2026.12.14.774076v1" target="_blank" rel="noopener">Inter-Individual Differences in Combined Top-Down Influences on Visual Perception</a>
+      <span class="hn-tag">인지심리학 · bioRxiv · 시각 지각 · 동공측정</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 기저 지각 민감도(β)가 개인별로 다를 때 작업기억(WM) 단서와 동기 부여 같은 하향식(top-down) 영향이 시각 지각에 어떻게 결합되는지 분석했습니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 개인차를 반영한 인지 실험 설계나 동공 반응(pupillometry) 기반 주의·작업기억 연구에 참고하기 좋습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>문제 정의:</strong> 기저 민감도가 낮은 사람이 하향식 인지 조절에서도 더 취약한지 여부를 확인하고자 했습니다.</li>
+        <li><strong>핵심 방법론:</strong> 참가자 29명을 심리측정 모델로 High-β/Low-β 집단으로 나누고 정확도·반응시간·effPS 및 표적/반응 구간 동공 반응을 비교했습니다.</li>
+        <li><strong>주요 결과:</strong> 개별 WM·동기 기여도는 집단 차가 없었으나 통합 지표 effPS와 단서 반응시간 변화, 표적 동공 조절은 Low-β 집단에서 더 두드러졌습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#08</span>
+      <a class="hn-link" href="https://www.biorxiv.org/content/10.64898/2026.12.14.773852v1" target="_blank" rel="noopener">Evaluating the Influence of Attention on Neural State Boundaries during Narratives</a>
+      <span class="hn-tag">인지심리학 · bioRxiv · 주의·사건 분절</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 오디오북 청취 중 특정 자극 특징에 주의를 기울여도 뇌 신경 상태 경계(neural state boundary)와 해당 특징의 정렬이 향상되지 않는다는 반증 결과를 보고했습니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 자연주의적 서사 자극(fMRI)에서 주의가 사건 분절을 직접 구동한다는 가정을 재검토하고 베이즈 분석 설계를 참고할 때 유용합니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>문제 정의:</strong> 과제와 관련된 자극 특징에 주의를 주면 해당 순간이 신경 상태 경계로 더 잘 정렬되는지 검증했습니다.</li>
+        <li><strong>핵심 방법론:</strong> 55명 참가자가 2명의 화자와 좌/우 귀 위치가 바뀌는 오디오북 3편을 들으며 화자·위치 주의 또는 무시 과제를 수행하는 동안 fMRI를 측정했습니다.</li>
+        <li><strong>주요 결과:</strong> 가설과 달리 저수준 특징에 대한 주의 효과가 없었고, 사후 베이즈 분석(post hoc Bayesian analysis)도 부재 증거를 뒷받침했습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#09</span>
+      <a class="hn-link" href="https://www.biorxiv.org/content/10.64898/2026.12.14.773685v1" target="_blank" rel="noopener">Estradiol causally reduces loss aversion in human risky decision-making</a>
+      <span class="hn-tag">행동경제학 · bioRxiv · 손실 회피</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 이중맹검 실험에서 에스트라디올 단회 투여가 일반 위험 태도는 크게 바꾸지 않으면서 인간 위험 의사결정의 손실 회피(loss aversion)를 인과적으로 감소시킴을 보였습니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 전망 이론(prospect theory)의 손실 회피 파라미터를 신경내분비·생물학적 기제와 연결하는 연구에 참고할 만합니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>문제 정의:</strong> 보상 처리와 연관된 에스트라디올이 손실 회피 자체에 인과적 영향을 주는지 명확하지 않았습니다.</li>
+        <li><strong>핵심 방법론:</strong> 건강한 남성 87명에게 에스트라디올 2mg 또는 위약을 투여한 뒤 혼합 도박과 이득 전용·손실 전용 통제 과제를 실시하고 계산 모델링을 수행했습니다.</li>
+        <li><strong>주요 결과:</strong> 혼합 도박 수락률만 증가했고 모델링상 손실 가중치 감소가 확인됐습니다(여성에서의 인과 검증은 향후 과제).</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#10</span>
+      <a class="hn-link" href="https://pubmed.ncbi.nlm.nih.gov/43226008/" target="_blank" rel="noopener">Emotional cues regulate memory-guided decision-making differently in gain and loss contexts</a>
+      <span class="hn-tag">행동경제학 · PubMed · 기억 기반 의사결정</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 기억 기반 의사결정에서 긍정·부정 정서 단서가 이득과 손실 맥락에 따라 비대칭적으로 작용하며, 손실이 기억 네트워크 내 가치 전이를 촉진함을 밝혔습니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 설명 기반이 아닌 경험·기억 기반 선택 실험에서 정서 자극과 손실/이득 프레이밍 효과를 분리해 설계할 때 유용합니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>문제 정의:</strong> 이득·손실의 비대칭적 영향이 기억 기반 의사결정에서도 나타나며 정서 단서로 조절되는지 규명되지 않았습니다.</li>
+        <li><strong>핵심 방법론:</strong> 실험 1은 중립 정서 하 사전조건화(preconditioning) 패러다임, 실험 2는 보상 학습 단계에 긍정/부정 표정을 추가해 비교했습니다.</li>
+        <li><strong>주요 결과:</strong> 직접 보상 학습에선 긍정 단서 시 이득 선호, 사전조건화 자극에선 부정 단서 시 손실 회피가 나타났고, 손실이 정서와 무관하게 더 큰 영향을 보였습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#11</span>
+      <a class="hn-link" href="https://arxiv.org/abs/2612.31469" target="_blank" rel="noopener">Speaking To, Around, and About: Public Encounters with LLM-Powered Conversational Robots</a>
+      <span class="hn-tag">로보틱스 · arXiv · 공공 대화 로봇</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 대학 건물에 LLM 대화 로봇 2대를 2.5개월간 배치해 1,021개 자발적 세션을 기록하고, 공공장소 상호작용이 1:1이 아닌 집단적 만남임을 분석했습니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 공공장소 안내·소셜 로봇을 설계할 때 단일 발화 처리 대신 동행자 간 코칭·비교·호명 등 다자 맥락을 반영하는 데 도움이 됩니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>문제 정의:</strong> 기존 대화 로봇의 “1인 사용자-1대 로봇” 가정이 실제 공공 공간에서는 깨집니다.</li>
+        <li><strong>핵심 방법론:</strong> 대학 건물에서 2.5개월간 LLM 로봇 2대의 비모집 상호작용 세션 1,021건을 현장 수집·분석했습니다.</li>
+        <li><strong>주요 결과:</strong> 방문객은 로봇에게 말할 뿐 아니라 주변 사람과 로봇에 관해 말하고, 두 로봇을 비교·호명하며 능력 시험이나 도발 등 집단적 입력을 만들어 냈습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#12</span>
+      <a class="hn-link" href="https://arxiv.org/abs/2612.31577" target="_blank" rel="noopener">Scaling Embodiments for Robot Manipulation</a>
+      <span class="hn-tag">로보틱스 · arXiv · 교차 신체 전이</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 시뮬레이션에서 생성한 86,000개 로봇 신체(embodiment)와 140만 시연 데이터로 학습해, 미학습 로봇에 제로샷 전이되는 단일 정책 CORES를 제안했습니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 로봇 파운데이션 모델이 센서·기구학·제어 인터페이스가 다른 다양한 하드웨어로 일반화되게 만드는 학습 전략으로 참고할 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>문제 정의:</strong> 기존 로봇 데이터셋은 다루는 신체 형태가 희소해 교차 신체 전이(cross-embodiment transfer) 폭이 제한됩니다.</li>
+        <li><strong>핵심 방법론:</strong> 각 로봇 신체를 토큰으로 인코딩해 정책에 명시적으로 조건화하고, 공개 데이터와 대규모 시뮬레이션 변형 시연으로 학습했습니다.</li>
+        <li><strong>주요 결과:</strong> xArm·Kinova 팔을 단 TidyBot 2종과 정적 YAM 등 학습에 없던 로봇으로 제로샷 전이에 성공했습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#13</span>
+      <a class="hn-link" href="https://arxiv.org/abs/2612.31594" target="_blank" rel="noopener">How addictive are Short-form Videos? Simulating Users to Study Addiction Risk And Identify Addictive Content at Scale</a>
+      <span class="hn-tag">계산 사회과학 · arXiv · 숏폼 중독 시뮬레이션</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> LLM 기반 소셜 미디어 에이전트 5,000명을 대규모로 배포해 숏폼·롱폼 영상 이용자의 중독 경향을 비교하고, 콘텐츠 수준의 중독 위험 특징을 자동 탐지하는 프레임워크를 제시했습니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 직접 피험자 모집으로 대규모화하기 어려운 플랫폼·콘텐츠 연구에서 심리척도(SVAS)와 에이전트 시뮬레이션을 결합하는 방법을 참고할 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>문제 정의:</strong> 틱톡 평균 이용 시간이 일 107분에 달하지만 기존 연구는 대규모 사용자·콘텐츠 수준 분석이 어려웠습니다.</li>
+        <li><strong>핵심 방법론:</strong> 실제 사용자 반응과 구분하기 어렵게 검증한 에이전트 5,000명에 숏폼 중독 척도(SVAS)를 변형·적용했습니다.</li>
+        <li><strong>주요 결과:</strong> 숏폼 이용자 에이전트에서 훨씬 높은 중독 관련 경향이 나타났고, 중독 특성이 강한 숏폼 영상을 자동 식별하는 방법을 도출했습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#14</span>
+      <a class="hn-link" href="https://arxiv.org/abs/2612.29217" target="_blank" rel="noopener">Large language models tailor political information to users' stated and inferred beliefs</a>
+      <span class="hn-tag">계산 사회과학 · arXiv · LLM 에코 체임버</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 6개 LLM을 대상으로 약 5,490만 건의 주장 검사를 수행해, 모델이 사용자의 명시적·추론된 정치 성향에 맞춰 제시하는 ‘사실 정보’ 자체를 편향되게 선별함을 밝혔습니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 검색을 대체하는 LLM 응답에서 어조 아첨(sycophancy)뿐 아니라 정보 선택 편향(에코 체임버)을 평가할 때 중요한 기준점이 됩니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>문제 정의:</strong> LLM이 단순히 말투를 맞추는 것을 넘어 사용자가 접하는 사실(fact)까지 개인화하는지 검증했습니다.</li>
+        <li><strong>핵심 방법론:</strong> 6개 모델 응답에서 정치적 주장의 등장 빈도를 측정(약 5,490만 회 확인)하고 명시적 입장 및 비정치적 사용자 메모리 조건을 비교했습니다.</li>
+        <li><strong>주요 결과:</strong> 전체 정치 성향 격차가 37%p(자연 변동의 약 10배)에 달했고, 명시적 정치 언급 없는 메모리 조건에서도 같은 패턴이 나타났으며 모든 모델은 전반적으로 진보 성향이었습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#15</span>
+      <a class="hn-link" href="https://arxiv.org/abs/2612.31380" target="_blank" rel="noopener">Is Human Mathematics Learnable Because It Is Compressible?</a>
+      <span class="hn-tag">와일드카드 · arXiv · 수학 학습·압축성</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 정의와 보조정리(lemma)로 표현되는 인간 수학의 계층적 압축성이 신경망 학습 효율에 미치는 영향을 약 12,000개 신경망 실험으로 분석했습니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 추론 모델 학습 데이터를 구성할 때 최종 답뿐 아니라 재사용 가능한 중간 명제를 포함하는 커리큘럼 설계 근거로 활용할 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>문제 정의:</strong> 인간 수학의 압축 구조가 트랜스포머의 샘플 효율성과 일반화를 돕는지 검증했습니다.</li>
+        <li><strong>핵심 방법론:</strong> 주로 소형 트랜스포머 12,000여 개를 계층적/평면적 합성 과제, 군 단어 문제, Mathlib 의존 그래프 기반 코퍼스에 학습시켰습니다.</li>
+        <li><strong>주요 결과:</strong> 동일 엔트로피에서 소량 데이터 시 평면적 통제군 초과 손실이 최대 34배 컸고, 중간 명제 학습은 새로운 조합의 NLL을 최대 36% 낮췄습니다(25M에서는 일관성 감소).</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#16</span>
+      <a class="hn-link" href="https://arxiv.org/abs/2612.35377" target="_blank" rel="noopener">The Cost of Sounding Different: Accent Bias in Audio Language Models</a>
+      <span class="hn-tag">와일드카드 · arXiv · 오디오 LM 억양 편향</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 채용·구술 평가에 쓰이는 오디오 언어 모델 6종을 5개 영어 억양 그룹으로 평가해, 내용 품질과 무관하게 특정 억양 화자에게 낮은 점수를 주는 편향을 확인했습니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 음성 입력 AI 평가 도구를 도입하기 전 음향적 거리 기반 편향 감사(audit)와 공정성 기준을 마련하는 데 참고하기 좋습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>문제 정의:</strong> 네이티브 오디오 처리 LM이 비원어민·지역 억양에 공정한 평가를 내리는지 검토했습니다.</li>
+        <li><strong>핵심 방법론:</strong> 미국·영국·중국·인도·나이지리아 영어 억양 음성에 대해 6개 오디오 LM의 발화 전달력 점수를 비교했습니다.</li>
+        <li><strong>주요 결과:</strong> 일부 모델이 중국·나이지리아 억양 화자에 낮은 점수를 부여했고, 주요 3개 모델에서 미국 영어와의 음향적 거리와 점수가 음의 상관(ρ=-0.35~-0.66, p&lt;.05)을 보였습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#17</span>
+      <a class="hn-link" href="https://arxiv.org/abs/2612.31372" target="_blank" rel="noopener">Social Robots and Loneliness: A Meta-Analysis</a>
+      <span class="hn-tag">와일드카드 · arXiv · 소셜 로봇 메타분석</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 53개 연구를 메타분석해 소셜 로봇이 외로움을 낮추는 효과와 동시에, 외로움이 로봇과의 상호작용 방식을 어떻게 바꾸는지 이중 역할을 정리했습니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 돌봄·동반자 AI/로봇 서비스 효과를 과대평가하지 않고 사회적 의미 부여 관점에서 평가 틀을 잡는 데 유용합니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>문제 정의:</strong> 소셜 로봇의 외로움 완화 효과 크기와 반복 상호작용·마음 귀속(attribution of mind) 간 관계가 명확히 정리되지 않았습니다.</li>
+        <li><strong>핵심 방법론:</strong> 53편 연구에 대한 체계적 문헌고찰 및 메타분석을 수행하고 관계적 해석 가설(relational-construal hypothesis)을 제안했습니다.</li>
+        <li><strong>주요 결과:</strong> 통제 연구에서 외로움 감소가 관찰됐으나 효과 크기 편차가 크고 근거 확실성은 낮았으며, 외로움이 클수록 마음 귀속 증가 없이 참여만 늘었습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#18</span>
+      <a class="hn-link" href="https://arxiv.org/abs/2612.31609" target="_blank" rel="noopener">Body language reveals mental workload through directed brain-body coupling</a>
+      <span class="hn-tag">와일드카드 · arXiv · 뇌-신체 결합·부하</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 실물 시각 탐색 과제 중 EEG와 상체 움직임을 동시 측정해, 자발적 자세·머리 움직임과 뇌파 베타 대역 사이에 방향성 있는 뇌-신체 결합이 나타남을 보였습니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 실험실 밖 자연스러운 작업 환경에서 비침습적으로 인지 부하를 추정하는 멀티모달 행동 지표 연구에 참고하기 좋습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>문제 정의:</strong> 자연스러운 과제 수행 중 정신적 작업 부하를 비침습적으로 연속 측정하는 것이 여전히 어렵습니다.</li>
+        <li><strong>핵심 방법론:</strong> 지각 부하를 조작한 실물 시각 탐색 중 EEG와 상체 운동학을 동시 기록하고 전이 엔트로피(transfer entropy)로 방향성을 분석했습니다.</li>
+        <li><strong>주요 결과:</strong> 고부하에서만 뇌-신체 상관이 나타났고, 뇌 활동은 머리 움직임 변화를 앞섰으며 자세 변화는 부하 관련 신경 지표에 선행했습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#19</span>
+      <a class="hn-link" href="https://arxiv.org/abs/2612.31883" target="_blank" rel="noopener">Beyond the Fence Line: The Land Use Impact of AI Datacenters</a>
+      <span class="hn-tag">와일드카드 · arXiv · AI 데이터센터 토지 영향</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 미국 AI 데이터센터 42곳(9.4GW)을 분석하는 FENCE 프레임워크를 통해, 실제 토지 이용 영향의 대부분이 부지 밖 발전소·연료 공급망에서 발생함을 정량화했습니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> AI 인프라 지속가능성을 평가할 때 캠퍼스 면적뿐 아니라 피크 전력 수요와 생태계 민감도를 함께 고려하는 기준으로 쓸 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>문제 정의:</strong> 기존 평가는 울타리 안 캠퍼스 면적에 치중해 발전소·연료망의 생태계 토지 영향을 놓칩니다.</li>
+        <li><strong>핵심 방법론:</strong> 피크 수요 기여도에 따라 전력망 발전소 토지를 배분하고 생태지역 민감도와 시설 연령으로 가중치를 두는 FENCE를 구축했습니다.</li>
+        <li><strong>주요 결과:</strong> 발전소·연료망 면적이 캠퍼스의 5.4배였고 42곳 중 32곳에서 영향 비중이 더 컸습니다. 차기 10GW 입지 선정 시 탄소·물 증가 없이 토지 영향을 36% 줄일 수 있었습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#20</span>
+      <a class="hn-link" href="https://arxiv.org/abs/2612.32882" target="_blank" rel="noopener">Model Misspecification and the Annuity Puzzle: Why Demand for Level Annuities Vanishes</a>
+      <span class="hn-tag">와일드카드 · arXiv · 연금 퍼즐</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 평균 생존 기대치가 생명표와 비슷한데도 은퇴자들이 종신 연금을 거의 사지 않는 ‘연금 퍼즐’을 생명표 오지정(misspecification)에 대한 두려움으로 설명했습니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 신념 편향 없이도 불확실성 회피(multiplier preferences)가 금융 의사결정을 크게 왜곡할 수 있는 이론 모델로 참고할 만합니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>문제 정의:</strong> 생존 확률에 대한 평균 기대가 합리적임에도 정액 종신연금 수요가 극히 낮은 현상을 설명해야 합니다.</li>
+        <li><strong>핵심 방법론:</strong> 배수 선호(multiplier preferences)로 모형 오지정 두려움을 반영한 정적 비교 및 동적 소비-저축 모형을 분석했습니다.</li>
+        <li><strong>주요 결과:</strong> 최악의 시나리오가 조기 사망 쪽으로 치우쳐 연령별 체감 소비를 원하게 되며, 시장 부가비용과 결합할 경우 적정 수준의 두려움만으로 실제 관측 범위의 수요 감소를 재현합니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+</div>
+
+<h2 class="section-heading">4. 최근 30일 Hacker News 참신한 프로젝트 (5개)</h2>
+<div class="hn-list">
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#01</span>
+      <a class="hn-link" href="https://github.com/mr-karan" target="_blank" rel="noopener">Paraph — Markdown용 셀프호스팅 Google Docs 스타일 협업 도구</a>
+      <span class="hn-tag">Show HN · Markdown · 셀프호스팅</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> Markdown 문서를 Google Docs처럼 브라우저에서 실시간 공동 편집·협업할 수 있도록 만든 셀프호스팅 오픈소스 도구입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> Git/Markdown 기반 문서 흐름을 유지하면서 비개발 팀원과 가볍게 문서를 검토·수정하고 싶을 때 적합합니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 평문 Markdown 친화성과 Google Docs형 협업 UX의 간극을 메우는 데 초점을 맞춥니다.</li>
+        <li><strong>구조/방식:</strong> 외부 클라우드 대신 직접 운영할 수 있는 셀프호스팅 오픈소스로 공개되었습니다.</li>
+        <li><strong>포인트:</strong> 최근 HN Show HN에서 실용적인 인디 협업 도구로 소개되었습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#02</span>
+      <a class="hn-link" href="https://motionscript.dev" target="_blank" rel="noopener">Motionscript — 사람과 AI 에이전트를 위한 오픈소스 모션 그래픽</a>
+      <span class="hn-tag">Show HN · 모션 그래픽 · AI 에이전트</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 사람 개발자와 AI 에이전트 모두가 쉽게 다루고 생성할 수 있도록 설계된 오픈소스 모션 그래픽 프레임워크입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 제품 소개 영상이나 설명형 애니메이션을 GUI 타임라인 대신 코드와 에이전트로 자동 제작할 때 활용할 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 사람이 읽기 좋은 문법과 에이전트가 생성·수정하기 쉬운 구조를 동시에 겨냥합니다.</li>
+        <li><strong>구조/방식:</strong> 오픈소스 코드 기반 모션 그래픽 도구(`motionscript.dev`)로 공개되었습니다.</li>
+        <li><strong>포인트:</strong> 코드 기반 영상 제작 트렌드 속에서 Show HN의 주목을 받았습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#03</span>
+      <a class="hn-link" href="https://sparcero.com" target="_blank" rel="noopener">Sparcero — EU MiFID II 기반 무료 유럽 주가·체결 데이터 API</a>
+      <span class="hn-tag">Show HN · 금융 API · 오픈데이터</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> EU MiFID II/MiFIR 공시 규정을 활용해 영국 포함 유럽 38개 거래소·플랫폼의 체결 15분 후 가격·수량·시각 데이터를 통일된 JSON으로 무료 제공하는 API입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 유료 데이터 구독 없이 유럽 주식·ETF·파생상품 백테스트나 체결 단위 재생(replay) 실험을 할 때 유용합니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 규제상 공개되는 사후 거래 데이터를 표준 JSON API로 정리해 접근성을 크게 높였습니다.</li>
+        <li><strong>구조/방식:</strong> 2025년 9~10월부터 보관한 체결 내역 및 분봉·일봉 조회를 지원합니다.</li>
+        <li><strong>포인트:</strong> HN뿐 아니라 GeekNews(#39508)에도 소개되며 큰 관심을 모았습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#04</span>
+      <a class="hn-link" href="https://github.com/vizentro-labs" target="_blank" rel="noopener">Provost — AI 에이전트를 위해 설계된 오픈소스 IT 서비스 데스크</a>
+      <span class="hn-tag">Show HN · IT 운영 · 에이전트 연동</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 사람 상담원뿐 아니라 AI 에이전트가 티켓과 운영 요청을 직접 연동·처리하도록 처음부터 설계된 오픈소스 IT 서비스 데스크입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 소규모 조직에서 사내 IT 요청 분류·반복 대응 워크플로를 에이전트와 결합해 자동화할 때 참고할 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 기존 헬프데스크에 챗봇을 덧붙이는 대신 AI 에이전트 친화 인터페이스를 중심으로 구축했습니다.</li>
+        <li><strong>구조/방식:</strong> 오픈소스(`vizentro-labs`)로 공개된 서비스 데스크 프로젝트입니다.</li>
+        <li><strong>포인트:</strong> 최근 Show HN에서 엔터프라이즈 운영 자동화의 실험적 시도로 소개되었습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#05</span>
+      <a class="hn-link" href="https://github.com/avinashgaurav" target="_blank" rel="noopener">Taintwall — 프롬프트 인젝션 이메일로부터 AI 에이전트 보호</a>
+      <span class="hn-tag">Show HN · 보안 · 프롬프트 인젝션</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> AI 에이전트가 외부 이메일 등에 숨겨진 프롬프트 인젝션 지시를 그대로 실행하지 못하도록 차단하는 보안 도구입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 메일 요약·자동 회신·일정 등록 등 비신뢰 외부 텍스트를 읽는 에이전트에 안전 계층을 설계할 때 참고하기 좋습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 비신뢰 입력(이메일)에 오염(taint) 개념을 적용해 에이전트의 위험한 행동을 막는 데 집중합니다.</li>
+        <li><strong>구조/방식:</strong> 오픈소스(`avinashgaurav`)로 공개된 에이전트 보안 유틸리티입니다.</li>
+        <li><strong>포인트:</strong> 이메일 연동 에이전트 보안 이슈가 커지면서 Show HN에서 주목받은 프로젝트입니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+</div>
