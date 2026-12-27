@@ -1,0 +1,738 @@
+<h1>2026-12-28 오전 테크 리포트</h1>
+<p>2026년 12월 28일 조사. GitHub Trending(일간·주간)과 최근 30일 내 신규 생성 저장소를 중복 제외 후 선별했고, GeekNews 최신 주요 소식과 Hugging Face Daily Papers·arXiv 최근 목록·PubMed 논문을 제목과 초록 근거만으로 정리했습니다. 커뮤니티 프로젝트는 최근 30일 내 Hacker News Show HN 출처만 반영했습니다.</p>
+
+<h2 class="section-heading">1. GitHub Trending 및 최근 생성 저장소 (10개)</h2>
+<div class="hn-list">
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#01</span>
+      <a class="hn-link" href="https://github.com/anomalyco/bloodshot" target="_blank" rel="noopener">anomalyco/bloodshot</a>
+      <span class="hn-tag">C · 코드 우선 영상 스튜디오 · 최근 생성 (2026-12-25)</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> Blood 언어로 작성된 코드 우선(code-first) 영상 제작 스튜디오 프로젝트로, 타임라인 편집과 렌더링을 프로그래밍 워크플로우로 다루도록 설계되었습니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> GUI 기반 영상 편집기 대신 버전 관리와 자동화가 가능한 코드 중심 영상 제작·렌더링 파이프라인을 탐색할 때 참고할 만합니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 영상 제작 과정을 선언적·프로그래밍 방식으로 제어하는 코드 우선 스튜디오를 지향합니다.</li>
+        <li><strong>구조/방식:</strong> C 기반 런타임과 Blood 언어를 활용해 경량 네이티브 실행 환경을 구성합니다.</li>
+        <li><strong>포인트:</strong> 12월 25일 공개 직후 사흘 만에 4,520 stars를 돌파하며 빠른 관심을 끌었습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#02</span>
+      <a class="hn-link" href="https://github.com/context-dot-dev/blood-browser" target="_blank" rel="noopener">context-dot-dev/blood-browser</a>
+      <span class="hn-tag">JavaScript · 단일 파일 헤드리스 브라우저 · 최근 생성 (2026-12-25)</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> HTML·Markdown 추출, 스크린샷 캡처, Playwright·Puppeteer·Selenium 호환 인터페이스와 MCP 서버까지 단일 파일에 통합한 헤드리스 브라우저입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 무거운 브라우저 번들 없이 AI 에이전트 웹 자동화, 페이지 마크다운 변환, MCP 연동을 빠르게 붙이고 싶을 때 유용합니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 웹 렌더링·스크린샷·마크다운 변환과 주요 브라우저 자동화 프로토콜을 한 파일로 묶었습니다.</li>
+        <li><strong>구조/방식:</strong> Blood로 처음부터 구현되었으며 Playwright, Puppeteer, Selenium 및 MCP 인터페이스를 함께 지원합니다.</li>
+        <li><strong>포인트:</strong> 12월 25일 공개 후 3,262 stars를 기록하며 경량 에이전트 브라우저 대안으로 주목받았습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#03</span>
+      <a class="hn-link" href="https://github.com/yushui2022/Moltskin-Browser" target="_blank" rel="noopener">yushui2022/Moltskin-Browser</a>
+      <span class="hn-tag">Python · AI 에이전트용 브라우저 · GitHub Trending +227 stars</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 패치된 Chromium을 기반으로 격리된 프로필, 프록시, 로컬 런타임을 제공하는 오픈소스 안티-디텍트 핑거프린트 브라우저로 Claude·Codex·MCP 등 AI 에이전트 연동을 지원합니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 여러 세션을 분리해 테스트하거나 AI 에이전트용 격리 브라우저 프로필과 프록시 환경을 로컬에서 운영할 때 참고할 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 브라우저 핑거프린트 격리와 멀티 프로필 관리를 AI 에이전트 런타임과 결합했습니다.</li>
+        <li><strong>구조/방식:</strong> 패치된 Chromium 코어 위에 Python 제어 계층과 MCP 연동 인터페이스를 얹었습니다.</li>
+        <li><strong>포인트:</strong> 누적 1,125 stars 중 당일 +227 stars를 기록하며 일간 GitHub Trending에 진입했습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#04</span>
+      <a class="hn-link" href="https://github.com/lusor-ai/lusor" target="_blank" rel="noopener">lusor-ai/lusor</a>
+      <span class="hn-tag">TypeScript · 모바일 에이전트 클라우드 · GitHub Trending +46 stars</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 에뮬레이터가 아닌 실제 iPhone과 Android 기기를 클라우드 규모로 배포해 AI 에이전트가 모바일 앱을 직접 조작·테스트할 수 있게 하는 플랫폼입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 실기기 환경에서만 재현되는 모바일 UI 테스트나 모바일 전용 앱 자동화 워크플로우에 AI 에이전트를 연결할 때 적합합니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> AI 에이전트의 실행 대상을 웹·데스크톱에서 실제 모바일 기기 팜으로 확장합니다.</li>
+        <li><strong>구조/방식:</strong> TypeScript 기반으로 원격 iOS/Android 실기기 제어와 대규모 배포 오케스트레이션을 제공합니다.</li>
+        <li><strong>포인트:</strong> 누적 1,694 stars로 모바일 AI 에이전트 인프라 수요와 함께 일간 트렌딩에 올랐습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#05</span>
+      <a class="hn-link" href="https://github.com/NVIDIA/warp" target="_blank" rel="noopener">NVIDIA/warp</a>
+      <span class="hn-tag">Python · GPU 물리 시뮬레이션 · GitHub Trending +208 stars</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> Python 코드로 고성능 GPU 가속 커널을 작성해 물리 시뮬레이션, 로보틱스, 미분 가능한 머신러닝 파이프라인을 구축할 수 있는 NVIDIA의 오픈소스 프레임워크입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 로보틱스 제어·강화학습 환경이나 대규모 입자·강체 시뮬레이션을 Python 생산성을 유지하면서 GPU로 가속할 때 유용합니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> Python 함수를 네이티브 CUDA/CPU 커널로 JIT 컴파일해 시뮬레이션과 자동 미분을 동시에 지원합니다.</li>
+        <li><strong>구조/방식:</strong> 메시, 포인트 클라우드, 희소 볼륨 등 공간 연산 프리미티브와 PyTorch·JAX 연동을 제공합니다.</li>
+        <li><strong>포인트:</strong> 누적 8,060 stars, 당일 +208 stars로 체화 AI·시뮬레이션 관심과 함께 트렌딩에 올랐습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#06</span>
+      <a class="hn-link" href="https://github.com/HeyPuter/everything" target="_blank" rel="noopener">HeyPuter/everything</a>
+      <span class="hn-tag">JavaScript · 오픈소스 소프트웨어 재구축 · GitHub Trending +1,465 stars</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 일상적으로 쓰이는 주요 상용·클라우드 소프트웨어를 처음부터 오픈소스로 다시 구현해 공개하는 Puter 팀의 야심 찬 프로젝트입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 웹 기반 데스크톱·생산성 앱 생태계의 오픈소스 대체 구현 구조와 JavaScript 풀스택 설계 패턴을 살펴볼 때 참고하기 좋습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 다양한 폐쇄형 소프트웨어의 기능을 오픈소스 웹·클라우드 구현으로 대체하는 것을 목표로 합니다.</li>
+        <li><strong>구조/방식:</strong> JavaScript 중심으로 브라우저와 자체 호스팅 환경에서 동작하는 모듈형 앱들을 축적합니다.</li>
+        <li><strong>포인트:</strong> 누적 14,371 stars, 당일 +1,465 stars로 오늘 일간 GitHub Trending 최상위권의 성장세를 보였습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#07</span>
+      <a class="hn-link" href="https://github.com/Taichu-AI/ZDTaichu5.1-4B" target="_blank" rel="noopener">Taichu-AI/ZDTaichu5.1-4B</a>
+      <span class="hn-tag">Python · 4B 체화 AI 모델 · 최근 생성 (2026-12-18)</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 물리 세계 이해와 장기 체화 행동(Long-Horizon Embodied Action) 수행을 겨냥해 공개된 4B 파라미터 규모의 경량 멀티모달 파운데이션 모델입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 제한된 GPU 자원이나 엣지 로보틱스 환경에서 시각-언어 이해와 장기 행동 계획을 실험할 경량 베이스라인 모델로 활용할 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 4B급 소형 크기에서 물리 공간 추론과 다단계 체화 행동 생성을 통합합니다.</li>
+        <li><strong>구조/방식:</strong> Python 기반 추론·평가 코드와 모델 웨이트 연동 가이드를 함께 제공합니다.</li>
+        <li><strong>포인트:</strong> 12월 18일 공개 이후 2,541 stars를 모으며 경량 Embodied AI 모델로 빠르게 확산 중입니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#08</span>
+      <a class="hn-link" href="https://github.com/Cosmo/pectin" target="_blank" rel="noopener">Cosmo/pectin</a>
+      <span class="hn-tag">C · Raspberry Pi 5용 macOS · 최근 생성 (2026-12-16)</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> Raspberry Pi 5, Compute Module 5, Raspberry Pi 500+에서 하드웨어 가속 Metal 그래픽과 네이티브 하드웨어 통합으로 macOS를 직접 구동하는 저수준 프로젝트입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> ARM64 SBC 부트로더·드라이버 포팅, Metal 그래픽 계층 호환성 등 저수준 OS 이식 기술을 공부하는 개발자에게 흥미로운 레퍼런스입니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 가상화가 아닌 네이티브 수준으로 Raspberry Pi 5 계열 보드에서 macOS 실행을 구현합니다.</li>
+        <li><strong>구조/방식:</strong> C 기반 저수준 부트·드라이버 계층을 통해 Metal 그래픽 가속과 온보드 장치를 연결합니다.</li>
+        <li><strong>포인트:</strong> 12월 16일 공개 이후 2,436 stars를 기록하며 하드웨어 해킹 커뮤니티의 큰 화제를 모았습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#09</span>
+      <a class="hn-link" href="https://github.com/emberian/swarmholler" target="_blank" rel="noopener">emberian/swarmholler</a>
+      <span class="hn-tag">Python · 오프라인 서지·논문 검색 · 최근 생성 (2026-12-16)</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 대규모 도서·논문 카탈로그를 오프라인에서 검색하고, DOI 기반 오픈액세스 PDF 탐색이나 BitTorrent를 통한 개별 파일 조회를 지원하는 Python 도구입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 로컬 환경에서 대용량 서지 메타데이터를 빠르게 색인·검색하고 오픈액세스 논문 PDF를 DOI로 찾는 연구 보조 파이프라인 참고용으로 유용합니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 외부 웹 검색 의존을 줄이고 오프라인 카탈로그 인덱싱과 DOI 기반 논문 조회를 결합합니다.</li>
+        <li><strong>구조/방식:</strong> Python CLI/라이브러리 형태로 로컬 카탈로그 검색과 오픈액세스·P2P 메타데이터 조회를 분리 제공합니다.</li>
+        <li><strong>포인트:</strong> 12월 16일 공개 후 2,931 stars를 확보하며 로컬 아카이브·문헌 검색 도구로 주목받았습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#10</span>
+      <a class="hn-link" href="https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release" target="_blank" rel="noopener">GuangYiDing/OPPO-Pad-Mini-macOS-Release</a>
+      <span class="hn-tag">C++ · 태블릿 macOS 포팅 · 최근 생성 (2026-12-16)</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 8.8인치 2.5K 144Hz OLED 디스플레이를 탑재한 OPPO Pad Mini(OPD2515)에서 iPadOS급 터치 UX와 듀얼 부팅으로 네이티브 macOS 27.3을 실행하는 부트 이미지 및 가이드 저장소입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 소형 ARM 태블릿에 데스크톱 OS를 이식할 때 필요한 터치 입력 계층, 고주사율 디스플레이 구동, 듀얼 부트 구성을 살펴보는 데 참고할 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 안드로이드 태블릿 하드웨어에 네이티브 macOS 27.3과 터치 친화적 UX를 결합했습니다.</li>
+        <li><strong>구조/방식:</strong> C++ 기반 드라이버 패치, 부트 이미지, 기존 OS와 공존하는 듀얼 부팅 가이드를 제공합니다.</li>
+        <li><strong>포인트:</strong> 12월 16일 공개 이후 4,083 stars를 달성하며 모바일 기기 OS 포팅 분야에서 높은 관심을 얻었습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+</div>
+
+<h2 class="section-heading">2. GeekNews 주요 소식 (10개)</h2>
+<div class="hn-list">
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#01</span>
+      <a class="hn-link" href="https://news.hada.io/topic?id=39819" target="_blank" rel="noopener">코딩 에이전트의 파일 작업엔 Bash 하나면 충분하다</a>
+      <span class="hn-tag">GeekNews · 코딩 에이전트 · 도구 설계</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> ytimesy의 실험에서 GPT와 Claude는 <code>read</code>·<code>write</code>·<code>edit</code> 전용 도구 없이 Bash 하나만으로도 120회 파일 편집 과제를 모두 통과했으며, 입력 토큰을 20~38% 절감했습니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 자체 코딩 에이전트 하네스를 설계할 때 불필요한 파일 CRUD 도구 정의를 줄여 컨텍스트 토큰을 아끼고 도구 스키마를 단순화하는 전략에 참고할 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 최신 프론티어 모델은 전용 파일 편집 도구 없이도 Bash 명령만으로 동등한 성공률을 달성합니다.</li>
+        <li><strong>배경/맥락:</strong> 네 가지 도구를 모두 제공한 120회 실험에서 <code>read</code>는 단 한 번도 호출되지 않았고, 8주간 실사용 로그에서도 <code>edit</code> 사용이 없었습니다.</li>
+        <li><strong>반응/포인트:</strong> ytimesy는 파일 전용 도구 3개를 제거하고 계획 수립 등 상위 도구만 남기는 단순화를 선택했습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#02</span>
+      <a class="hn-link" href="https://news.hada.io/topic?id=39818" target="_blank" rel="noopener">토요타, 전기차용 전고체 배터리 2027~2028년 출시 계획 재확인</a>
+      <span class="hn-tag">GeekNews · 전기차 · 전고체 배터리</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 토요타가 전고체 배터리 개발 단계를 넘어 생산 라인 준비에 착수했으며 2027~2028년 초기 출시(본격 양산은 2030년경) 목표를 재확인했습니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 차세대 배터리 상용화 타임라인과 모빌리티·에너지 하드웨어 시장의 실제 양산 시점을 점검할 때 참고할 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 충·방전 반복 시 내부 균열을 억제하는 자체 소재·설계를 적용해 생산 라인 준비 단계에 진입했습니다.</li>
+        <li><strong>배경/맥락:</strong> 1회 충전 1,200km, 10분 내 10→80% 충전 수치는 2023년 발표치이며 이번에는 신규 스펙을 공개하지 않았습니다.</li>
+        <li><strong>반응/포인트:</strong> 생산 준비 착수는 진전이지만 과거 일정 연기 이력을 감안해 실제 양산 규모를 지켜봐야 한다는 시각이 있습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#03</span>
+      <a class="hn-link" href="https://news.hada.io/topic?id=39817" target="_blank" rel="noopener">대변 속 세균을 분석해 대장암 환자의 90%를 찾아낸 머신러닝 모델</a>
+      <span class="hn-tag">GeekNews · 바이오 AI · 진단</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 제네바대 연구팀이 대변 내 장내 미생물을 종과 균주의 중간 단계인 아종(subspecies) 단위로 분석해 대장암 환자의 90%를 식별하는 머신러닝 모델을 개발했습니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 비침습 1차 선별 검사로 대변 분석을 활용하고 양성 시 대장내시경으로 확진하는 임상 AI 스크리닝 설계 사례로 참고할 만합니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 같은 종 안에서도 암 연관성이 다른 특성을 포착하기 위해 아종(subspecies) 해상도로 피처를 구성했습니다.</li>
+        <li><strong>배경/맥락:</strong> 비교 기준으로 제시된 대장내시경 검출률(94%)에 근접한 90% 민감도를 보였습니다.</li>
+        <li><strong>반응/포인트:</strong> 보도자료에 정상인 대상 위양성률은 명시되지 않아, 향후 병기·병변별 임상 검증이 핵심 과제로 꼽힙니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#04</span>
+      <a class="hn-link" href="https://news.hada.io/topic?id=39816" target="_blank" rel="noopener">Dolphin 에뮬레이터 2612 - JIT 재컴파일로 인한 게임 끊김 감소</a>
+      <span class="hn-tag">GeekNews · 에뮬레이터 · JIT 최적화</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 게임큐브·Wii 에뮬레이터 Dolphin 2612 릴리스에서 PowerPC 명령어 번역 속도를 개선해 JIT 재컴파일로 인한 프레임 끊김을 대폭 줄였습니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> JIT 컴파일러 캐시 무효화 최적화와 모바일 GPU 드라이버 버그 우회 기법 등 저수준 성능 튜닝 사례를 참고할 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 데이터 캐시 갱신 시 번역된 코드까지 지우던 불필요한 우회를 제거해 특정 타이틀의 JIT 스터터링을 해소했습니다.</li>
+        <li><strong>배경/맥락:</strong> Qualcomm Adreno 드라이버의 상수 0 오컴파일 문제를 약 2% 성능 비용으로 우회해 화면 오류를 고쳤습니다.</li>
+        <li><strong>반응/포인트:</strong> Android 커스텀 그래픽 드라이버 로딩과 키보드/게임패드 단축키 지원 등 플랫폼 편의성도 함께 강화되었습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#05</span>
+      <a class="hn-link" href="https://news.hada.io/topic?id=39815" target="_blank" rel="noopener">인텔, GPU D270에서 Qwen4 등 최신 AI 모델 추론 시연</a>
+      <span class="hn-tag">GeekNews · AI 하드웨어 · 추론</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 인텔이 Xe3P 아키텍처와 최대 480GB LPDDR5X 메모리를 갖춘 출시 예정 GPU D270(350W)에서 vLLM·SGLang 기반 Qwen4 추론 성능을 공개했습니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 대용량 통합 메모리와 MXFP4 KV 캐시 양자화를 활용한 비-NVIDIA LLM 추론 인프라 옵션을 비교·평가할 때 유용합니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 단일 D270 시제품으로 Qwen4-35B-A3B에서 토큰당 평균 30ms 미만, 동시 요청 합산 초당 2,000토큰 이상을 생성했습니다.</li>
+        <li><strong>배경/맥락:</strong> KV 캐시를 MXFP4로 양자화해 BF16 대비 동일 메모리에 약 3배 많은 토큰을 적재했습니다.</li>
+        <li><strong>반응/포인트:</strong> 대용량 LPDDR5X 메모리와 vLLM·SGLang 생태계 호환이 추론 서버 시장의 대안으로 주목받았습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#06</span>
+      <a class="hn-link" href="https://news.hada.io/topic?id=39813" target="_blank" rel="noopener">초미세 칩 배선에서 구리보다 전도성이 높은 NbP</a>
+      <span class="hn-tag">GeekNews · 반도체 소재 · 나노공정</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 스탠퍼드대 연구팀이 폭 5~6nm·두께 1.5nm 수준의 초미세 배선에서 인화 나이오븀(NbP) 나노리본이 구리보다 높은 전도성과 에너지 효율을 보임을 입증했습니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 미세화 한계에 다다른 구리 인터커넥트를 대체할 차세대 반도체 배선 소재 동향을 파악하는 데 도움이 됩니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 가늘어질수록 저항이 급증하는 구리와 달리 NbP 나노리본은 폭이 좁아질수록 전기 비저항이 낮아집니다.</li>
+        <li><strong>배경/맥락:</strong> 상온에서 동작하며 기존 반도체 업계의 표준 공정으로 제작 가능하다는 점이 강점입니다.</li>
+        <li><strong>반응/포인트:</strong> 초고밀도 AI 칩의 배선 발열·전력 병목을 완화할 잠재적 차세대 소재로 평가됩니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#07</span>
+      <a class="hn-link" href="https://news.hada.io/topic?id=39812" target="_blank" rel="noopener">미 하원에 일부 AI 모델 다운로드 시 신원 확인을 요구하는 법안 발의</a>
+      <span class="hn-tag">GeekNews · AI 정책 · 오픈웨이트</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 미국 여야 하원의원들이 Hugging Face·GitHub 등에서 해외 우려 기관 관련 특정 AI 모델과 파생 모델을 업로드·다운로드하기 전 사용자 등록을 의무화하는 TRACE Act를 발의했습니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 오픈웨이트 모델 배포·미세조정·증류 파이프라인을 운영하는 팀이 향후 규제 리스크와 플랫폼 정책 변화를 선제 파악하는 데 필요합니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 일정 요건을 충족하는 모델뿐 아니라 미세조정·증류·양자화 파생 모델까지 규제 대상에 포함될 수 있습니다.</li>
+        <li><strong>배경/맥락:</strong> 단순 다운로더는 이름·소속·인증된 이메일/전화번호 제출이 요구되며, 모델 크기 기준은 상무부가 추후 정합니다.</li>
+        <li><strong>반응/포인트:</strong> 오픈소스 AI 생태계의 익명 접근성과 배포 자유에 미칠 파장을 두고 개발자 커뮤니티의 우려가 큽니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#08</span>
+      <a class="hn-link" href="https://news.hada.io/topic?id=39811" target="_blank" rel="noopener">구글, Gemini의 암호 해독 제한…일부 수학 연구도 포함</a>
+      <span class="hn-tag">GeekNews · AI 보안 · 암호학</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 구글 딥마인드가 최신 Gemini 모델에 상용 암호 체계 해독뿐 아니라 암호 안전성에 영향을 줄 수 있는 일부 수학·계산 복잡도 연구까지 제한하는 안전장치를 적용하기 시작했습니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 보안 연구나 수학·암호학 작업에 LLM을 활용할 때 허용 범위(PQC 전환·방어 검토·교과서 학습)와 제한 경계를 이해하는 데 참고할 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> AI와 양자컴퓨팅 발전으로 기존 암호가 예상보다 취약할 수 있다는 우려에 따라 보안 전문가·미국 정부와 협의해 도입했습니다.</li>
+        <li><strong>배경/맥락:</strong> 양자내성암호(PQC) 전환, 방어적 보안 검토, 교과서 수준의 암호학 학습과 일반 수학 증명은 계속 지원합니다.</li>
+        <li><strong>반응/포인트:</strong> 기초 수학 연구까지 안전장치 범위에 포함된 점을 두고 오탐과 연구 자율성 논의가 이어지고 있습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#09</span>
+      <a class="hn-link" href="https://news.hada.io/topic?id=39810" target="_blank" rel="noopener">제40회 카오스 커뮤니케이션 콩그레스 - Model Citizens</a>
+      <span class="hn-tag">GeekNews · 해커 컨퍼런스 · 40C3</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 유럽 대표 해커·보안·기술 문화 컨퍼런스인 제40회 카오스 커뮤니케이션 콩그레스(40C3)의 공식 무대 프로그램(Fahrplan), 커뮤니티 행사, 영상 아카이브 안내가 공개되었습니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> <code>media.ccc.de</code> 영상 아카이브를 통해 최신 보안·프라이버시·하드웨어 해킹·AI 사회 영향 발표를 무료로 챙겨볼 때 유용합니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 올해 주제는 'Model Citizens'로, 공식 무대 트랙과 참가자 주도 모임·5분 라이트닝 토크가 병행됩니다.</li>
+        <li><strong>배경/맥락:</strong> 전 세계 누구나 <code>media.ccc.de</code>에서 발표 영상을 스트리밍·다운로드할 수 있습니다.</li>
+        <li><strong>반응/포인트:</strong> 매년 연말 보안·오픈소스 커뮤니티가 주목하는 대표 기술 축제 일정으로 공유되었습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#10</span>
+      <a class="hn-link" href="https://news.hada.io/topic?id=39808" target="_blank" rel="noopener">개인정보 유출 타임라인 '오늘도 털렸어?' 10일 운영 삽질기 (도메인 이전, 네이버 색인, 무인 수집)</a>
+      <span class="hn-tag">GeekNews · 1인 프로젝트 · 운영 회고</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 국내 개인정보 유출 타임라인 사이트(<code>leakedtoday.com</code>)를 공개한 뒤 10일간 트래픽 폭증, 도메인 이전 시 리퍼러 유실 방지, 네이버 검색 색인, 무인 수집 파이프라인을 해결한 실전 회고입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 사이드 프로젝트를 임시 호스팅 도메인에서 커스텀 도메인으로 급히 이전할 때 쿼리+<code>history.replaceState</code>로 리퍼러를 보존하는 실무 팁을 바로 적용할 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 초기 구현보다 런칭 후 트래픽 유입과 검색 노출·자동화 운영에서 부딪힌 문제 해결 과정을 담았습니다.</li>
+        <li><strong>배경/맥락:</strong> Firebase 기본 주소에서 커스텀 도메인으로 리다이렉트할 때 유입처가 <code>direct</code>로 뭉개지는 문제를 쿼리 전달 후 URL 정리로 해결했습니다.</li>
+        <li><strong>반응/포인트:</strong> 국내 검색엔진 색인과 1인 무인 운영의 현실적인 트러블슈팅 경험이 개발자들의 공감을 얻었습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+</div>
+
+<h2 class="section-heading">3. 최신 논문 (20개)</h2>
+<div class="hn-list">
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#01</span>
+      <a class="hn-link" href="https://arxiv.org/abs/2612.41368" target="_blank" rel="noopener">RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents</a>
+      <span class="hn-tag">AI · 에이전트 하네스 · HF 34↑</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 장기 도구 사용 에이전트의 성능을 좌우하는 하네스(프롬프트·계획·도구·메모리·압축)를 진화(Evolve)·확장(Scale)·내재화(Internalize) 3단계로 재귀적 자기개선하는 RSI-Galaxy 프레임워크를 제안했습니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 1,000개 이상 MCP 서비스 환경에서 에이전트 스캐폴드를 자동 최적화하고, 성공 궤적을 소형 모델에 증류(SFT)하는 설계에 참고할 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>문제 정의:</strong> 장기 LLM 에이전트의 신뢰성은 고정된 정적 하네스나 단순 재시도만으로는 어려운 과제에서 한계를 보입니다.</li>
+        <li><strong>핵심 방법론:</strong> 고정 메인 루프 위 5개 모듈을 과제별로 진화시키고, 10,000+ 검증 가능 MCP 과제로 확장한 뒤 효율적 통과 궤적을 단일 모델에 SFT로 내재화합니다.</li>
+        <li><strong>주요 결과:</strong> DeepSeek-V4.1-Flash에서 AutomationBench +6.33pp·MCPMark +5.51pp를 높였고, Qwen3.6-27B 내재화 시 평균 64.93으로 정적 Pass@4(56.55)를 상회하며 턴 수를 1.67배 줄였습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#02</span>
+      <a class="hn-link" href="https://arxiv.org/abs/2612.40097" target="_blank" rel="noopener">State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs</a>
+      <span class="hn-tag">AI · 멀티에이전트 핸드오프 · HF 13↑</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> LLM 에이전트가 자연어로 작업 상태를 다음 단계나 다른 에이전트에 인계(handoff)할 때 정보 압축과 재구성이 후속 의사결정을 어떻게 왜곡하는지 360개 과제로 실증 분석했습니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 멀티에이전트 워크플로우나 컨텍스트 압축(compaction) 시 요구사항·미해결 쟁점·확정 결론을 구조화해 의사결정 번복을 줄이는 가이드로 활용할 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>문제 정의:</strong> 원본 기록이 시야에서 사라진 뒤 앞 단계의 자연어 요약이 다음 에이전트의 유일한 근거가 되면서 상태 변질이 발생합니다.</li>
+        <li><strong>핵심 방법론:</strong> 6개 공개 코퍼스의 360개 과제와 15가지 통제 변형 실험으로 작성자의 표현 방식과 수신 에이전트의 행동 변화를 측정했습니다.</li>
+        <li><strong>주요 결과:</strong> 단일 단계 핸드오프의 16.8%에서 주장 상태가 부당하게 변질(요구사항→제안 등)되었고, 모든 주제가 복구 가능한 경우에도 전체 기록 대비 32.7%의 결정이 번복되었습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#03</span>
+      <a class="hn-link" href="https://arxiv.org/abs/2612.40831" target="_blank" rel="noopener">Designing Interfaces for GenAI in Education: A Systematic Survey of Interactive Systems in HCI and AIED Research</a>
+      <span class="hn-tag">HCI · 교육용 GenAI UI · 체계적 문헌조사</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 즉답형 챗봇의 한계를 넘어 학습자의 생산적 고투와 교사의 주도성을 지원하는 교육용 생성형 AI 인터랙티브 시스템 논문 111편(10개 HCI·AIED 학회/저널)을 체계적으로 분석했습니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 단순 채팅창 대신 단계별 워크플로우·시각 표현·맞춤 제어 UI를 갖춘 AI 학습 도구를 설계할 때 '요구-메커니즘(Needs-to-Mechanism)' 설계 공간을 참고할 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>문제 정의:</strong> 범용 채팅 UI는 즉각 정답을 주는 오라클 패러다임에 치우쳐 학습자의 자기조절 학습과 교사의 전문적 주도성을 약화시킵니다.</li>
+        <li><strong>핵심 방법론:</strong> 참여(engagement) 및 자기조절 학습 이론에 근거해 평가된 인터랙티브 시스템 111편을 학습자·교수자 도구 전반으로 구조화했습니다.</li>
+        <li><strong>주요 결과:</strong> 이해관계자의 상호작용 요구를 구체적 UI 메커니즘에 연결하는 설계 공간과 기존 인터랙션 설계의 공백·연구 과제를 제시했습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#04</span>
+      <a class="hn-link" href="https://arxiv.org/abs/2612.41090" target="_blank" rel="noopener">Do Critical Questions Improve Argument Evaluation? An Experimental Study</a>
+      <span class="hn-tag">HCI · 인간 추론 증강 · 실험 연구</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> AI가 판단을 대신 내리는 대신 논증의 약점을 짚는 비판적 질문(Critical Questions, CQs)을 제안할 때 인간의 논증 평가 능력과 독립적 질문 생성 능력이 어떻게 변하는지 N=201 3단계 실험으로 검증했습니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 사용자의 판단을 대체하지 않고 성찰적 추론과 허위정보 판별을 돕는 AI 보조 인터페이스(cognitive forcing)를 설계할 때 근거로 삼을 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>문제 정의:</strong> 인지 작업을 지원하는 AI가 인간 추론을 대체하지 않고 증강하려면 어떤 상호작용 형식이 효과적인지 검증이 필요합니다.</li>
+        <li><strong>핵심 방법론:</strong> 참가자 201명을 대상으로 사용자가 직접 CQs를 작성하거나 시스템이 제안한 CQs를 활용하는 3단계 실험을 수행했습니다.</li>
+        <li><strong>주요 결과:</strong> CQs 활용은 논증 강도 평가를 유의하게 개선했으나, 사용자의 초기 자발적 질문 중 비판적 질문은 38.13%에 불과했고 제안 CQs 상호작용만으로 독립 생성 능력이 뚜렷이 전이되지는 않았습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#05</span>
+      <a class="hn-link" href="https://pubmed.ncbi.nlm.nih.gov/43231550/" target="_blank" rel="noopener">A continuous cost-efficiency trade-off spectrum governs brain-wide communication and cognitive reconfiguration</a>
+      <span class="hn-tag">신경과학 · fMRI 유효연결성 · PNAS</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> fMRI에서 전뇌 유효 연결성(effective connectivity)의 데이터 정합적 해 집단을 추론해, 뇌 전체 통신이 '저비용-국소'와 '고효율-분산' 사이의 연속적 비용-효율 스펙트럼 위에서 동적으로 재구성됨을 밝혔습니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 휴지기 대비 인지 과제 수행 중 뇌 네트워크 재구성 원리와 주요우울장애(MDD)에서의 효율적 통신 영역 접근 저하를 해석하는 틀로 활용할 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>문제 정의:</strong> 뇌가 인지 요구 변화에 따라 정보 전달 효율과 통신 비용의 균형을 어떻게 동적으로 재조정하는지 불분명했습니다.</li>
+        <li><strong>핵심 방법론:</strong> 단일 정적 네트워크 대신 fMRI 데이터와 일관된 유효 연결성 네트워크 해의 연속체를 추론해 비용-효율 스펙트럼을 매핑했습니다.</li>
+        <li><strong>주요 결과:</strong> 휴지기는 저비용·고효율 경계의 굴곡점(knee) 부근에 위치하며, 인지 과제 시 네트워크 간 통신 강화로 고비용·고효율 영역으로 이동하지만 주요우울장애에서는 이 이동이 약화되었습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#06</span>
+      <a class="hn-link" href="https://arxiv.org/abs/2612.40120" target="_blank" rel="noopener">Emergent oscillations as a phase code for sequential memory in recurrent networks</a>
+      <span class="hn-tag">신경과학 · 신경 진동 · 순환신경망</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 진동 사전 제약(prior)이 없는 순환신경망을 조합적 순차 작업기억 과제에 학습시켰을 때, 네트워크가 자발적으로 신경 진동(oscillations) 기반 위상 부호(phase code)를 선호 해법으로 발견함을 보였습니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 생물학적 뇌의 신경 진동과 전달 지연(transmission delay)이 순차 작업기억의 일반화와 확장성에 기여하는 계산 원리를 이해하는 데 유용합니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>문제 정의:</strong> 주기성이 없는 인지 과제에서도 나타나는 신경 진동이 진동 제약 없이도 자발적으로 출현하는지, 어떤 계산적 이점을 주는지 규명하고자 했습니다.</li>
+        <li><strong>핵심 방법론:</strong> 하향식 신경망 모델링으로 조합적 순차 작업기억 과제에 순환신경망을 학습시키고 출현한 위상 부호화 원리를 수학적으로 분석했습니다.</li>
+        <li><strong>주요 결과:</strong> 학습된 네트워크는 압도적으로 진동 동역학을 선택해 일반화·확장 가능한 기억 유지를 달성했으며, 생물학적 회로와 유사한 전달 지연이 구조적 정규화기로 작용해 이 해법 형성을 크게 도왔습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#07</span>
+      <a class="hn-link" href="https://pubmed.ncbi.nlm.nih.gov/43222595/" target="_blank" rel="noopener">AI models can predict and collaboratively modulate human memory search</a>
+      <span class="hn-tag">인지심리학 · 의미기억 탐색 · PNAS</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 의미 유창성 과제(semantic fluency task)를 통해 LLM이 인간의 의미기억 탐색 궤적을 다른 인간보다 정확히 추적·예측하며, 협업 파트너로 참여할 때 인간-인간 협업 이상으로 기억 탐색을 향상할 수 있음을 보였습니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 창의적 발상이나 개방형 개념 탐색을 돕는 인간-AI 인지 협업 도구를 설계할 때 심리학적 실증 근거로 활용할 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>문제 정의:</strong> LLM이 인간의 노력을 대체하는 것을 넘어 개방형 개념 탐색과 생성적 기억 인출 능력을 어떻게 확장할 수 있는지 이해가 부족했습니다.</li>
+        <li><strong>핵심 방법론:</strong> 수렴적·발산적 사고를 측정하는 고전 인지 패러다임인 의미 유창성 과제에서 LLM의 기억 궤적 예측력과 협업 효과를 평가했습니다.</li>
+        <li><strong>주요 결과:</strong> LLM은 타인보다 인간의 의미기억 탐색 궤적을 잘 추적·예측했으며, 협업 LLM 기억 파트너가 인간-인간 협업을 능가하는 의미기억 처리 개선을 이끌었습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#08</span>
+      <a class="hn-link" href="https://pubmed.ncbi.nlm.nih.gov/43227056/" target="_blank" rel="noopener">Cognitive adaptations for collaboration</a>
+      <span class="hn-tag">인지심리학 · 협력 인지 · PNAS</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 가상 낚시 과제를 이용해 협업(collaboration)이 위험 공유 협력(risk-pool cooperation)의 관대함과는 구별되는 '균등 분배' 선호를 특이적으로 촉발함을 검증해 협업 특화 인지 적응 가설을 뒷받침했습니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 인간의 공정성·분배 규범이 상호의존적 결과와 공동 행동 단서에 따라 어떻게 달라지는지 실험 패러다임 설계에 참고할 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>문제 정의:</strong> 교환·위험 공유·협업 등 서로 다른 인간 협력 형태가 단일 인지 체계에서 나오는지, 협업에 특화된 별도 적응이 존재하는지 불명확했습니다.</li>
+        <li><strong>핵심 방법론:</strong> 운에 의한 불균등 어획(9 vs. 3) 상황에서 주고받기(giving/taking)를 허용하고 상호의존적 결과와 협응된 공동 행동을 분리한 3개 조건을 비교했습니다.</li>
+        <li><strong>주요 결과:</strong> 협업 조건은 위험 공유 협력에서 나타나는 관대함(1~2마리 증여)과 구별되는 특유의 균등 분배(3마리 조정) 선호를 일관되게 유발했습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#09</span>
+      <a class="hn-link" href="https://arxiv.org/abs/2612.40709" target="_blank" rel="noopener">Grant or Loan? Allocating Impact Capital under Scarcity</a>
+      <span class="hn-tag">행동경제학 · 의사결정 · 임팩트 자본 배분 · econ.GN</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 공익 재단이 동일 현금을 보조금(grant)과 후순위 대출(subordinated loan) 중 어떻게 배분할지, 선순위 대출 기관이 총부채 약정(covenant)에 후순위 부채를 포함하는 제약 아래 수리적으로 분석했습니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 희소 자본 환경에서 상환 회수 가치와 수혜 기관의 상업 차입 여력 감소 사이의 트레이드오프를 계약 설계로 모델링할 때 참고할 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>문제 정의:</strong> 선순위 채권자의 부채 한도 약정이 작동할 때 재단의 후순위 대출이 상업 차입을 구축(crowding out)하는 효과와 향후 회수 자금의 공익 가치 간 균형을 규명했습니다.</li>
+        <li><strong>핵심 방법론:</strong> 선순위 약정이 구속적인 경우와 여유 차입 한도가 남는 경우를 가르는 정확한 보조금 조건과 내부 최적해의 비교정학을 도출했습니다.</li>
+        <li><strong>주요 결과:</strong> 한계 용량 비용 등 왜곡이 없으면 소액의 상환 요소를 섞는 편이 순수 보조금을 지배하며, 내부 최적점에서는 부채 산입 규제가 엄격해질수록 대출 원금이 늘더라도 재단의 최대 미션 가치는 증가하지 않습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#10</span>
+      <a class="hn-link" href="https://pubmed.ncbi.nlm.nih.gov/43241120/" target="_blank" rel="noopener">Computational Characterization of Decision Making During Trans-saccadic Visual Perception</a>
+      <span class="hn-tag">의사결정 과학 · DDM · eNeuro</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 급속안구운동(saccade) 도중 물체 위치 변화를 놓치는 현상에서 망막 시각 오차가 지각 의사결정의 증거 축적 과정을 어떻게 편향시키는지 드리프트 확산 모델(DDM)로 정량화했습니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 시지각 실험 데이터에 감각 오차 입력을 반영한 DDM을 적용해 지각 판단과 반응시간을 함께 모델링할 때 참고할 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>문제 정의:</strong> 급속안구운동 후 망막 오차가 시지각 변위 탐지 판단에 어떤 가중치로 통합되는지 계산 모델 수준에서 충분히 규명되지 않았습니다.</li>
+        <li><strong>핵심 방법론:</strong> 건강한 성인 29명에게 4°·8° 안구운동 직후 최대 +2.5° 수평 변위를 제시하고, 시각 오차를 입력으로 받는 확장 DDM으로 증거 축적 오프셋을 시뮬레이션했습니다.</li>
+        <li><strong>주요 결과:</strong> 제안된 DDM은 안구운동 후 시각 오차가 의사결정 중 점진적 증거 축적에 미치는 편향을 계산적으로 포착했습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#11</span>
+      <a class="hn-link" href="https://arxiv.org/abs/2612.40954" target="_blank" rel="noopener">From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf</a>
+      <span class="hn-tag">로보틱스 · 체화 AI 시스템 · HF 3↑</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 상위 정책 모델과 하위 제어기가 공유 GPU에서 함께 돌 때 발생하는 간섭·지연·에너지 비용을 과제 수준에서 표준 측정하는 벤치마크 EmbodiedPerf와 공유 GPU 런타임 Policy Backbone을 제안했습니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> Jetson Orin/Thor 등 엣지 로봇 플랫폼에서 VLA 정책과 저수준 제어 루프를 동시 실행할 때 P99 응답 지연을 줄이는 시스템 설계에 유용합니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>문제 정의:</strong> 기존 체화 AI 효율 평가는 단순 추론 지표에 치중해 상위 정책-하위 제어 공존 간섭과 실제 과제 지연·에너지 비용을 가렸습니다.</li>
+        <li><strong>핵심 방법론:</strong> 조작·전신 제어·동시 실행을 포괄하는 표준 측정 규약 EmbodiedPerf, 연산-과제 비용 예측 모델, 공유 GPU 조정 런타임 Policy Backbone을 구축했습니다.</li>
+        <li><strong>주요 결과:</strong> 비용 모델은 과제 지연 11.2%·에너지 3.1% 오차 이내로 최적화를 예측했고, Policy Backbone은 제어 P99 지연을 최대 5.8배(Jetson Thor) 줄이며 휴머노이드 착지 성공을 28/50에서 47/50으로 높였습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#12</span>
+      <a class="hn-link" href="https://arxiv.org/abs/2612.41052" target="_blank" rel="noopener">PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models</a>
+      <span class="hn-tag">로보틱스 · 안전 제어·온라인 월드 모델 · HF</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 접촉이 많은 로봇 조작에서 4비트 양자화 편향, QP 필터 정체, 고정 모델 배리어 잠김을 동시에 해소하는 3계층 제어·안전 보호 아키텍처 PhysBarrier-WM을 제안했습니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 1kHz 로봇 제어 루프에서 동결된 Diffusion·Flow-Matching 정책을 재학습 없이 실시간 안전 필터(DCBF)로 보호할 때 참고할 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>문제 정의:</strong> GPU 병렬 접촉 조작 제어기는 양자화 보상 환각, 나눗셈 기반 QP 지연, 접촉 외력 변화 시 배리어 잠김이라는 세 가지 결합 실패를 겪습니다.</li>
+        <li><strong>핵심 방법론:</strong> 무상태 대칭 디더링, 나눗셈 없는 단일 Triton 커널 다면체 제어 배리어 필터(DCBF), 접촉 잔차를 적응하는 인과 온라인 월드 모델을 결합했습니다.</li>
+        <li><strong>주요 결과:</strong> 400,000개 다면체에서 FP64 위음성 0건을 유지하며 OSQP 대비 47.7~171배 빨랐고, 3D ManiSkill3 OOD 안전 성공률 82.3%(관통 0.39%), 1kHz MuJoCo·pydrake에서 오버슈트 0.000mm를 기록했습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#13</span>
+      <a class="hn-link" href="https://arxiv.org/abs/2612.40940" target="_blank" rel="noopener">You Can't Be "Unbiased" on a Moving Train: The Framing of Consensus in Truth Validation Frameworks on Online Platforms</a>
+      <span class="hn-tag">계산 사회과학 · 플랫폼 거버넌스 · cs.CY</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 인도와 케냐의 팩트체커 17명 인터뷰를 바탕으로, 소셜 플랫폼의 Community Notes 같은 알고리즘 합의 기반 진실 검증 모델이 '합의=중립'이라는 전제 아래 지배적 언어·이념 위계를 오히려 고착시킬 수 있음을 비판적으로 분석했습니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 크라우드소싱 기반 콘텐츠 검증·신뢰도 시스템(Community Notes 등)을 설계할 때 참여 비대칭성과 지역 맥락을 고려하는 거버넌스 자료로 유용합니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>문제 정의:</strong> 빅테크가 전문 팩트체킹을 축소하고 알고리즘 합의형 Community Notes로 이동하는 가운데, 합의가 진정한 중립성을 보장하는지 의문이 제기됩니다.</li>
+        <li><strong>핵심 방법론:</strong> 인도·케냐 팩트체커 17명의 심층 인터뷰와 편향 완화 전략을 IFCN 및 빅테크의 중립성 담론과 교차 분석했습니다.</li>
+        <li><strong>주요 결과:</strong> '무편향'을 추구하는 알고리즘 합의 구조가 특히 글로벌 사우스의 참여 비대칭 속에서 지배적 위계를 강화할 수 있으며, 맥락적·다원적 진실 검증이 필요함을 제시했습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#14</span>
+      <a class="hn-link" href="https://arxiv.org/abs/2612.41197" target="_blank" rel="noopener">Silicon Politics: Predicting the Referendum Votes of Swiss Parliamentarians and Voters from Their Posts</a>
+      <span class="hn-tag">계산 사회과학 · 정치 디지털 트윈 · econ.GN</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 스위스 연방의원 146명과 유권자 654명의 공개 게시글로 조건화한 LLM 디지털 트윈을 구축해 동일 국민투표 안건에 대한 표결을 사전 등록 검증한 결과, 의원 표결 83~86%를 맞히고 전국 투표 결과를 5~8pp 오차로 예측했습니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 공개 텍스트 기반 LLM 디지털 트윈으로 정책 대표성 격차나 여론 시뮬레이션을 검증할 때 실제 투표 결과 대비 오차 한계를 가늠하는 기준으로 삼을 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>문제 정의:</strong> 정치인과 유권자의 정책 입장을 동일한 척도에서 직접 비교하고 실제 행동으로 검증하기 어려웠습니다.</li>
+        <li><strong>핵심 방법론:</strong> 스위스 국민투표 구조를 활용해 의원·유권자 각각의 공개 글로 조건화한 LLM 디지털 트윈을 만들고 사전 등록된 두 가지 검증 테스트를 수행했습니다.</li>
+        <li><strong>주요 결과:</strong> 의원 1,371건 표결에서 83·86% 정확도(기준선 대비 +12~15pp)를 기록했고, 3개 전국 투표 사전 예측은 공식 결과와 5~8pp 오차(여론조사 2~4pp)를 보이며 의회-유권자 간 최대 격차 안건을 사전에 지목했습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#15</span>
+      <a class="hn-link" href="https://arxiv.org/abs/2612.41332" target="_blank" rel="noopener">CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows</a>
+      <span class="hn-tag">와일드카드 · 멀티모달 CAD 에이전트 · HF 11↑</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 기계 설계·건축·회로/PCB 등 5개 분야의 전문 CAD 과제 130개로 구성된 CADFlow 벤치마크를 구축해 12개 프론티어 멀티모달 LLM 에이전트의 실무 생산성 워크플로우 수행 능력을 평가했습니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 단순 부품 생성이 아닌 도면·사양·기존 네이티브 CAD 프로젝트가 섞인 장기 엔지니어링 워크플로우에서 현재 에이전트의 실력을 파악하는 데 유용합니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>문제 정의:</strong> 기존 CAD 벤치마크는 단순 부품이나 고립된 조작에 치우쳐 전문 엔지니어링 워크플로우 전체를 평가하지 못했습니다.</li>
+        <li><strong>핵심 방법론:</strong> 130개 전문 과제에 대해 명시적 제약의 프로그램 검증과 독립 에이전트 검사를 결합해 기능 정확성·공학 품질·시각 품질을 분리 채점했습니다.</li>
+        <li><strong>주요 결과:</strong> 12개 모델 중 최상위 에이전트도 100점 만점에 71.93점에 그쳤고 대다수는 50점 미만으로, 장기 일관성과 조립·제조 요구사항 충족에 뚜렷한 한계를 보였습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#16</span>
+      <a class="hn-link" href="https://arxiv.org/abs/2612.37326" target="_blank" rel="noopener">SafeJev: Toward Scalable Monitoring through Question-Conditioned Activation Monitoring</a>
+      <span class="hn-tag">와일드카드 · AI 안전성 모니터링 · HF 8↑</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 동결된 LLM의 내부 활성화(activation)를 한 번 압축한 뒤 여러 안전성 예/아니오 질문을 일괄 채점하는 SafeJev-9B를 제안해, Llama-3.3-70B 대상 6개 탐지 과제에서 평균 AUROC 0.768을 달성했습니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 출력 텍스트만으로 잡기 힘든 지식 은폐(knowledge denial) 등 여러 안전 점검을 저지연으로 동시 실행하는 화이트박스 모니터 설계에 참고할 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>문제 정의:</strong> 단일 대화에서 텍스트만으로 추론하기 어려운 여러 위험 행동을 동시에 저비용으로 모니터링할 방법이 필요합니다.</li>
+        <li><strong>핵심 방법론:</strong> 대상 모델의 활성화를 1회 캡처·압축한 뒤 질문 조건부 리더(SafeJev-9B)가 다수의 학습된 예/아니오 안전 질문을 한 번에 채점합니다.</li>
+        <li><strong>주요 결과:</strong> 프롬프트 프로브(0.692) 대비 평균 AUROC 0.768(특히 지식 은폐 0.873 vs. 0.378)을 기록했고, 5개 질문 일괄 채점은 69.7ms(개별 실행 320.9ms)로 지연 오버헤드(1.2ms)를 최소화했습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#17</span>
+      <a class="hn-link" href="https://arxiv.org/abs/2612.30876" target="_blank" rel="noopener">SpaceNeXt: Spatial Understanding Is All About Language-Geometry Consistency</a>
+      <span class="hn-tag">와일드카드 · 3D 공간 이해 VLM · HF 6↑</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> VLM이 같은 장면에 대한 동치 질문에도 서로 다른 공간 답을 내놓는 병목을 해결하기 위해, 참조 객체를 식별해 공유 3D 공간으로 올려 언어-기하 일관성을 보장하는 SpaceNeXt를 제안했습니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 로봇 내비게이션·실내 3D 장면 질의응답에서 VLM에 기하 계산 역할을 분리해 소규모 데이터(17K)로 높은 공간 추론 정확도를 얻는 아키텍처로 참고할 만합니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>문제 정의:</strong> 기존 VLM 공간 이해 방식은 예측과 실제 객체 기하 사이의 일관성이 깨져 의미상 동일한 질문에도 모순된 답을 생성합니다.</li>
+        <li><strong>핵심 방법론:</strong> VLM이 과제별 답 매핑 대신 참조 인스턴스 식별에 집중하고, 이를 공유 3D 공간에 투영해 기하 연산으로 다양한 공간 과제를 통합 해결합니다.</li>
+        <li><strong>주요 결과:</strong> 동결 27B VLM 기반 SpaceNeXt가 ReVSI-1K 85.9점으로 GPT-6-Astra를 앞섰고, 17K 예시로 학습한 4B 모델도 ReVSI 76.5·VSTI-Bench 86.5로 오픈소스 최고 성능을 경신했습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#18</span>
+      <a class="hn-link" href="https://arxiv.org/abs/2612.39173" target="_blank" rel="noopener">DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models</a>
+      <span class="hn-tag">와일드카드 · 월드 모델 RL 후학습 · HF 5↑</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 행동 조건부 월드 모델(ACWM)에서 시드만 바꿔도 상호작용 결과가 달라지는 문제를 초기 디노이징 단계 집중 최적화와 모션 보상을 결합한 RL 후학습(DreamTamer)으로 해결했습니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 로봇 정책 평가·계획에 비디오 월드 모델을 쓸 때 샘플링 분산과 '팔 움직임 억제' 보상 해킹을 줄이는 후학습 기법으로 활용할 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>문제 정의:</strong> 사전학습 ACWM은 동일 행동에도 시드에 따라 결과가 바뀌고, 단순 이미지 유사도 보상 RL은 움직임을 억제하는 해킹을 유발합니다.</li>
+        <li><strong>핵심 방법론:</strong> 상호작용 결과를 결정하는 초기 디노이징 단계에 최적화를 집중하고 시각 유사도·모션 보상과 저품질 샘플 페널티를 결합했습니다.</li>
+        <li><strong>주요 결과:</strong> Ctrl-World·DreamDojo·Genie Envisioner에서 시드 분산을 크게 줄였고, RoboArena 실로봇 궤적에서 실행 결과 보존 성공 재현율을 72.7~81.3%에서 90.6%로 끌어올렸습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#19</span>
+      <a class="hn-link" href="https://arxiv.org/abs/2612.35130" target="_blank" rel="noopener">MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips?</a>
+      <span class="hn-tag">와일드카드 · 반도체 EDA 자동화 · HF 3↑</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> AI 에이전트가 기존 EDA 툴을 쓰는 것을 넘어 특정 회로를 설계하는 맞춤형 EDA 툴 자체를 작성할 수 있는지 평가하는 MetaEDA-Bench(15개 오픈소스 회로, 90개 단위·15개 종단 과제)를 공개했습니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> RTL 설계부터 배치·배선·DRC 수정까지 회로와 구현 도구를 공동 최적화하는 차세대 반도체 설계 에이전트 가능성을 가늠할 때 참고할 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>문제 정의:</strong> AI 에이전트가 고정된 기존 전자설계자동화(EDA) 흐름을 넘어 회로 맞춤형 설계 도구를 직접 구축할 수 있는지 검증했습니다.</li>
+        <li><strong>핵심 방법론:</strong> RTL·게이트 넷리스트·배치·클록 트리 합성·배선·DRC 수정을 다루는 단위 과제와 사양-레이아웃 종단 과제를 기준 대비 MetaEDA 점수로 측정했습니다.</li>
+        <li><strong>주요 결과:</strong> GPT-6.3 Astra와 DeepSeek-V4.1-Flash가 각각 15개·7개 회로의 승인 레이아웃을 산출했고, GPT의 게이트 넷리스트로 시작한 상용 툴이 RTL 합성보다 더 적은 셀 면적을 사용했습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#20</span>
+      <a class="hn-link" href="https://arxiv.org/abs/2612.34280" target="_blank" rel="noopener">Language Models as Observers of Their Own Bias</a>
+      <span class="hn-tag">와일드카드 · LLM 자기진단·편향 감사 · HF 3↑</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> LLM이 답변 전 자신의 고정관념 편향을 특권적으로 내성(introspection)할 수 있는지 검증한 결과, 외부 관찰자 모델 대비 1인칭 이점이 거의 없으며 자기 보고는 공유 어시스턴트 페르소나의 자기 시뮬레이션에 불과함을 보였습니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> LLM의 자기 진단·자기 비평에만 의존한 저비용 편향 감사를 경계하고, 외부 관찰자 대비 벤치마크와 실제 행동 테스트를 기준선으로 유지해야 하는 근거로 삼을 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>문제 정의:</strong> 자기 비평·자기 진단 기반 편향 감사가 가정하는 '모델의 자기 행동 성향에 대한 1인칭 특권 접근'이 실재하는지 검증했습니다.</li>
+        <li><strong>핵심 방법론:</strong> Qwen3.6-27B·Gemma-4-31B·Mistral Small 3.2(10개 빌드)에서 CEB 160개·BBQ 400개 문항과 활성화 조향·54개 LoRA 편향 주입 실험을 수행했습니다.</li>
+        <li><strong>주요 결과:</strong> 외부 관찰자에 자기 보고를 추가해도 예측 이득이 거의 없었고(거부 최대 +0.03), LoRA·활성화 조향으로 내부 상태에 편향을 심어도(83~85% 선형 인코딩) 자기 보고가 외부 모델과 구분되지 않았습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+</div>
+
+<h2 class="section-heading">4. 최근 30일 Hacker News 프로젝트 (5개)</h2>
+<div class="hn-list">
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#01</span>
+      <a class="hn-link" href="https://news.ycombinator.com/item?id=49348914" target="_blank" rel="noopener">Show HN: Sideledger – Per-turn receipt of what Claude Code changed outside Git</a>
+      <span class="hn-tag">Hacker News · 코딩 에이전트 감사 · Git 외부 변경 추적</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> Claude Code 같은 코딩 에이전트가 작업하는 동안 Git 저장소 바깥(전역 설정, 환경 파일, 시스템 경로 등)에서 무엇을 변경했는지 턴별 영수증(receipt) 형태로 기록해 주는 도구입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> <code>git diff</code>에 잡히지 않는 부수 효과나 홈 디렉터리·패키지 변경을 턴 단위로 투명하게 감사하고 싶을 때 유용합니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> Git 추적 범위 밖에서 일어나는 에이전트의 파일·환경 변경을 턴마다 명확한 영수증으로 남깁니다.</li>
+        <li><strong>구조/방식:</strong> 오픈소스(<code>github.com/sohaibt</code>)로 공개되어 기존 Claude Code 세션 옆에서 변경 내역을 추적합니다.</li>
+        <li><strong>포인트:</strong> 에이전트 자율성이 커지면서 커밋 밖 부수 효과를 놓치기 쉬운 실무 고민을 정확히 짚어 HN 개발자들의 관심을 모았습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#02</span>
+      <a class="hn-link" href="https://news.ycombinator.com/item?id=49514781" target="_blank" rel="noopener">Show HN: Scuro – A lightweight, security-focused MicroVM engine for Linux</a>
+      <span class="hn-tag">Hacker News · Linux MicroVM · 샌드박싱</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> Linux 환경에서 강력한 격리와 빠른 기동을 목표로 설계된 경량·보안 중심 오픈소스 MicroVM 엔진입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 신뢰할 수 없는 코드나 AI 에이전트 실행 환경을 컨테이너보다 강한 하드웨어 수준 격리로 가볍게 띄우고 싶을 때 검토할 만합니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 보안 격리에 초점을 맞춘 미니멀한 Linux MicroVM 런타임을 제공합니다.</li>
+        <li><strong>구조/방식:</strong> 오픈소스(<code>github.com/frizzoot</code>) 프로젝트로 가벼운 발자국과 보안 우선 아키텍처를 강조합니다.</li>
+        <li><strong>포인트:</strong> AI 코드 실행 샌드박스 수요가 커지는 시점에 등장한 신규 경량 MicroVM 엔진으로 HN에서 주목받았습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#03</span>
+      <a class="hn-link" href="https://news.ycombinator.com/item?id=49506666" target="_blank" rel="noopener">Show HN: Swift Native – iOS and Android apps in Swift with hot reload</a>
+      <span class="hn-tag">Hacker News · Swift 크로스플랫폼 · 핫 리로드</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> Swift 단일 코드베이스로 네이티브 iOS와 Android 앱을 함께 개발하면서 핫 리로드(hot reload)까지 지원하는 오픈소스 프레임워크입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> React Native·Flutter 대신 Swift 언어 생태계로 양대 모바일 플랫폼의 네이티브 앱을 빠르게 반복 개발하려는 팀이 살펴보기 좋습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> Swift로 iOS·Android 네이티브 앱을 동시에 빌드하고 개발 중 핫 리로드를 제공합니다.</li>
+        <li><strong>구조/방식:</strong> <code>github.com/cl3m</code>에서 오픈소스로 공개되어 크로스플랫폼 Swift 개발 워크플로우를 간소화합니다.</li>
+        <li><strong>포인트:</strong> Swift의 Android 지원 확산과 맞물려 핫 리로드까지 결합한 실용적 시도로 HN에서 화제가 되었습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#04</span>
+      <a class="hn-link" href="https://news.ycombinator.com/item?id=46417740" target="_blank" rel="noopener">Show HN: Yeufonic – Local AI music studio with an editable score (YuE2)</a>
+      <span class="hn-tag">Hacker News · 로컬 AI 음악 · Rust DSP</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 클라우드 생성 음악 서비스의 로컬 대안으로, YuE2 모델과 Rust 기반 오디오 DSP를 결합해 MIDI·ABC 악보·피아노 롤로 직접 편집 가능한 AI 음악 스튜디오 웹 앱입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 프롬프트 일회성 생성에 그치지 않고 로컬 환경에서 악보 단위로 세밀하게 수정하며 음악·영상 파이프라인을 실험할 때 유용합니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 로컬 AI 음악 생성에 편집 가능한 악보(MIDI·ABC·피아노 롤)와 오디오 후처리 파이프라인을 통합했습니다.</li>
+        <li><strong>구조/방식:</strong> YuE2 기반 생성 엔진과 Rust 오디오 DSP 백엔드를 로컬 웹 UI로 묶었습니다.</li>
+        <li><strong>포인트:</strong> 생성 결과를 블랙박스 오디오로 끝내지 않고 악보 편집까지 연결한 완성도가 HN에서 호응을 얻었습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#05</span>
+      <a class="hn-link" href="https://news.ycombinator.com/item?id=49443682" target="_blank" rel="noopener">Show HN: Tiny Camera with Lidar and SLAM for drones and robots</a>
+      <span class="hn-tag">Hacker News · 하드웨어 · LiDAR·SLAM</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 소형 드론과 로봇에 바로 탑재할 수 있도록 초소형 카메라 모듈에 LiDAR와 동시적 위치추정 및 지도작성(SLAM) 기능을 통합한 하드웨어 프로젝트(<code>mightycamera.com</code>)입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 무게와 전력 제약이 큰 소형 자율 드론·모바일 로봇에서 공간 인식과 자기 위치 추정을 일체형 센서로 구현할 때 참고할 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 카메라, LiDAR, SLAM 연산을 초소형 폼팩터 하나로 통합해 소형 로봇 탑재를 겨냥했습니다.</li>
+        <li><strong>구조/방식:</strong> 드론·로보틱스 환경의 실시간 3D 공간 인식과 위치 추정에 맞춘 전용 하드웨어 모듈 형태입니다.</li>
+        <li><strong>포인트:</strong> 소프트웨어 위주 Show HN 사이에서 드론·로봇용 초소형 SLAM 하드웨어 시연이 신선한 주목을 받았습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+</div>
