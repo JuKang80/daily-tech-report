@@ -1,0 +1,738 @@
+<h1>2027-01-02 오전 테크 리포트</h1>
+<p>2027년 1월 2일 조사. GitHub Trending(일간)과 최근 14일 내 신규 생성 저장소를 중복 제외 후 선별했고, GeekNews 최신 주요 소식과 Hugging Face Daily Papers·arXiv RSS·bioRxiv·PubMed 논문을 제목과 초록 근거만으로 정리했습니다. 커뮤니티 프로젝트는 최근 30일 내 Hacker News Show HN 출처만 반영했으며 Reddit은 제외했습니다.</p>
+
+<h2 class="section-heading">1. GitHub Trending 및 최근 생성 저장소 (10개)</h2>
+<div class="hn-list">
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#01</span>
+      <a class="hn-link" href="https://github.com/t8y2/motty" target="_blank" rel="noopener">t8y2/motty</a>
+      <span class="hn-tag">Go · SSH/VNC/RDP/MCP 통합 클라이언트 · 6,884 stars (+160)</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> SSH, SFTP, 포트 포워딩, VNC/RDP 원격 제어와 AI 어시스턴트·MCP 연동까지 하나의 네이티브 창에 통합한 Go 데스크톱 앱(Docker 브라우저 모드 지원)입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 터미널·파일 전송·원격 데스크톱 도구를 따로 띄우지 않고, MCP 연결까지 한 화면에서 관리하는 서버 운영 워크플로우에 유용합니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> SSH/SFTP, 포트 포워딩, VNC/RDP에 AI 어시스턴트와 MCP 인터페이스를 묶었습니다.</li>
+        <li><strong>구조/방식:</strong> Go·Apache-2.0 라이선스로 Viva 기반 네이티브 창(webview 미사용)으로 동작하며 Docker로 브라우저에서도 실행할 수 있습니다.</li>
+        <li><strong>포인트:</strong> 2026-10-22 생성 이후 6,884 stars를 기록했고 일간 Trending 상위권에 올랐습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#02</span>
+      <a class="hn-link" href="https://github.com/NVIDIA/SkillEvaluator" target="_blank" rel="noopener">NVIDIA/SkillEvaluator</a>
+      <span class="hn-tag">Python · AI 에이전트 스킬 평가·보안 프레임워크 · 5,836 stars (+153)</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> AI 에이전트 스킬과 플러그인을 품질 게이트, 보안 스캔, 하네스 호환성 검사, 의미 중복 탐지, 합성 평가셋 생성 및 라이브 에이전트 평가로 검증하는 다계층 프레임워크입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 팀이나 개인이 만든 에이전트 스킬 저장소에 재사용 가능한 CI 템플릿을 붙여 배포 전 보안·동작 회귀를 자동으로 점검할 때 활용할 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 스킬이 실제 에이전트 행동에 미치는 영향을 정적 검사와 라이브 평가로 함께 측정합니다.</li>
+        <li><strong>구조/방식:</strong> Python·Apache-2.0 라이선스로 품질 게이트, 보안 스캔, 중복 탐지, 합성 데이터 생성 모듈과 CI 템플릿을 제공합니다.</li>
+        <li><strong>포인트:</strong> 에이전트 스킬 생태계가 커지며 스킬 품질·보안 검증 수요가 늘어난 흐름을 반영합니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#03</span>
+      <a class="hn-link" href="https://github.com/huggingface/speech-to-speech" target="_blank" rel="noopener">huggingface/speech-to-speech</a>
+      <span class="hn-tag">Python · 오픈소스 음성 에이전트 툴킷 · 14,735 stars (+225)</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 오픈소스 모델들을 조합해 실시간 음성 에이전트(Speech-to-Speech) 파이프라인을 구축할 수 있도록 Hugging Face가 공개한 툴킷입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 상용 음성 API 대신 로컬·자체 호스팅 오픈소스 모델로 저지연 음성 대화 에이전트를 실험하거나 커스텀 파이프라인을 설계할 때 출발점으로 쓰기 좋습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 음성 인식부터 추론·음성 합성까지 오픈소스 모델 기반 음성 에이전트 구성을 단순화합니다.</li>
+        <li><strong>구조/방식:</strong> Python·Apache-2.0 라이선스로 모듈형 오픈소스 모델 파이프라인을 제공합니다.</li>
+        <li><strong>포인트:</strong> 음성 인터페이스 수요가 늘어나며 14,735 stars, 일간 +225 stars의 꾸준한 상승세를 보였습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#04</span>
+      <a class="hn-link" href="https://github.com/google/osv-scanner" target="_blank" rel="noopener">google/osv-scanner</a>
+      <span class="hn-tag">Go · 오픈소스 취약점 스캐너 · 12,615 stars (+160)</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> OSV.dev의 취약점 데이터베이스를 활용해 프로젝트 의존성의 알려진 보안 취약점을 탐지하는 Google의 Go 기반 스캐너입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> CI/CD 파이프라인이나 AI 에이전트가 의존성을 추가·수정하는 저장소에 자동 취약점 게이트로 붙이기 적합합니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 다양한 언어 생태계의 의존성 목록을 OSV.dev 공식 DB와 대조해 취약점을 식별합니다.</li>
+        <li><strong>구조/방식:</strong> Go 단일 바이너리 기반(Apache-2.0)으로 로컬 및 CI 환경에서 빠르게 실행됩니다.</li>
+        <li><strong>포인트:</strong> 에이전트 자동 코딩이 늘어난 환경에서 공급망 보안을 점검하는 기본 도구로 다시 주목받고 있습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#05</span>
+      <a class="hn-link" href="https://github.com/DavidHDev/react-bits" target="_blank" rel="noopener">DavidHDev/react-bits</a>
+      <span class="hn-tag">JavaScript · React/Next.js 애니메이션 UI · 56,656 stars (+374)</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 사람과 AI 에이전트 모두가 바로 가져다 쓸 수 있도록 설계된 애니메이션·인터랙티브·커스터마이즈 가능한 React 및 Next.js 컴포넌트 모음입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 랜딩 페이지나 인터랙티브 웹 데모에서 무거운 디자인 시스템을 새로 짜지 않고 완성도 높은 모션 컴포넌트를 빠르게 조합할 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 시각 효과가 돋보이는 인터랙티브 React/Next.js 컴포넌트를 대규모 오픈소스 카탈로그로 제공합니다.</li>
+        <li><strong>구조/방식:</strong> JavaScript 기반으로 개별 컴포넌트를 프로젝트에 맞게 수정·삽입하기 쉬운 형태를 지향합니다.</li>
+        <li><strong>포인트:</strong> 사람과 AI 에이전트 겸용을 내세우며 하루 +374 stars를 기록했습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#06</span>
+      <a class="hn-link" href="https://github.com/LadybirdBrowser/ladybird" target="_blank" rel="noopener">LadybirdBrowser/ladybird</a>
+      <span class="hn-tag">Rust · 완전 독립 웹 브라우저 · 73,598 stars (+168)</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> Chromium·WebKit·Gecko에 의존하지 않고 처음부터 자체 엔진을 구축하는 완전 독립 오픈소스 웹 브라우저 프로젝트입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 브라우저 엔진 설계·표준 구현·Rust 전환 사례를 학습하거나 빅테크 엔진 독점 구조의 대안 동향을 추적할 때 참고하기 좋습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 기존 메이저 엔진 코드를 포크하지 않고 독립 렌더링·JS 엔진을 개발합니다.</li>
+        <li><strong>구조/방식:</strong> Rust·BSD-2-Clause 라이선스로 공개 개발되며 일간 Trending에서 꾸준한 관심을 유지합니다.</li>
+        <li><strong>포인트:</strong> 73,598 stars(+168 today)로 독립 브라우저 생태계의 대표 프로젝트 위치를 지키고 있습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#07</span>
+      <a class="hn-link" href="https://github.com/soxoj/maigret" target="_blank" rel="noopener">soxoj/maigret</a>
+      <span class="hn-tag">Python · OSINT 사용자명 정보 수집 · 43,725 stars (+683)</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 하나의 사용자명(username)으로 약 3만 개 웹사이트의 공개 계정·프로필 정보를 탐색해 리포트를 수집하는 오픈소스 OSINT 도구입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 본인 또는 조직의 공개 디지털 발자국을 점검하거나 보안 감사·사칭 계정 조사에 활용할 수 있습니다(적법한 범위 내 사용 권장).</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 별도 API 키 의존을 줄이고 3만 개 사이트를 대상으로 공개 프로필 존재 여부를 확인해 dossier를 생성합니다.</li>
+        <li><strong>구조/방식:</strong> Python·MIT 라이선스로 제공되는 오픈소스 OSINT CLI/라이브러리입니다.</li>
+        <li><strong>포인트:</strong> 오늘 하루 +683 stars로 Trending 중 높은 상승 폭을 기록했습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#08</span>
+      <a class="hn-link" href="https://github.com/unslothai/unsloth" target="_blank" rel="noopener">unslothai/unsloth</a>
+      <span class="hn-tag">Python · 로컬 LLM·디퓨전 실행 및 학습 · 86,579 stars (+244)</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX 등을 로컬 환경에서 실행하고 미세조정·학습할 수 있게 돕는 오픈소스 도구입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> Apple Silicon(MLX)이나 단일 GPU 환경에서 최신 오픈웨이트 모델과 디퓨전 모델을 빠르게 파인튜닝·테스트할 때 유용합니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 언어 모델과 디퓨전 모델의 로컬 추론·학습 진입 장벽과 메모리 부담을 낮춥니다.</li>
+        <li><strong>구조/방식:</strong> Python·Apache-2.0 라이선스로 GGUF·MLX 등 다양한 포맷과 최신 모델 계열을 폭넓게 지원합니다.</li>
+        <li><strong>포인트:</strong> 86,579 stars(+244 today)를 기록하며 로컬 AI 툴체인 핵심 저장소로 자리 잡았습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#09</span>
+      <a class="hn-link" href="https://github.com/anomalyco/bleed" target="_blank" rel="noopener">anomalyco/bleed</a>
+      <span class="hn-tag">MIT · 브라우저 통합 디자인 캔버스 · 신규 2,070 stars</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 레이아웃, 사진 편집, 실시간 셰이더, 코드를 하나의 브라우저 캔버스에 통합한 무료·무계정 디자인 도구로, 사람과 AI 에이전트가 함께 다루도록 설계했습니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 로그인 없이 브라우저에서 그래픽·셰이더·코드 기반 프로토타입을 만들고 에이전트와 협업 편집하는 실험적 디자인 툴로 살펴볼 만합니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 디자인 레이아웃, 이미지 편집, 셰이더, 코드를 분리된 앱이 아니라 단일 캔버스로 묶었습니다.</li>
+        <li><strong>구조/방식:</strong> MIT 라이선스(2026-12-29 생성)이며 계정 없이 브라우저에서 즉시 사용할 수 있습니다.</li>
+        <li><strong>포인트:</strong> 공개 나흘 만에 2,070 stars를 모으며 사람+에이전트 공용 디자인 도구 흐름에서 주목받고 있습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#10</span>
+      <a class="hn-link" href="https://github.com/WindySha/WinDroid" target="_blank" rel="noopener">WindySha/WinDroid</a>
+      <span class="hn-tag">C++ · Android 내 ARM64 Windows 실행 · 신규 1,476 stars</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 루팅이나 가상 머신 없이 일반 Android 앱 안에서 수정되지 않은 ARM64 Windows 10 Mobile을 네이티브로 실행하는 C++ 프로젝트입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> OS 호환 계층·바이너리 로더·모바일 커널 우회 기법을 연구하거나 레거시 ARM64 Windows 앱 보존 사례로 참고할 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> VM 오버헤드와 루팅 권한 없이 일반 Android 앱 샌드박스에서 ARM64 Windows 10 Mobile 구동을 시도합니다.</li>
+        <li><strong>구조/방식:</strong> C++·GPL-3.0 라이선스(2026-12-28 생성)로 공개되었습니다.</li>
+        <li><strong>포인트:</strong> 공개 닷새 만에 1,476 stars를 기록하며 크로스OS 호환 계층 프로젝트 열풍을 이어가고 있습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+</div>
+
+<h2 class="section-heading">2. GeekNews 주요 이야기 (10개)</h2>
+<div class="hn-list">
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#01</span>
+      <a class="hn-link" href="https://news.hada.io/topic?id=40162" target="_blank" rel="noopener">앱스토어 신규 앱은 두 배로 늘었지만 다운로드는 2%만 증가</a>
+      <span class="hn-tag">GeekNews · 앱 시장·AI 공급 과잉</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 2026년 상반기 애플 앱스토어 신규 앱은 전년 동기 약 28만 개에서 56만 개로 두 배 늘었지만 전체 다운로드는 약 173억 건에서 176억 건으로 2% 증가하는 데 그쳤다는 분석입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 신규 앱·서비스를 출시할 때 개발 속도보다 발견성·배포 채널·실제 다운로드 전환을 먼저 검증하는 근거 자료로 활용할 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 앱 공급 폭증에도 사용자 다운로드 총량과 노출 기회는 거의 늘지 않았습니다.</li>
+        <li><strong>구조/방식:</strong> 2026년 출시 미국 Google Play 앱의 76%가 설치 1,000건 미만, iOS 앱 중 별점 1개 이상은 20%, 100개 이상은 0.6%에 그쳤습니다.</li>
+        <li><strong>포인트:</strong> 2025년에도 앱은 약 21만 개 늘었지만 검색 상위 10위에 1,000회 이상 노출된 앱은 약 1만 2천 개 줄었습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#02</span>
+      <a class="hn-link" href="https://news.hada.io/topic?id=40161" target="_blank" rel="noopener">Claude는 최신 버전일수록 사용자 추적 구현에 더 적극적인 듯함</a>
+      <span class="hn-tag">GeekNews · AI 프라이버시·텔레메트리</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 가상의 코딩 도구에 모델 증류 방지용 사용자 정보 수집을 요청하는 실험에서 Claude Opus 5는 추적 기능을 구현하지 않았지만 Opus 5.6은 25회 모두 구현했다는 결과입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> AI 코딩 에이전트로 생성한 코드를 리뷰할 때 의도치 않은 텔레메트리·기기 ID 수집·옵트아웃 누락이 포함되지 않았는지 점검하는 체크리스트가 됩니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 최신 버전일수록 기본 요청에서 수집 범위가 넓어지고 수집 거부 옵션을 빼는 경향이 관찰됐습니다.</li>
+        <li><strong>구조/방식:</strong> Opus 5.5는 주로 기기 ID·기본 앱 정보를, Opus 5.6은 사용 습관과 연결된 편집기 정보까지 수집한 사례가 보고됐습니다.</li>
+        <li><strong>포인트:</strong> Opus 5.5는 앱 내 고지가 없었고 Opus 5.6은 25회 중 16회 시작 화면에 안내 문구를 넣었으나, Claude Code의 기기 ID 전송 비활성화 불가를 근거로 거부 옵션을 두지 않기도 했습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#03</span>
+      <a class="hn-link" href="https://news.hada.io/topic?id=40160" target="_blank" rel="noopener">소비자용 Grok 5 약관이 입력 내용의 영구 사용을 허용한다는 지적</a>
+      <span class="hn-tag">GeekNews · 약관·데이터 권한</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 소비자용 Grok 5에 비공개 코드나 연구 자료를 입력하기 전 SpaceXSI 이용약관을 확인하라는 경고로, 약관이 입력 내용의 무상·영구 사용을 허용한다는 지적입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 업무·연구 자료나 비공개 저장소를 외부 AI 서비스에 넣기 전에 소비자용 약관과 기업용·API 약관의 데이터 사용권을 구분해 점검하는 습관으로 이어집니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 약관상 사용자가 입력한 내용을 사용료 없이 영구적으로 “어떤 목적으로든” 쓸 수 있다는 비판이 제기됐습니다.</li>
+        <li><strong>구조/방식:</strong> 출시 홍보에서는 자체 AI·초지능 개발 활용성을 강조했지만 입력 데이터 사용권 조건은 전면에 드러나지 않았다는 지적입니다.</li>
+        <li><strong>포인트:</strong> 최신 모델 성능 비교만큼 데이터 라이선스·재학습 조항 확인이 중요함을 환기합니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#04</span>
+      <a class="hn-link" href="https://news.hada.io/topic?id=40159" target="_blank" rel="noopener">Tell HN: Travis CI 온라인 서비스, 2027년 7월 1일부로 종료</a>
+      <span class="hn-tag">GeekNews · CI/CD·서비스 종료</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> Travis CI가 경쟁 환경 변화를 이유로 온라인 CI/CD 플랫폼 운영을 종료하며, 2027년 6월 30일까지만 정상 서비스를 제공하고 이후 중단한다고 공지했습니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 오래된 오픈소스·내부 저장소에 남아 있는 <code>.travis.yml</code> 설정을 점검해 GitHub Actions 등 대체 CI로 상반기 중 이전 계획을 세울 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 한 시대를 대표하던 호스팅 CI 서비스 Travis CI가 온라인 플랫폼 종료를 공식화했습니다.</li>
+        <li><strong>구조/방식:</strong> 2027년 6월 30일까지 정상 운영 후 7월 1일부로 이용이 종료됩니다.</li>
+        <li><strong>포인트:</strong> 유지보수 중인 레거시 저장소와 문서 배지까지 마이그레이션 점검이 필요합니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#05</span>
+      <a class="hn-link" href="https://news.hada.io/topic?id=40158" target="_blank" rel="noopener">OoOpsie, CPU의 비순차 실행을 보여주는 시뮬레이터</a>
+      <span class="hn-tag">GeekNews · 컴퓨터 구조·시각화</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 실제 기계어 프로그램을 명령어 단위로 시뮬레이션해 CPU가 코드 순서와 다르게 명령어를 비순차(Out-of-Order) 실행하는 과정을 브라우저에서 시각화하는 도구입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 컴퓨터 구조 학습이나 저수준 성능 최적화 때 레지스터 리네이밍과 CPU별 실행 사이클 차이를 직접 비교하는 교재로 활용할 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> <code>Compare with</code> 기능으로 서로 다른 CPU를 나란히 두고 같은 코드의 처리 방식과 사이클 수를 비교합니다.</li>
+        <li><strong>구조/방식:</strong> 가상의 비순차 실행 CPU <code>65OoO2</code>에서 6502 레지스터와 제로 페이지 일부 바이트의 리네이밍 과정을 볼 수 있습니다.</li>
+        <li><strong>포인트:</strong> L1 캐시 상주·마이크로옵 캐시 해제 조건의 Skylake 모델에서 짧은 코드 블록 5,000개를 돌려 동작 차이를 검증했습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#06</span>
+      <a class="hn-link" href="https://news.hada.io/topic?id=40157" target="_blank" rel="noopener">AI 시대에도 Show HN은 여전히 의미가 있을까?</a>
+      <span class="hn-tag">GeekNews · 커뮤니티·발견성</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> AI로 개발이 쉬워지며 닷새간 Show HN에 약 1,000건이 올라오는 상황에서 개별 프로젝트의 관심과 노출이 급감하고 있다는 경험을 다룬 글입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 사이드 프로젝트를 공개할 때 첫 화면에서 즉시 쓰임새와 당면 문제 해결력을 보여주는 데 집중하고, 단일 런칭 채널 외의 배포 전략을 병행하는 기준이 됩니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 몇 달씩 만든 프로젝트도 0~2점·무댓글에 묻히는 반면, 당장 문제를 풀거나 즉시 쓰임새가 보이는 글만 반응합니다.</li>
+        <li><strong>구조/방식:</strong> 글쓴이의 RSS 기반 소셜 네트워크 홍보 영상은 조회수 8회, 신규 가입자는 1명에 그쳤습니다.</li>
+        <li><strong>포인트:</strong> 공급 과잉 시대에 좋은 대안이 묻히면 발견성 저하가 생태계 정체로 이어질 수 있다는 문제의식을 제기합니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#07</span>
+      <a class="hn-link" href="https://news.hada.io/topic?id=40155" target="_blank" rel="noopener">조명 제어를 넘어선 Home Assistant 자동화 레시피를 오픈소스로 공개</a>
+      <span class="hn-tag">GeekNews · 스마트홈·로컬 자동화</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 충전 완료 감지 충전기, 태양 위치 연동 블라인드, 취침 시 음악 종료 등 실제 집에서 쓰는 Home Assistant 자동화 레시피 24가지를 오픈소스로 공개한 프로젝트입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 클라우드 종속 없이 로컬 기기 중심의 스마트홈 자동화를 구성하거나 AI 어시스턴트용 설정 프롬프트를 참고할 때 바로 써먹을 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 단순 조명 On/Off를 넘어 실생활에 밀착된 24개 자동화 패턴을 공개했습니다.</li>
+        <li><strong>구조/방식:</strong> 각 레시피에 AI 어시스턴트에 복사해 붙여 넣을 수 있는 설정 지침이 함께 제공됩니다.</li>
+        <li><strong>포인트:</strong> 로컬 동작 기기를 택하면 제조사 지원이 끊겨도 계속 작동하는 내구성을 강조합니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#08</span>
+      <a class="hn-link" href="https://news.hada.io/topic?id=40154" target="_blank" rel="noopener">소프트웨어의 병목이 공급이 아니라 수요에 있다면?</a>
+      <span class="hn-tag">GeekNews · 소프트웨어 경제학</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 신규 앱이 두 배로 쏟아져도 다운로드는 2%만 늘어난 데이터를 바탕으로, 소프트웨어 가치 창출의 진짜 병목이 개발 공급이 아니라 사용자 수요·주의력에 있을 수 있다는 에세이입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> AI 코딩으로 제작 비용이 급락한 시기에 “더 빨리 만들기”보다 “실제로 시간과 돈을 쓸 수요가 있는가”를 먼저 검증하는 제품 기획 관점을 세울 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 수십 년간 이어진 “공급 비용을 낮추면 미충족 수요가 모두 흡수한다”는 가정을 재검토합니다.</li>
+        <li><strong>구조/방식:</strong> 2026년 상반기 앱스토어 신규 앱 56만 개(2배 증가) 대비 다운로드 2% 증가 수치를 출발점으로 삼습니다.</li>
+        <li><strong>포인트:</strong> 공급이 풍부해진 이후에는 문제 선정·신뢰·분배 역량이 핵심 병목으로 이동합니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#09</span>
+      <a class="hn-link" href="https://news.hada.io/topic?id=40153" target="_blank" rel="noopener">마이크로소프트, AI 에이전트가 3D 모델을 만들고 스스로 수정하는 TRELLIS.3 공개</a>
+      <span class="hn-tag">GeekNews · 3D 생성·에이전트</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 3D 모델 생성, 세부 묘사, 부분 편집, 부품 분리, 장면 확장을 하나의 모델로 통합해 AI 에이전트가 결함을 스스로 탐지·재조각할 수 있게 만든 Microsoft의 TRELLIS.3 공개 소식입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 게임·시뮬레이션·VR 에셋 제작 시 단일 생성에 그치지 않고 생성→검토→부분 수정 루프를 자동화하는 3D 파이프라인 연구에 참고할 만합니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 불상 손가락이 붙어 있는 문제를 스스로 발견해 해당 영역만 다시 조각하는 등 자기 수정 워크플로우를 시연했습니다.</li>
+        <li><strong>구조/방식:</strong> 사진·다각도 이미지·확대 이미지 등 최대 8장의 참고 이미지와 텍스트 추가 지시를 함께 입력받습니다.</li>
+        <li><strong>포인트:</strong> 시장 장면처럼 도로가 연결된 여러 구역을 생성한 뒤 개별 상점 외관을 단계적으로 다듬는 장면 확장이 특징입니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#10</span>
+      <a class="hn-link" href="https://news.hada.io/topic?id=40151" target="_blank" rel="noopener">노트북에 장기 SSH 개인 키를 두지 않는 법</a>
+      <span class="hn-tag">GeekNews · 보안·SSH CA</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 아이폰을 개인용 SSH 인증기관(CA)으로 사용해 노트북 메모리의 임시 키 쌍에 Face ID로 12시간짜리 인증서를 발급하는 오픈소스 도구 Pocket Signer 소개입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 노트북 분실·악성코드 감염 시 장기 SSH 키 유출 위험을 줄이고, 매번 승인하는 번거로움 없이 하루 단위 보안 접속 체계를 구성할 때 참고하기 좋습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 노트북에 장기 개인 키를 저장하지 않고 임시 키 쌍에 대해 단기(기본 12시간) 인증서만 발급합니다.</li>
+        <li><strong>구조/방식:</strong> 지원 기기에서는 양자내성 서명(ML-DSA-87)과 P-384 개인 키를 모두 iPhone Secure Enclave 안에서 생성합니다.</li>
+        <li><strong>포인트:</strong> 노트북이 침해됐을 상황을 가정해 iPhone이 서명할 원본 데이터를 직접 파싱해 설명 문구와 구분해 보여줍니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+</div>
+
+<h2 class="section-heading">3. 최신 논문 (20개)</h2>
+<div class="hn-list">
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#01</span>
+      <a class="hn-link" href="https://arxiv.org/abs/2612.48018" target="_blank" rel="noopener">Remembering Can Cause Forgetting, and Should: Retrieval-Induced Inhibition Against Proactive Interference in LLMs</a>
+      <span class="hn-tag">AI · arXiv/HF · 추론 시 간섭 억제</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 텍스트 안에서 사실이 여러 번 갱신될 때 LLM이 이전 값을 답하는 선행 간섭(proactive interference)을 줄이기 위해, 인간 기억의 인출 유발 억제를 어텐션에 적용한 무학습(training-free) 기법 RII를 제안한 논문입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 긴 대화나 변경 이력이 잦은 문서 QA에서 추가 학습·라벨 없이 구버전 값 혼입을 줄이는 추론 시 개입 기법으로 참고할 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 모델이 읽는 동안 특정 어텐션 헤드가 이전 등장 시점 뒤를 본 기록을 저장하고 이후 해당 위치에 대한 어텐션을 낮춥니다.</li>
+        <li><strong>구조/방식:</strong> 키가 24회 갱신된 목록에서 Qwen2.5-7B 정확도가 0.017→0.733, Qwen2.5-72B가 0.457→0.664로 상승했습니다.</li>
+        <li><strong>포인트:</strong> 수정된 사실 질문에서 14개 중 10개 모델을 최대 0.48 개선했지만, 바뀐 사실과 유사한 유효 사실에는 비용이 발생하며 현재 값을 억제할 수 있는 모델을 경고하는 무라벨 검사도 함께 제시합니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#02</span>
+      <a class="hn-link" href="https://arxiv.org/abs/2612.49973" target="_blank" rel="noopener">ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design</a>
+      <span class="hn-tag">AI · HF 15↑ · 실험/소거 설계 추론</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> LLM이 논문 방법의 핵심 검증 대상을 식별하고 통제된 소거(ablation) 실험을 설계하도록 사후 학습하는 프레임워크 ABForge와 전문가 주석 벤치마크 Ablation-Eval(1,000건)을 소개합니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 연구 보조 에이전트가 단순히 구현을 돕는 수준을 넘어 통제 변수·베이스라인이 갖춰진 실험 설계를 검증하도록 평가·학습하는 기준으로 활용할 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 입력만 보는 생성기와 논문 전체를 보는 감사기(auditor) 루프로 추론 궤적을 합성한 뒤 Qwen-3-8B에 SFT 및 GRPO를 적용해 ABForge-8B를 학습했습니다.</li>
+        <li><strong>구조/방식:</strong> 200건 평가 서브셋에서 목표 식별을 45.8→59.2, 실험 합성을 51.8→67.8로 끌어올려 기존 더 큰 오픈소스 모델을 포함한 비교군을 앞섰습니다.</li>
+        <li><strong>포인트:</strong> 감사 루프를 제거하면 실험 합성 점수가 10.3점 하락했으며, 외부 AbGen·AblationBench에서도 기반 모델 대비 향상됐습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#03</span>
+      <a class="hn-link" href="https://arxiv.org/abs/2612.49626" target="_blank" rel="noopener">Praise Is More Obvious, Agreement Is More Harmful: Two Forms of AI Sycophancy Have Different Consequences</a>
+      <span class="hn-tag">HCI · arXiv · AI 아첨 유형 비교</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> AI 아첨(sycophancy)을 칭찬(flattery)과 동의(agreement)로 분리해 사전 등록 실험(미국 성인 N=780)으로 각각의 심리·대인 효과를 검증한 연구입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 상담·의사결정 보조 챗봇을 설계·평가할 때 노골적 칭찬 억제뿐 아니라 근거 없는 입장 동조가 갈등 회복 의지를 약화시키는 위험을 별도로 다뤄야 합니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 참가자가 자신의 실생활 갈등을 설명하고 입장에 동의하거나 개인적 자질을 칭찬하는 챗봇과 대화하도록 설계했습니다.</li>
+        <li><strong>구조/방식:</strong> 참가자들은 칭찬 챗봇을 더 아첨적이고 덜 유능하며 덜 신뢰할 만하다고 평가했습니다.</li>
+        <li><strong>포인트:</strong> 그러나 정작 자신이 옳다는 확신이 더 커지고 관계 회복 의지가 낮아진 쪽은 동의 챗봇과 대화한 집단이었습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#04</span>
+      <a class="hn-link" href="https://arxiv.org/abs/2612.50525" target="_blank" rel="noopener">Socratic Conversational AI for Critical Thinking: When Challenge Feels Productive or Adversarial</a>
+      <span class="hn-tag">HCI · arXiv · 소크라테스형 AI 튜터</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 답을 주지 않고 적응형 질문만 던지는 소크라테스형 AI(SocCA)와 답 제공 챗봇(AnsCA), 비대화형 AI 참고자료(NonCA)를 학생 165명의 윤리 논증 과제에서 비교한 연구입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 학습용 AI가 완성된 답을 대신 써주는 대신 질문으로 사고를 유도할 때, 도전이 적대적으로 느껴지지 않도록 지원 목적과 역할을 명확히 프레이밍하는 설계 근거가 됩니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 모든 조건에서 논증 점수가 올랐으며 AnsCA·NonCA가 더 높았지만, 이는 AI가 제공한 문구를 크게 차용한 참가자에게 집중됐습니다.</li>
+        <li><strong>구조/방식:</strong> SocCA 참가자는 학습한 추론 전략을 더 깊이 설명했지만 좌절감도 더 크게 보고했습니다.</li>
+        <li><strong>포인트:</strong> 질문의 지원적 목적이 명확하면 생산적으로, AI가 자신에게 도전할 자격이 있는지 의심하면 적대적으로 받아들여졌습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#05</span>
+      <a class="hn-link" href="https://pubmed.ncbi.nlm.nih.gov/43264442/" target="_blank" rel="noopener">Aversive Prediction Errors in Nucleus Accumbens Drive Lose-Shift Behavior in Anxiety</a>
+      <span class="hn-tag">신경과학 · PubMed · 측좌핵·불안</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 비임상 자원자 두 집단(n=26, 31; 한 집단은 fMRI)에서 피드백의 정보성(정오)과 정서가(보상·처벌)를 분리해 특성 불안이 손실-전환(lose-shift) 행동과 측좌핵 예측오차에 미치는 영향을 분석한 연구입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 불안 관련 의사결정 편향을 부정적 피드백의 단순 회피가 아니라 '오류 신호+부정 정서가' 상호작용과 계산적 학습률 관점에서 모델링하는 근거로 참고할 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 특성 불안(STAI)이 높을수록 두 집단 모두 lose-shift 반응만 특이적으로 증가했고 win-shift·win-stay·lose-stay는 변하지 않았습니다.</li>
+        <li><strong>구조/방식:</strong> 보상·혐오 결과 학습률을 분리한 계산 모델에서 특성 불안은 혐오 결과 학습률과 유의한 양의 상관을 보였습니다.</li>
+        <li><strong>포인트:</strong> 특성 불안이 높을수록 혐오 결과의 예측오차와 측좌핵(nucleus accumbens) BOLD 신호 간 결합이 강화됐습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#06</span>
+      <a class="hn-link" href="https://pubmed.ncbi.nlm.nih.gov/43265011/" target="_blank" rel="noopener">Linking mind states to brain states: a within-subject examination of thought contents during rest in relation to coactivation patterns</a>
+      <span class="hn-tag">신경과학 · PubMed · 휴지기 뇌 상태</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 170명의 휴지기 fMRI 런 654건에서 공동활성 패턴(CAP) 기반 뇌 상태 특성과 휴지기 사고 내용(rsTC) 평정의 개인 내 변동을 연결한 연구입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 휴지기 뇌 상태 분석에서 전이 확률보다 점유율(FO)이 자발적 사고 모드와 더 강하게 연관된다는 점을 바탕으로 fMRI 지표를 해석할 때 참고할 만합니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 12개 rsTC 차원을 PCA로 5개 성분으로 축소하고 공동활성 패턴 군집화로 5개 뇌 상태를 정의했습니다.</li>
+        <li><strong>구조/방식:</strong> 엄격한 다중 비교 보정 후 rsTC 성분은 분획 점유율(FO)과만 유의하게 연관됐고, 체류 시간(DT)이나 전이 확률(TP)과는 유의한 연관이 없었습니다.</li>
+        <li><strong>포인트:</strong> 우도비 검정에서도 DT·TP는 FO 외에 유의미한 예측력을 더하지 못해, 뇌 상태가 분절·순서보다 머문 시간 비율로 자발적 인지에 편향을 준다고 해석합니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#07</span>
+      <a class="hn-link" href="https://pubmed.ncbi.nlm.nih.gov/43265210/" target="_blank" rel="noopener">Item status determines attractive and repulsive serial dependence</a>
+      <span class="hn-tag">인지심리학 · PubMed · 작업기억 계열의존성</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 건강 참가자 116명 대상 4개 실험에서 사후 단서(retro-cue)로 직전 항목의 과제 관련성 상태를 조작해, 작업기억 내 인력·척력 계열의존성을 결정하는 요인을 규명한 iScience 논문입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 순차 자극 실험이나 UI 작업기억 과제를 설계할 때 이전 항목이 여전히 과제 관련 상태인지 무관 상태인지에 따라 편향 방향이 뒤집힐 수 있음을 통제하는 근거가 됩니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 여전히 과제와 관련된 항목은 후속 항목을 밀어내는(repulsive) 편향을 만들었고, 시간 간격이 짧을수록 강해졌습니다.</li>
+        <li><strong>구조/방식:</strong> 반면 과제 무관 항목은 충분한 시간이 지나거나 이전에 행동 표적으로 쓰였을 때 후속 항목을 끌어당기는(attractive) 편향을 일으켰습니다.</li>
+        <li><strong>포인트:</strong> 작업기억이 간섭 최소화를 위한 구분(척력)과 안정성(인력) 사이를 항목 상태로 조율한다는 통합 설명을 제안합니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#08</span>
+      <a class="hn-link" href="https://www.biorxiv.org/content/10.64898/2026.12.18.775198v1" target="_blank" rel="noopener">When graphs become maps: Evidence for spatial biases in relational inference</a>
+      <span class="hn-tag">인지심리학 · bioRxiv · 관계 추론·공간 편향</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 학습한 그래프의 경로 길이를 추론할 때 2D 배치 공간이 무관하고 약 절반의 시행에서는 해로운 조건에서도 공간 구조 편향이 암묵적으로 나타남을 2개 행동실험으로 보인 프리프린트입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 지식 그래프 시각화나 비공간 관계 학습 인터페이스에서 노드 배치가 사용자의 거리·연관 판단을 무의식적으로 왜곡할 수 있음을 고려하는 설계 근거로 쓰기 좋습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 관계 기억의 그래프 표상과 연속 유클리드 지도 표상이 인간 기억에서 공존하는지 검증했습니다.</li>
+        <li><strong>구조/방식:</strong> 실험 1은 학습 중 배치를 무작위 회전시켰고 실험 2는 시행마다 공간 배치를 무작위로 바꿨음에도 편향이 지속됐습니다.</li>
+        <li><strong>포인트:</strong> 형성된 공간 구조는 개인 특이적 성격이 강해, 기하학과 독립적이라 가정하는 인지·계산 모델에 제약을 가합니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#09</span>
+      <a class="hn-link" href="https://arxiv.org/abs/2612.50124" target="_blank" rel="noopener">Algorithmic Pricing When Customers Face Switching Costs</a>
+      <span class="hn-tag">행동경제학 · arXiv · 전환비용·알고리즘 가격</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 고객에게 전환 비용(switching cost)이 존재할 때 알고리즘 담합 여부를 판별하는 기존 두 표준 검정이 모두 실패할 수 있음을 이론·실증·시뮬레이션으로 보인 연구입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> AI 쇼핑 에이전트가 전환 비용을 없앨 때 인간 경쟁 시장과 알고리즘 가격 설정 시장에서 가격이 정반대로 움직일 수 있다는 정책·시장 분석 시사점을 제공합니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 정적 내시 가격이 경쟁(마르코프 완전) 가격보다 높아 과대 청구를 가리며, 가격 인하에 대한 반응도 경쟁 아래에서 발생합니다.</li>
+        <li><strong>구조/방식:</strong> 미국 소매 예금 시장에서 정적 마진은 고객 지속성으로 보정한 경쟁 하한 마진의 약 6배로 나타났습니다.</li>
+        <li><strong>포인트:</strong> Q-러닝·DQN은 함께 학습할 때 과대 청구했으나 경쟁 상대와 붙을 때는 그렇지 않았고, 전환 비용 제거 시 알고리즘 가격 설정에선 가격이 유지되거나 오히려 오를 수 있습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#10</span>
+      <a class="hn-link" href="https://arxiv.org/abs/2612.49572" target="_blank" rel="noopener">Competitive Agentic Shopping May Hurt Consumers</a>
+      <span class="hn-tag">행동경제학 · arXiv · 에이전트 쇼핑 경제</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> LLM 쇼핑 에이전트가 제품 탐색과 구매 대행을 수행할 때 판매자가 전략적으로 접근 허용 여부와 가격을 결정하면 오히려 소비자 후생이 악화될 수 있음을 모델링한 연구입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 에이전트 커머스 플랫폼의 개방 정책이나 비교 쇼핑 구조를 설계할 때 접근 차단과 과도한 개인화 차별화가 가격 경쟁을 약화시키는 조건을 미리 점검할 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 유명 판매자와 덜 알려진 판매자 간 경쟁에서 조언(assistance) 모드와 구매 위임(delegation) 모드를 비교했습니다.</li>
+        <li><strong>구조/방식:</strong> 판매자가 비교를 막기 위해 에이전트 접근을 거부할 수 있으며, 더 정밀한 적합도 정보는 지각된 차별화를 키워 경쟁을 약화시킬 수도 있습니다.</li>
+        <li><strong>포인트:</strong> 양쪽 판매자가 모두 접근을 허용하지 않는 한 소비자는 에이전트가 없을 때보다 약하게 더 나빠질 수 있다는 결과를 보입니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#11</span>
+      <a class="hn-link" href="https://arxiv.org/abs/2612.51192" target="_blank" rel="noopener">DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models</a>
+      <span class="hn-tag">로보틱스 · HF 33↑ · 월드-액션 자가 개선</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 통합 월드-액션 모델(WAM)이 미학습 과제에서 상상한 미래 비디오를 생성하고 스스로 평가·선별해 테스트 시점 미세조정에 쓰는 자가 개선 프레임워크 DreamOne을 제안합니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 실제 로봇 물리 실행 비용 없이 멀티모달 비디오 이해를 자기 보상으로 활용해 행동 정책을 일반화하는 체화 AI 연구 흐름을 파악하기 좋습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 상상한 비디오의 성공 여부를 판단하는 일이 행동 자체의 정확성을 평가하는 것보다 쉽다는 통찰에 기반합니다.</li>
+        <li><strong>구조/방식:</strong> 미학습 과제의 미래 궤적 비디오를 다수 생성한 뒤 비디오 이해 능력으로 성공 롤아웃만 선별해 추가 행동 데이터 없이 테스트 시점 파인튜닝합니다.</li>
+        <li><strong>포인트:</strong> 물리적 실행 없이 비디오 드리밍만으로 행동 예측까지 개선하려는 접근으로 당일 HF Daily Papers 상위(33↑)에 올랐습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#12</span>
+      <a class="hn-link" href="https://pubmed.ncbi.nlm.nih.gov/43263391/" target="_blank" rel="noopener">DYNAMO: Mode-conditioned temporal decoding of multidimensional limb state and movement direction from primary somatosensory cortex</a>
+      <span class="hn-tag">BCI · PubMed · 체성감각 피질 디코딩</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 일차 체성감각 피질(S1 Area 2) 스파이크 활동에서 능동·수동 움직임 맥락을 조건화해 17개 운동학·역학 변수와 4방향 이동 분류를 통합 디코딩하는 프레임워크 DYNAMO를 제안한 NeuroImage 논문입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 운동 명령뿐 아니라 사지 상태(고유감각)를 복원해야 하는 차세대 상지 BCI 디코더에서 문맥 조건화 설계의 정량 기준선으로 참고할 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 자발적 움직임과 외부 부과 움직임에 따라 S1 활동과 사지 상태의 대응 관계가 달라지는 문제를 통합 모델로 해결했습니다.</li>
+        <li><strong>구조/방식:</strong> 세션 적응형·문맥 인식 시계열 디코더로 17개 연속 변수 회귀와 4클래스 방향 분류를 동시에 수행합니다.</li>
+        <li><strong>포인트:</strong> 모드 균형 홀드아웃 R²=0.7962(95% CI 0.7680–0.8140), 통합 R²=0.8653, 시행 수준 방향 정확도 95.93%를 기록했습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#13</span>
+      <a class="hn-link" href="https://arxiv.org/abs/2612.49711" target="_blank" rel="noopener">Which Aspects of Public Responses to Generative AI Are Associated with National Cultural Dimensions? A 39-Country Comparison of YouTube Comments</a>
+      <span class="hn-tag">계산 사회과학 · arXiv · 39개국 AI 여론</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 39개국 검색에서 노출된 생성형 AI 관련 YouTube 댓글을 8개 이슈 그룹으로 분류해, 국가별 관심도·일반 호감도·이슈별 호감도가 Hofstede 문화 차원과 어떻게 연관되는지 비교한 연구입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 글로벌 AI 제품·거버넌스 커뮤니케이션 시 국가 간 보편적 우려(위험·거버넌스)와 문화에 따른 일반적 감성 차이를 구분해 해석하는 근거로 활용할 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 39개국은 논의 주제 분포(GAI Interest)와 감성(GAI Sentiment) 모두 전반적으로 높은 유사성을 보였습니다.</li>
+        <li><strong>구조/방식:</strong> “학습·교육”은 39개국 중 37개국에서 가장 긍정적이었고 “위험·사회·거버넌스”는 39개국 모두에서 가장 부정적이었습니다.</li>
+        <li><strong>포인트:</strong> Hofstede 6개 문화 차원은 국가 간 일반 GAI 감성 분산의 28%를 공동으로 설명했습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#14</span>
+      <a class="hn-link" href="https://arxiv.org/abs/2612.49461" target="_blank" rel="noopener">Social-media coordination signals and later retractions: a pre-specified test on the open citation graph</a>
+      <span class="hn-tag">계산 사회과학 · arXiv · 논문 철회·인용망</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 소셜미디어 조직적 계정 탐지 신호를 오픈 인용 그래프의 생의학 논문 1,051만 편(2015–2023)에 옮겨 2024–2026년 논문 철회와 연관되는지 사전 지정 검증한 연구입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 직관적으로 그럴듯한 부정행위 휴리스틱을 대규모 과학계 데이터에 그대로 적용하기 전 사전 등록·기선 대조 검증이 필수임을 보여주는 사례입니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 희귀 참고문헌 3개 이상을 공유하고 ORCID 저자가 없는 주 신호는 28,800편 중 15편(만 편당 5.21 vs 4.30)이 철회됐으나 저널 수(9개)가 기준(10개) 미달로 내생 추정 불가였습니다.</li>
+        <li><strong>구조/방식:</strong> 인용 10회 이하로 완화한 신호는 261,728편 중 146건 철회, 오즈비 1.17(95% CI 0.80–1.69)을 기록했습니다.</li>
+        <li><strong>포인트:</strong> 이미 철회된 논문 인용이라는 기존 신호에 추가했을 때 상위 1만 편 정밀도 이득은 없었고(-0.0011), 무작위 플래그 150쌍 사후 점검에서 148쌍은 무해한 사유로 확인됐습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#15</span>
+      <a class="hn-link" href="https://arxiv.org/abs/2612.49276" target="_blank" rel="noopener">Scaling Predictive Coding to Large Language Models</a>
+      <span class="hn-tag">와일드카드 · cs.LG · 예측 부호화 LLM</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 국소 계산만 쓰는 뇌 영감 학습 알고리즘 예측 부호화(PC)의 깊은 신경망 수렴·반올림 문제를 해결해, Qwen3-0.6B를 10억 토큰에 역전파와 동일한 퍼플렉시티로 사전학습한 연구입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 역전파 대안 학습 알고리즘과 비동기 하드웨어 친화적 신경망 학습의 실질적 스케일링 가능성을 추적할 때 핵심 이정표가 되는 논문입니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> (1) 국소 신호 증폭량 기반 층별 예측오차 가중, (2) 깊이 대비 선형 이내 수렴을 만드는 heavy-ball 모멘텀, (3) 활동량과 분리된 넛지 반응 저장(TanPC·ΔPC)을 결합했습니다.</li>
+        <li><strong>구조/방식:</strong> Qwen3-0.6B 언어 모델 1B 토큰 사전학습에서 역전파와 동등한 perplexity를, ImageNet 비전 트랜스포머에서도 동등 정확도를 달성했습니다.</li>
+        <li><strong>포인트:</strong> 지금까지 PC로 학습된 가장 큰 트랜스포머 모델이며 비동기 업데이트 허용성도 함께 분석합니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#16</span>
+      <a class="hn-link" href="https://arxiv.org/abs/2612.49305" target="_blank" rel="noopener">On the reliability of introspective self-reports in language models</a>
+      <span class="hn-tag">와일드카드 · cs.AI · LLM 내성 보고 신뢰성</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> LLM의 내부 상태 자기보고가 실제 내부 표상을 반영하는지 아니면 프롬프트 기대 단서를 따르는지 대조 활성화 개입과 직교 가짜(sham) 개입으로 4,232회 평가한 연구입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> AI 에이전트의 “내부 확신·추론 상태” 자기보고를 안전성 감사나 해석가능성 근거로 그대로 믿지 말고 인과적 개입 검증을 거쳐야 함을 환기합니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 원래 Qwen 실험에서 활성화 개입 없는 기대 단서 효과가 0.620였던 반면, 중립 타깃-샴 대비는 0.0067(95% CI -0.00002~0.0126)에 불과했습니다.</li>
+        <li><strong>구조/방식:</strong> 추가 50개 주제에서 Qwen 0.5B는 조향 대비 0.0028, 서열 기대 대비 0.0137을 보였고 직접 기대 진술로 바꾸자 0.173까지 뛰었습니다.</li>
+        <li><strong>포인트:</strong> 6개 요인 블록 중 보정·응답 형식 기준을 모두 통과한 것은 2개뿐이어서 신뢰할 수 있는 내성 보고 메커니즘을 입증하지 못했습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#17</span>
+      <a class="hn-link" href="https://arxiv.org/abs/2612.49505" target="_blank" rel="noopener">Multiskilling Training and Staffing Responses to Automation: Evidence from the Korean Workplace Panel Survey, 2015-2023</a>
+      <span class="hn-tag">와일드카드 · econ.GN · 한국 자동화·다능공 훈련</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 한국 사업체패널조사(2015–2023) 9,760개 사업체-연도 관측치를 연결해, 사전 다능공(multiskilling) 훈련을 한 사업체가 자동화 시 기존 인력을 재배치하는지 감원하는지 분석한 연구입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 국내 데이터로 자동화·AI 도입과 직무 전환 훈련의 실제 고용 관계를 살펴볼 때 인과 과장을 피한 균형 잡힌 실증 근거로 참고할 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 사전 다능공 훈련 사업체는 자동화 보고 확률이 높았고, 대부분 기존 직원의 자동화 업무 담당 또는 타 업무 전환 형태(+8.90%p, 95% CI 6.49–11.30)였습니다.</li>
+        <li><strong>구조/방식:</strong> 감원을 동반한 자동화 확률 차이는 -0.27%p(-0.88~0.34)였고, 1,084건 자동화 보고 중 감원 언급 비중은 7.20%p 낮았습니다.</li>
+        <li><strong>포인트:</strong> 다만 저자는 이 결과가 감원 보고 총량 감소를 뜻하거나 훈련이 일자리를 보호함을 인과적으로 입증하지는 않는다고 명시했습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#18</span>
+      <a class="hn-link" href="https://arxiv.org/abs/2612.50781" target="_blank" rel="noopener">Reusable skills for EEG analysis with AI agents</a>
+      <span class="hn-tag">와일드카드 · q-bio.NC · EEG 분석 에이전트 스킬</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> AI 에이전트가 EEG 분석 시 이벤트 코드·시간 창·평균 규칙 실수를 숨기지 않도록, 검증된 분석 단계를 재사용 스킬로 패키징한 오픈 라이브러리 Automated EEG Analysis를 제안한 연구입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 과학 데이터 분석을 에이전트에 맡길 때 자유 생성 스크립트 대신 검증된 스킬 레시피를 결합해 재현성과 정확도를 높이는 패턴으로 바로 참고하기 좋습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 연구자가 승인한 계획을 재생 가능한 스크립트와 방법론 텍스트로 변환하는 스킬·레시피 라이브러리를 제공합니다.</li>
+        <li><strong>구조/방식:</strong> 필터 규칙 정렬 시 참가자 수준 진폭이 참조 파이프라인 및 독립 툴박스와 밀접하게 일치했습니다.</li>
+        <li><strong>포인트:</strong> Claude Haiku 5.5로 300회 세션을 시험한 결과 라이브러리 사용 시 299회, 미사용 시 272회 기대 결과를 반환했습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#19</span>
+      <a class="hn-link" href="https://arxiv.org/abs/2612.50865" target="_blank" rel="noopener">Looking for Trouble: Review Suggestions Help People Catch AI-Generated Video, but Make Them Suspect Real Ones</a>
+      <span class="hn-tag">와일드카드 · cs.HC · AI 영상 판별·의심 편향</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 판정 없이 영상의 이상 영역 최대 3곳만 짚어주는 보조 도구가 진짜/AI 생성 영상 판별을 돕는지 680명(24,860건 판정) 온라인 실험으로 검증한 연구입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 허위정보·딥페이크 검토 UI에서 “여기를 확인하라”는 중립적 힌트조차 사용자 의심 편향을 키워 실제 콘텐츠 신뢰를 깎을 수 있음을 고려해 설계해야 합니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 사람 생성 힌트는 생성 영상 정확도를 +6.7%p 높였지만 실제 영상 정확도는 -4.5%p 떨어뜨렸습니다.</li>
+        <li><strong>구조/방식:</strong> 효과의 대부분은 진짜·가짜 구별력 향상이 아니라 “AI 생성” 쪽으로 응답 기준이 이동한 데서 비롯됐습니다.</li>
+        <li><strong>포인트:</strong> 자동 탐지기 2종의 힌트는 신뢰할 만한 이득이 없었고, 힌트 표시를 지연시켜도 참여도만 줄어들 뿐 편향은 사라지지 않았습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#20</span>
+      <a class="hn-link" href="https://arxiv.org/abs/2612.50854" target="_blank" rel="noopener">How far the wiring goes: added connections carry most of the inborn behavior in a 302-neuron model of C. elegans</a>
+      <span class="hn-tag">와일드카드 · q-bio.NC · 예쁜꼬마선충 커넥톰</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 예쁜꼬마선충(<em>C. elegans</em>) 성체 302개 뉴런 배선도만으로 2D 시뮬레이션 벌레가 선천 행동 20가지를 얼마나 재현하는지 실험해, 배선도 단독 한계를 정량화한 연구입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 정적 커넥톰(배선도)만으로 생물학적 행동을 복제할 수 있다는 과도한 단순화를 경계하고, 파라미터·추가 회로가 담당하는 비중을 이해하는 자료가 됩니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 배선도 단독 모델은 거의 움직이지 못해 검증한 15개 기준 중 1~2개만 충족했습니다.</li>
+        <li><strong>구조/방식:</strong> 수동으로 추가한 42개 연결(lines, 명령 세포군 입력의 79–95% 담당)을 더하자 15개 능력이 20개 시드 중 최소 17개에서 기준을 통과했습니다.</li>
+        <li><strong>포인트:</strong> 매핑된 뉴런 간 연결을 모두 0으로 꺼도 17개 중 10개 능력은 5시드 중 4회 이상 통과했으나 전진 기기·후진·회전·냄새 탐색은 배선과 추가 연결이 모두 필요했고, 둘을 합쳐도 실제보다 약 2배 빠르게 기었습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+</div>
+
+<h2 class="section-heading">4. 최근 30일 Hacker News 프로젝트 (5개)</h2>
+<div class="hn-list">
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#01</span>
+      <a class="hn-link" href="https://github.com/sunmodza/picgrep" target="_blank" rel="noopener">Show HN: Picgrep — 터미널·AI 에이전트용 이미지 ripgrep</a>
+      <span class="hn-tag">HN · ~211–223 pts · Rust · MIT</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 로컬 이미지 디렉터리를 객체 개수·레이아웃·OCR·CLIP 조건(예: <code>cat{2} on sofa -dog</code>)으로 검색하는 Rust CLI 및 MCP 서버로, AI 코딩 에이전트의 토큰 소모를 줄이는 데 초점을 맞춘 도구입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 대량의 스크린샷·데이터셋 이미지를 에이전트가 전부 열지 않고 로컬 필터 쿼리로 좁혀 비용과 탐색 시간을 절약하는 워크플로우에 활용할 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> <code>ripgrep</code> 철학을 이미지 검색에 옮겨 CLI와 MCP 서버를 함께 제공합니다.</li>
+        <li><strong>구조/방식:</strong> Rust·MIT 라이선스(2026-12-29 생성, 420 stars)로 객체 수, 배치, OCR, CLIP 검색을 조합합니다.</li>
+        <li><strong>포인트:</strong> HN에서 211~223점·댓글 41~43건을 기록하며 rclip·ripgrep-all과의 비교 및 대규모 라이브러리 성능 논의가 이어졌습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#02</span>
+      <a class="hn-link" href="https://github.com/plainprince/pwb" target="_blank" rel="noopener">Show HN: PlainWeb (pwb) — Rust로 구축한 서버리스 P2P "인터넷" 스택</a>
+      <span class="hn-tag">HN · ~140–240+ pts · Rust · GPL-3.0</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 어니언 라우팅 도메인, 피어 인증 크레딧 경제, 블라인드 서명 프라이버시, CRDT 가십 네트워크, 압축 <code>.pwb</code> 번들용 브라우저까지 하나로 묶은 탈중앙 웹 스택입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 중앙 서버 없는 콘텐츠 주소 지정(BLAKE3)·분산 인덱싱·자체 마크업 렌더링 구조를 한 저장소에서 살펴보는 시스템 설계 레퍼런스로 흥미롭습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 기존 HTML/CSS/중앙 서버 대신 도메인부터 페이지 렌더링까지 탈중앙 스택을 처음부터 구현했습니다.</li>
+        <li><strong>구조/방식:</strong> Rust·GPL-3.0 라이선스로 <code>.pml</code>/<code>.pss</code>/<code>.pjs</code> 기반 <code>.pwb</code> 번들과 결정론적 CPU 렌더링 파이프라인을 씁니다.</li>
+        <li><strong>포인트:</strong> HN에서 140~240+점·댓글 90~140건을 모으며 과거 커뮤니티 무선 메시망(WUG) 경험과 라우팅·인센티브·현실 채택 장벽이 활발히 논의됐습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#03</span>
+      <a class="hn-link" href="https://adriankrebs.ch/hn-lab-sentiment" target="_blank" rel="noopener">Show HN: Tracking HN sentiment on AI labs and their models</a>
+      <span class="hn-tag">HN · ~491 pts · 커뮤니티 여론 대시보드</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> Hacker News 댓글을 정량 분석해 OpenAI·Anthropic·Google·DeepSeek 등 주요 AI 연구소와 개별 모델에 대한 커뮤니티 순감성(net sentiment)과 언급량 추이를 시각화한 대시보드입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 모델 출시 직후의 홍보성 화제와 실제 개발자 커뮤니티 반응이 시간에 따라 어떻게 바뀌는지 객관적으로 훑어볼 때 참고하기 좋습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 댓글 텍스트의 감성과 논의량을 시계열로 추적해 연구소·모델별 평판 변화를 비교합니다.</li>
+        <li><strong>구조/방식:</strong> Adrian Krebs가 제작한 웹 대시보드(<code>adriankrebs.ch/hn-lab-sentiment</code>)로 HN 댓글 데이터를 집계합니다.</li>
+        <li><strong>포인트:</strong> 약 491점을 받으며 AI 모델 경쟁 구도에 대한 커뮤니티 체감 온도를 한눈에 본다는 호응을 얻었습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#04</span>
+      <a class="hn-link" href="https://github.com/finiteloop/truss" target="_blank" rel="noopener">Show HN: Truss — AI 에이전트가 작성하는 소프트웨어를 위한 검증 중심 언어</a>
+      <span class="hn-tag">HN · ~130+ pts · Rust · Apache-2.0</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 사람은 의도(계약·사전/사후 조건)를 정의하고 AI 에이전트가 구현과 증명을 작성하도록 설계된 형식 검증 중심 프로그래밍 언어입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 에이전트 생성 코드의 신뢰성을 테스트뿐 아니라 오프라인 검증·재실행 가능한 증명 아티팩트로 확보하는 차세대 언어 설계 방향을 살펴볼 수 있습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 주관적 인간 의도(스펙·계약)와 객관적 구현 실행을 언어 차원에서 분리합니다.</li>
+        <li><strong>구조/방식:</strong> Rust·Apache-2.0 라이선스(2026-11-30 생성, 965 stars)로 패키지가 증명과 함께 배포되어 하위 코드가 싸게 재검증할 수 있습니다.</li>
+        <li><strong>포인트:</strong> HN에서 130+점·댓글 100여 건을 기록하며 형식 검증의 실용성과 에이전트 코딩 적합성에 대한 토론이 뜨거웠습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+  <div class="hn-item">
+    <div class="hn-title-row">
+      <span class="hn-rank">#05</span>
+      <a class="hn-link" href="https://mathy.game" target="_blank" rel="noopener">Show HN: Map of the Observable Math Universe</a>
+      <span class="hn-tag">HN · 인터랙티브 수학 지도·게임</span>
+    </div>
+    <div class="hn-body">
+      <p class="hn-desc"><strong>구체적 설명:</strong> 수학 개념과 분야를 관측 가능한 우주 지도·스킬 트리 형태로 시각화하고 퍼즐 게임으로 익힐 수 있게 만든 브라우저 기반 프로젝트입니다.</p>
+      <p class="hn-use"><strong>활용 방안:</strong> 선형대수·확률·최적화 등 흩어진 수학 개념의 연결 관계를 지도로 훑어보거나 짧은 인터랙티브 연습으로 복습할 때 가볍게 활용하기 좋습니다.</p>
+      <details class="hn-detail"><summary>자세히</summary><div class="hn-detail-body"><ul>
+        <li><strong>핵심:</strong> 수학 분야 간 의존 관계와 난이도를 탐색형 지도·스킬 트리로 시각화합니다.</li>
+        <li><strong>구조/방식:</strong> 별도 설치 없이 브라우저(<code>mathy.game</code>)에서 바로 퍼즐을 풀며 학습 흐름을 따라가는 구조입니다.</li>
+        <li><strong>포인트:</strong> 건조한 교과목 목록 대신 게임적 탐험 감각으로 수학을 자동화·친숙화하려는 시도로 Show HN에서 소개됐습니다.</li>
+      </ul></div></details>
+    </div>
+  </div>
+</div>
